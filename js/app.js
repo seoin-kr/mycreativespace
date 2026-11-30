@@ -1052,11 +1052,32 @@ document.addEventListener('DOMContentLoaded', function () {
         if (!wrapper) return;
 
         wrapper.replaceChildren();
+        // 이전 브랜딩 미리보기에서 지정한 스타일을 다음 작품으로 넘기지 않습니다.
+        ['display', 'height', 'transform'].forEach(function (name) {
+            wrapper.style.removeProperty(name);
+        });
 
         const images =
             project.detailImages && project.detailImages.length
                 ? project.detailImages
                 : [project.image];
+
+        // 긴 브랜딩 이미지 한 장은 Swiper 높이 계산 없이 모달 내부에서 스크롤합니다.
+        const isSingleBranding = category === 'branding' && images.length === 1;
+        modal.querySelectorAll('.modal-gallery-shell > .modal-nav').forEach(function (button) {
+            button.hidden = hasVideo || isSingleBranding;
+        });
+        if (isSingleBranding) {
+            if (gallery) {
+                gallery.style.setProperty('height', 'auto', 'important');
+                gallery.style.setProperty('width', '100%', 'important');
+            }
+            wrapper.style.setProperty('display', 'block', 'important');
+            wrapper.style.setProperty('height', 'auto', 'important');
+            wrapper.style.setProperty('transform', 'none', 'important');
+            const counter = document.getElementById('modal-slide-count');
+            if (counter) counter.textContent = '01 / 01';
+        }
 
         images.forEach(function (src, i) {
             const slide = document.createElement('div');
@@ -1070,6 +1091,12 @@ document.addEventListener('DOMContentLoaded', function () {
             img.style.cssText =
                 'display:block;max-width:100%;max-height:100%;' +
                 'width:auto;height:auto;object-fit:contain';
+
+            if (isSingleBranding) {
+                slide.style.cssText = 'display:block;width:100%;height:auto;padding:0;';
+                img.style.cssText = 'display:block;width:100%!important;height:auto!important;' +
+                    'max-width:100%!important;max-height:none!important;';
+            }
 
             let fallbackUsed = false;
 
@@ -1163,7 +1190,7 @@ document.addEventListener('DOMContentLoaded', function () {
             container.style.transform = 'none';
         }
 
-        if (!hasVideo) initSwiper();
+        if (!hasVideo && !isSingleBranding) initSwiper();
 
         const close = modal.querySelector('.modal-close');
 
