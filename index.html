@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="질문으로 시작해, 디자인으로 답하다. 그래픽 디자인과 AI를 활용한 탐색, 선택, 완성의 과정을 담는 포트폴리오.">
+    <title>Seoin H, From question to Design.</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./images/fav.png">
+    <link rel="stylesheet" href="./css/swiper.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/style.css?v=white-angelica-valid-20261029">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Brush+Script&amp;display=swap">
+    <script defer src="./js/gsap.min.js"></script>
+    <script defer src="./js/ScrollTrigger.min.js"></script>
+    <script defer src="./js/swiper.min.js"></script>
+    <!-- app.js보다 먼저 로드해야 Typed 생성자가 준비됩니다. -->
+    <script defer src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script defer src="./js/app.js?v=separated-20261028"></script>
+</head>
+
+<body><a class="skip" href="#work">작품 바로가기</a>
+    <header><a class="wordmark" href="#main" aria-label="처음으로"><img src="./images/gnblogo.png"
+                alt="gnblogo"></a>
+        <nav aria-label="주요 메뉴">
+            <a href="#main" class="active">Main</a>
+            <a href="#work">Work <sup data-work-total>14</sup></a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav><span class="header-note">DESIGNER PORTFOLIO / 2026</span>
+    </header>
+    <main>
+        <section id="main" class="hero">
+            <div class="eyebrow"><span>GRAPHIC DESIGNER</span><span> VISUAL · WEB · BRANDING · VIDEO</span></div>
+            <div class="hero-heading-group">
+                <h1><span class="hero-emphasis">질문</span>으로 시작하고, <span class="hero-emphasis">디자인</span>으로 답하다.</h1>
+            </div>
+            <div class="prompt-display">
+                <svg class="search-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="1.6" aria-hidden="true" focusable="false">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <path d="m16 16 4.5 4.5" stroke-linecap="round" />
+                </svg>
+                <p id="prompt-text">AI로 가능성을 탐색하고, 기획 의도를 분석하여 직접 완성합니다.</p>
+            </div>
+            <div class="conversation conversation--expanded" aria-labelledby="prompt-text">
+                <div class="question-options">
+                    <button type="button" data-question="visual" aria-controls="panel-visual">단 한 장으로 시선을 붙잡을 수
+                        있을까?<span aria-hidden="true">↗</span></button>
+                    <button type="button" data-question="web" aria-controls="panel-web">고객은 어떤 화면에 오래 머물고 싶을까?<span
+                            aria-hidden="true">↗</span></button>
+                    <button type="button" data-question="branding" aria-controls="panel-branding">이 브랜드는 어떤 모습으로
+                        기억될까?<span aria-hidden="true">↗</span></button>
+                    <button type="button" data-question="motion" aria-controls="panel-motion">짧은 순간은 어떻게 오래 남을까?<span
+                            aria-hidden="true">↗</span></button>
+
+                </div>
+            </div>
+        </section>
+        <section id="work" class="work section-pad">
+            <div class="section-kicker"><span> 01 / WORK</span><span>SELECTED PROJECTS — <span
+                        data-work-total>14</span></span></div>
+            <div class="work-heading">
+                <h2>Selected <span class="italic">work.</span></h2>
+                <div class="work-intro">
+                    <p>결과물에 진정성을 담아내는 디자인을 추구합니다.</p><span class="sample-note"></span>
+                </div>
+            </div>
+            <div class="work-tabs" role="tablist" aria-label="작품 분야">
+                <button id="tab-visual" role="tab" aria-selected="true" aria-controls="panel-visual"
+                    data-category="visual">Visual <sup>06</sup></button>
+                <button id="tab-web" role="tab" aria-selected="false" aria-controls="panel-web" tabindex="-1"
+                    data-category="web">Web <sup>02</sup></button>
+                <button id="tab-branding" role="tab" aria-selected="false" aria-controls="panel-branding" tabindex="-1"
+                    data-category="branding">Branding <sup>02</sup></button>
+                <button id="tab-motion" role="tab" aria-selected="false" aria-controls="panel-motion" tabindex="-1"
+                    data-category="motion">Video <sup>04</sup></button>
+            </div>
+            <div id="panel-visual" class="work-grid" role="tabpanel" aria-labelledby="tab-visual"></div>
+            <div id="panel-web" class="work-grid" role="tabpanel" aria-labelledby="tab-web" hidden></div>
+            <div id="panel-branding" class="work-grid" role="tabpanel" aria-labelledby="tab-branding" hidden></div>
+            <div id="panel-motion" class="work-grid" role="tabpanel" aria-labelledby="tab-motion" hidden></div>
+
+        </section>
+        <div class="portfolio-marquee" role="img" aria-label="VISUAL · WEB · BRANDING · VIDEO">
+            <div class="portfolio-marquee__track" aria-hidden="true">
+                <div class="portfolio-marquee__group"><span>VISUAL</span><span
+                        class="portfolio-marquee__dot">✳</span><span>WEB</span><span
+                        class="portfolio-marquee__dot">✳</span><span>BRANDING</span><span
+                        class="portfolio-marquee__dot">✳</span><span>VIDEO</span><span
+                        class="portfolio-marquee__dot">✳</span></div>
+                <div class="portfolio-marquee__group"><span>VISUAL</span><span
+                        class="portfolio-marquee__dot">✳</span><span>WEB</span><span
+                        class="portfolio-marquee__dot">✳</span><span>BRANDING</span><span
+                        class="portfolio-marquee__dot">✳</span><span>VIDEO</span><span
+                        class="portfolio-marquee__dot">✳</span></div>
+            </div>
+        </div>
+        <section id="about" class="about section-pad">
+            <div class="section-kicker"><span>02 / ABOUT</span></div>
+            <div class="work-heading about-heading">
+                <h2>About <span class="italic">me.</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-profile">
+                    <figure class="portrait">
+                        <div class="portrait-art">
+                            <div class="portrait-frame">
+                                <!-- app.js의 profilePhoto에 사진 경로를 입력하면 표시됩니다. -->
+                                <img id="profile-photo" src="./images/profile.png" alt="프로필 사진" width="600"
+                                    height="900">
+                            </div>
+                        </div>
+                        <figcaption>
+                            <span>Seoin Hong</span>
+                            <span>Graphic Designer</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="about-profile-copy">
+                        <h2>기획 의도를 분석하고,<br>섬세하게 완성합니다.</h2>
+                        <p class="about-principle">From question to Design.</p>
+                    </div>
+                </div>
+
+                <div class="about-copy">
+                    <!-- 수료한 교육과정 -->
+                    <div class="about-fact">
+                        <dt>TRAINING <span>교육 이수</span></dt>
+
+                        <dd>
+                            <ul class="education-list">
+                            
+                                <li>
+                                    <div class="education-info">
+                                        <span class="education-name"><span class="training-highlight">(기업맞춤형) AI 융합 편집·영상 브랜딩 콘텐츠 자동화 실무과정</span></span>
+                                        <span class="education-detail">
+                                            이젠컴퓨터아트서비스학원 전주캠퍼스 · 수료
+                                        </span>
+                                    </div>
+
+                                    <span class="education-date">2027. 03.</span>
+                                </li>
+                                <li>
+                                    <div class="education-info">
+                                        <span class="education-name"><span class="training-highlight">생성형AI (Stable
+                                                Diffusion, ChatGPT) 활용 뉴미디어 콘텐츠 개발자
+                                                양성과정</span></span>
+                                        <span class="education-detail">
+                                            이젠컴퓨터아트서비스학원 전주캠퍼스 · 수료
+                                        </span>
+                                    </div>
+
+                                    <span class="education-date">2026. 11.</span>
+                                </li>
+                            </ul>
+                        </dd>
+                    </div>
+
+                    <!-- 학력 -->
+                    <div class="about-fact">
+                        <dt>EDUCATION <span>학력</span></dt>
+
+                        <dd>
+                            <ul class="education-list" id="education-list" data-about-disclosure="학력">
+
+                                <!-- 첫 번째 학교 -->
+                                <li>
+                                    <div class="education-info">
+                                        <span class="education-name">전북대학교</span>
+                                        <span class="education-detail">
+                                            원예학과 · 졸업
+                                        </span>
+                                    </div>
+
+                                    <span class="education-date">2027. 02.</span>
+                                </li>
+
+                                <!-- 어학연수: 아래 기관명, 국가·도시, 과정명, 기간을 직접 수정하세요. -->
+                                <li>
+                                    <div class="education-info">
+                                        <span class="education-name">캐나다 토론토 하계어학연수</span>
+                                        <span class="education-detail"> YORK UNIVERSITY - YUELI 과정 · 수료</span>
+                                    </div>
+                                    <span class="education-date">2025. 06. – 2025. 08.</span>
+                                </li>
+
+                                <!-- 두 번째 학교 -->
+                                <li>
+                                    <div class="education-info">
+                                        <span class="education-name">순천여자고등학교</span>
+                                        <span class="education-detail">
+                                            졸업
+                                        </span>
+                                    </div>
+
+                                    <span class="education-date">2022. 02.</span>
+                                </li>
+
+                            </ul>
+                        </dd>
+                    </div>
+
+
+                    <div class="about-fact">
+                        <dt>CERTIFICATIONS <span>자격증</span></dt>
+                        <dd>
+                            <ul class="certificate-list" id="certificate-list" data-about-disclosure="자격증">
+                                <!-- 자격증명과 취득 연도를 입력하세요. li를 복사해 추가할 수 있습니다. -->
+                                <li>
+                                    <div class="certificate-info">
+                                        <span class="certificate-name">컴퓨터그래픽기능사</span>
+                                        <span class="certificate-detail education-detail">한국산업인력공단</span>
+                                    </div>
+                                    <span class="certificate-year">2026</span>
+                                </li>
+                                <li>
+                                    <div class="certificate-info">
+                                        <span class="certificate-name">GTQ 그래픽기술자격 1급</span>
+                                        <span class="certificate-detail education-detail">한국생산성본부(KPC)</span>
+                                    </div>
+                                    <span class="certificate-year">2026</span>
+                                </li>
+                                <li>
+                                    <div class="certificate-info">
+                                        <span class="certificate-name">Adobe Certified Professional: Premiere Pro</span>
+                                        <span class="certificate-detail education-detail">Adobe</span>
+                                    </div>
+                                    <span class="certificate-year">2026</span>
+                                </li>
+                                <li>
+                                    <div class="certificate-info">
+                                        <span class="certificate-name">ITQ 아래한글, 한글엑셀, 한글파워포인트 A급</span>
+                                        <span class="certificate-detail education-detail">한국생산성본부(KPC)</span>
+                                    </div>
+                                    <span class="certificate-year">2014</span>
+                                </li>
+                            </ul>
+                        </dd>
+                    </div>
+                    <dl class="about-facts">
+
+
+                        <div class="about-fact about-fact-mbti">
+                            <dt>MBTI <span>성격</span></dt>
+                            <!-- 아래 문구를 본인의 MBTI 유형으로 교체하세요. -->
+                            <dd><span class="mbti-type profile-empty">INTP</span></dd>
+                        </div>
+                        <div class="about-fact">
+                            <dt>TOOLS <span>사용 프로그램</span></dt>
+                            <dd>
+                                <ul class="tool-list">
+                                    <!-- 실제 사용 가능한 툴 이름으로 교체하세요. li를 복사해 추가할 수 있습니다. -->
+                                    <li class="profile-empty">Illustrator</li>
+                                    <li class="profile-empty">Photoshop</li>
+                                    <li class="profile-empty">Figma</li>
+                                    <li class="profile-empty">Premiere Pro</li>
+                                    <li class="profile-empty">After Effects</li>
+                                    <li class="profile-empty">ChatGPT</li>
+                                    <li class="profile-empty">Google Flow</li>
+                                </ul>
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+
+        </section>
+        <section id="contact" class="contact section-pad">
+            <div class="section-kicker"><span>03 / CONTACT</span><span>FROM QUESTION TO DESIGN.</span></div>
+            <h2 class="contact-title">디자인으로 답할 다음 질문을 기대하고 있습니다. </h2>
+            <div class="contact-conversation" aria-labelledby="contact-prompt">
+                <p class="contact-prompt-hint">전하고 싶은 메시지나 시작하고 싶은 프로젝트를 저에게 들려주세요.<br>어떤 모습으로 표현할지 함께 고민하고 싶습니다.</p>
+                <div id="contact-action" class="contact-details">
+                    <a class="contact-email-plain" href="mailto:seoin0402@naver.com">seoin0402@naver.com</a>
+                </div>
+            </div>
+            <!-- 소셜 링크: href를 실제 주소로 교체해 주세요. -->
+            <div class="social-links" aria-label="소셜 채널">
+                <!-- Behance -->
+                <a class="social-link" href="https://www.behance.net/f661ca56" target="_blank" rel="noopener noreferrer"
+                    title="Behance" aria-label="Behance 포트폴리오 열기 (새 탭)">
+                    <span class="behance-mark" aria-hidden="true">Bē</span>
+                </a>
+                <!-- Instagram -->
+                <a class="social-link" href="https://www.instagram.com/uioas_ap.s?obrf=Ym1nMThndjRpaXI2&utm_source=qr"
+                    target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="인스타그램 프로필 열기 (새 탭)">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"
+                        focusable="false">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                </a>
+                <!-- YouTube -->
+                <a class="social-link" href="https://www.youtube.com/@archive_hodu" target="_blank"
+                    rel="noopener noreferrer" title="YouTube" aria-label="유튜브 채널 열기 (새 탭)">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor" />
+                        <path d="M10 8.5 16 12l-6 3.5Z" class="youtube-play" />
+                    </svg>
+                </a>
+                <!-- Blog -->
+                <a class="social-link" href="https://naver.me/GbynP1LP" target="_blank" rel="noopener noreferrer"
+                    title="Blog" aria-label="블로그 열기 (새 탭)">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <rect x="4" y="3" width="16" height="18" rx="2" />
+                        <path d="M8 8h8M8 12h8M8 16h5" />
+                    </svg>
+                </a>
+
+
+
+            </div>
+            <div class="contact-bottom">
+                <a href="#main">Back to top ↑</a>
+            </div>
+        </section>
+    </main>
+    <footer><span>© 2026 Seoin Hong</span><span>DESIGNER PORTFOLIO</span><span>VISUAL · WEB · BRANDING · VIDEO </span>
+    </footer>
+    <noscript>
+        <p class="noscript-note">작품 목록과 상세 화면을 보려면 브라우저의 JavaScript를 활성화해 주세요.</p>
+    </noscript>
+    <div class="modal" id="project-modal" aria-hidden="true">
+        <div class="modal-overlay" data-modal-close>
+            <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <button class="modal-close" aria-label="작품 상세 닫기" data-modal-close>닫기 ✕</button>
+                <div class="modal-head">
+                    <p class="modal-category" id="modal-category"></p>
+                    <h2 id="modal-title"></h2>
+                </div>
+
+                <!-- 영상은 클릭해서 재생됩니다. -->
+                <section class="motion-player" id="motion-player" aria-label="프로젝트 영상" hidden>
+                    <video id="modal-video" controls playsinline preload="none"></video>
+                    <p id="modal-video-error" hidden>영상을 불러오지 못했습니다. 영상 파일 경로를 확인해 주세요.</p>
+                </section>
+
+                <div class="modal-gallery-shell">
+                    <div class="swiper project-detail-swiper" id="project-detail-swiper">
+                        <div class="swiper-wrapper" id="modal-slides"></div>
+                    </div>
+                    <button class="swiper-button-prev modal-nav" type="button" aria-label="이전 상세 이미지">←</button>
+                    <button class="swiper-button-next modal-nav" type="button" aria-label="다음 상세 이미지">→</button>
+                </div>
+
+                <div class="modal-swiper-meta">
+                    <span id="modal-slide-count">01 / 01</span>
+                    <span id="modal-type"></span>
+                </div>
+
+                <div class="modal-description">
+                    <p id="modal-description"></p>
+                    <dl class="modal-facts">
+                        <div>
+                            <dt>PROJECT TYPE</dt>
+                            <dd id="modal-type-2"></dd>
+                        </div>
+                        <div>
+                            <dt>STATUS</dt>
+                            <dd>Complete</dd>
+                        </div>
+                        <div data-motion-fact hidden>
+                            <dt>RUNNING TIME</dt>
+                            <dd id="motion-duration"></dd>
+                        </div>
+                        <div data-motion-fact hidden>
+                            <dt>ROLE · CONTRIBUTION</dt>
+                            <dd id="motion-role"></dd>
+                        </div>
+                        <div data-motion-fact hidden>
+                            <dt>TOOLS</dt>
+                            <dd id="motion-tools"></dd>
+                        </div>
+                    </dl>
+                    <div class="process-heading">
+                        <h3>From question to design.</h3>
+                        <p>프로젝트의 시작부터 맺음까지 함께 하겠습니다.</p>
+                    </div>
+                    <dl id="project-process" class="project-process"></dl>
+                    <a class="motion-detail-link" id="motion-detail-link" hidden>프로젝트 자세히 보기 ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+
+</html>
