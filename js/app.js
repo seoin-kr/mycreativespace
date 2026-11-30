@@ -1099,9 +1099,17 @@ document.addEventListener('DOMContentLoaded', function () {
             }
 
             let fallbackUsed = false;
+            let detailRetried = false;
 
             img.addEventListener('error', function () {
-                if (!fallbackUsed && src !== project.image) {
+                if (category === 'branding' && !detailRetried) {
+                    detailRetried = true;
+                    const retryUrl = new URL(src, document.baseURI);
+                    retryUrl.searchParams.set('detailRetry', String(Date.now()));
+                    img.src = retryUrl.href;
+                    return;
+                }
+                if (category !== 'branding' && !fallbackUsed && src !== project.image) {
                     fallbackUsed = true;
                     img.src = project.image;
                 } else {
@@ -1139,7 +1147,13 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             });
 
-            img.src = src;
+            if (category === 'branding') {
+                const detailUrl = new URL(src, document.baseURI);
+                detailUrl.searchParams.set('detailVersion', '20261201');
+                img.src = detailUrl.href;
+            } else {
+                img.src = src;
+            }
 
             slide.appendChild(img);
             wrapper.appendChild(slide);
