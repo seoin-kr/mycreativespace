@@ -208,34 +208,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 'images/스타벅스3단리플렛4.png',
             ]
         },
-        {
-            title: '기업 명함 디자인',
-            category: 'Business card',
-            description: '작은 면적에 담긴 서로 다른 아이덴티티.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: '?????',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `각 브랜드의 로고, 컬러, 타이포그래피,
-                이미지 톤 등 시각적 특징을 참고해 서로 다른
-                분위기의 명함 디자인을 구성하였습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `특히 앞·뒷면의 시각적 연결성과 실제 인쇄물을
-                고려한 구성에 중점을 두어, 단순한 정보 전달물을
-                넘어 브랜드 이미지를 보여주는 하나의 비주얼
-                아이덴티티 매체로 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/기업명함제작1.png',
-            detailImages: [
-                'images/기업명함제작1.png',
-                'images/기업명함제작2.png',
-            ]
-        },
-
-
+        
         ],
 
         web: [
