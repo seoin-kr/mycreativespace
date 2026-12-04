@@ -41,173 +41,199 @@ document.addEventListener('DOMContentLoaded', function () {
        ========================================================= */
 
     const workData = {
-        visual: [
-            {
-                title: '공기업 취업특강 안내포스터 리디자인',
-                category: 'Poster',
-                description: '이제는 취업하세요!',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator',           // 사용 프로그램
-                designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
+        visual: [{
+            title: '덕진공원의 밤 홍보포스터',
+            category: 'Poster',
+            description: '달빛이 연못에 내려앉는 시간.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Photoshop · Illustrator',           // 사용 프로그램
+            designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
+                설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
+                보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `압도적인 크기의 보랏빛 슈퍼문과 대비감이 뚜렷한 연화정도서관을 배치해 초현실적이고 몽환적인 공간감을 연출했습니다.
+                어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
+                심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/덕진공원포스터1.png',
+            detailImages: [
+                'images/덕진공원포스터1.png',
+                'images/덕진공원포스터2.png'
+            ]
+        },
+        {
+            title: '공기업 취업특강 안내포스터 리디자인',
+            category: 'Poster',
+            description: '이제는 취업하세요!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
                 치환한 타이틀을 가장 먼저 보이도록 배치하여 
                 특강 참여가 참여자를 긍정적인 방향으로 
                 이끌어줄 수 있다는 느낌을 주도록 하였습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `레드 계열의 컬러를 사용하여
+            designApproach: `레드 계열의 컬러를 사용하여
                 가독성에 부담을 준다고 판단하여
                 블루 계열의 컬러를 사용함으로써
                 이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'portrait',
-                image: 'images/공기업취업특강포스터3.png',
-                detailImages: [
-                    'images/공기업취업특강포스터2.png',
-                    'images/공기업취업특강포스터1.png'
-                ]
-            },
-            {
-                title: '청년창업지원사업 안내포스터',
-                category: 'Poster',
-                description: '청년의 시작을 그리다.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator',           // 사용 프로그램
-                designIntent: `청년층을 대상으로 하는 홍보물인 만큼 
+            layout: 'portrait',
+            image: 'images/공기업취업특강포스터3.png',
+            detailImages: [
+                'images/공기업취업특강포스터2.png',
+                'images/공기업취업특강포스터1.png'
+            ]
+        },
+
+        {
+            title: '청년창업지원사업 안내포스터',
+            category: 'Poster',
+            description: '청년의 시작을 그리다.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `청년층을 대상으로 하는 홍보물인 만큼 
                 성장과 시작을 상징하는 초록색 컬러를 
                 메인으로 사용하였습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `공공기관 홍보물의 기본적인 정보 전달 구조는 
+            designApproach: `공공기관 홍보물의 기본적인 정보 전달 구조는 
                 유지하면서도 활기찬 청년을 보여주는 일러스트 요소를
                 활용하여 친근하고 적극적인 분위기를 표현했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'portrait',
-                image: 'images/청년창업지원포스터3.png',
-                detailImages: [
-                    'images/청년창업지원포스터2.png',
-                    'images/청년창업지원포스터1.png'
-                ]
-            },
-            {
-                title: '민생회복소비쿠폰 카드뉴스',
-                category: 'Card news',
-                description: '일상에 닿는 정책의 언어.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: '1080 * 1080 px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator',           // 사용 프로그램
-                designIntent: `복잡한 정책 정보를 한눈에 파악할 수 있도록
+            layout: 'portrait',
+            image: 'images/청년창업지원포스터3.png',
+            detailImages: [
+                'images/청년창업지원포스터2.png',
+                'images/청년창업지원포스터1.png'
+            ]
+        },
+
+        {
+            title: '민생회복소비쿠폰 카드뉴스',
+            category: 'Card news',
+            description: '일상에 닿는 정책의 언어.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: '1080 * 1080 px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `복잡한 정책 정보를 한눈에 파악할 수 있도록
                 페이지의 내용마다 컬러를 다르게 사용하였습니다.
                 중요한 내용은 레드 컬러와 크기 대비를 통해
                 자연스럽게 강조했습니다.
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `첫 페이지에서 시선을 유도하기 위해
+            designApproach: `첫 페이지에서 시선을 유도하기 위해
                 큰 사이즈의 타이포그래피를 적용하였습니다.
                 신청을 유도하고, 정보를 직관적으로 인지할 수 있도록
                 일러스트 요소를 활용했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'portrait',
-                image: 'images/민생회복7.png',
-                detailImages: [
-                    'images/민생회복7.png',
-                    'images/민생회복8.png',
-                    'images/민생회복1.jpg',
-                    'images/민생회복2.jpg',
-                    'images/민생회복3.jpg',
-                    'images/민생회복4.jpg',
-                    'images/민생회복5.jpg',
-                    'images/민생회복6.jpg'
+            layout: 'portrait',
+            image: 'images/민생회복7.png',
+            detailImages: [
+                'images/민생회복7.png',
+                'images/민생회복8.png',
+                'images/민생회복1.jpg',
+                'images/민생회복2.jpg',
+                'images/민생회복3.jpg',
+                'images/민생회복4.jpg',
+                'images/민생회복5.jpg',
+                'images/민생회복6.jpg'
 
-                ]
-            },
-            {
-                title: '연세대 2단 리플렛',
-                category: 'leaflet',
-                description: '힘내라 우리 후배들!',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-                designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
+            ]
+        },
+        {
+            title: '연세대 2단 리플렛',
+            category: 'leaflet',
+            description: '힘내라 우리 후배들!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
                 전달하기 위해 블루 컬러를 중심으로 전체적인 
                 톤앤매너를 구성했습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `
+            designApproach: `
 
                 외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
                 응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
                 원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
                 이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'wide',
-                image: 'images/연세대2단리플렛1.png',
-                detailImages: [
-                    'images/연세대2단리플렛5.png',
-                    'images/연세대2단리플렛1.png',
-                    'images/연세대2단리플렛2.png',
-                    'images/연세대2단리플렛3.png',
-                    'images/연세대2단리플렛4.png',
-                ]
-            },
-            {
-                title: '스타벅스 3단 리플렛',
-                category: 'leaflet',
-                description: '스타벅스와 함께 특별한 순간을.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-                designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
+            layout: 'wide',
+            image: 'images/연세대2단리플렛1.png',
+            detailImages: [
+                'images/연세대2단리플렛5.png',
+                'images/연세대2단리플렛1.png',
+                'images/연세대2단리플렛2.png',
+                'images/연세대2단리플렛3.png',
+                'images/연세대2단리플렛4.png',
+            ]
+        },
+        {
+            title: '스타벅스 3단 리플렛',
+            category: 'leaflet',
+            description: '스타벅스와 함께 특별한 순간을.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'wide',
-                image: 'images/스타벅스3단리플렛1.png',
-                detailImages: [
-                    'images/스타벅스3단리플렛5.png',
-                    'images/스타벅스3단리플렛1.png',
-                    'images/스타벅스3단리플렛2.png',
-                    'images/스타벅스3단리플렛3.png',
-                    'images/스타벅스3단리플렛4.png',
-                ]
-            },
-            {
-                title: '기업 명함 디자인',
-                category: 'Business card',
-                description: '작은 면적에 담긴 서로 다른 아이덴티티.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: '?????',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator',           // 사용 프로그램
-                designIntent: `각 브랜드의 로고, 컬러, 타이포그래피,
+            designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'wide',
+            image: 'images/스타벅스3단리플렛1.png',
+            detailImages: [
+                'images/스타벅스3단리플렛5.png',
+                'images/스타벅스3단리플렛1.png',
+                'images/스타벅스3단리플렛2.png',
+                'images/스타벅스3단리플렛3.png',
+                'images/스타벅스3단리플렛4.png',
+            ]
+        },
+        {
+            title: '기업 명함 디자인',
+            category: 'Business card',
+            description: '작은 면적에 담긴 서로 다른 아이덴티티.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: '?????',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `각 브랜드의 로고, 컬러, 타이포그래피,
                 이미지 톤 등 시각적 특징을 참고해 서로 다른
                 분위기의 명함 디자인을 구성하였습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `특히 앞·뒷면의 시각적 연결성과 실제 인쇄물을
+            designApproach: `특히 앞·뒷면의 시각적 연결성과 실제 인쇄물을
                 고려한 구성에 중점을 두어, 단순한 정보 전달물을
                 넘어 브랜드 이미지를 보여주는 하나의 비주얼
                 아이덴티티 매체로 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'wide',
-                image: 'images/기업명함제작1.png',
-                detailImages: [
-                    'images/기업명함제작1.png',
-                    'images/기업명함제작2.png',
-                ]
-            },
+            layout: 'wide',
+            image: 'images/기업명함제작1.png',
+            detailImages: [
+                'images/기업명함제작1.png',
+                'images/기업명함제작2.png',
+            ]
+        },
 
 
         ],
