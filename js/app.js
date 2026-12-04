@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         web: [
             {
-                title: '가상브랜드 CHERIE 웹사이트 메인배너 디자인 프로젝트',
+                title: 'CHERIE 코스메틱 웹사이트 메인배너 디자인',
                 category: 'Banner',
                 description: '당신의 무드를 말하는 단 하나의 컬러.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
