@@ -94,37 +94,6 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         },
         {
-            title: '연세대 2단 리플렛',
-            category: 'leaflet',
-            description: '힘내라 우리 후배들!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
-                전달하기 위해 블루 컬러를 중심으로 전체적인 
-                톤앤매너를 구성했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `
-
-                외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
-                응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
-                원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
-                이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/연세대2단리플렛1.png',
-            detailImages: [
-                'images/연세대2단리플렛5.png',
-                'images/연세대2단리플렛1.png',
-                'images/연세대2단리플렛2.png',
-                'images/연세대2단리플렛3.png',
-                'images/연세대2단리플렛4.png',
-            ]
-        },
-        {
             title: '공기업 취업특강 안내포스터 리디자인',
             category: 'Poster',
             description: '이제는 취업하세요!',
@@ -173,6 +142,37 @@ document.addEventListener('DOMContentLoaded', function () {
                 'images/스타벅스3단리플렛2.png',
                 'images/스타벅스3단리플렛3.png',
                 'images/스타벅스3단리플렛4.png',
+            ]
+        },
+        {
+            title: '연세대 2단 리플렛',
+            category: 'leaflet',
+            description: '힘내라 우리 후배들!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
+                전달하기 위해 블루 컬러를 중심으로 전체적인 
+                톤앤매너를 구성했습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `
+
+                외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
+                응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
+                원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
+                이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'wide',
+            image: 'images/연세대2단리플렛1.png',
+            detailImages: [
+                'images/연세대2단리플렛5.png',
+                'images/연세대2단리플렛1.png',
+                'images/연세대2단리플렛2.png',
+                'images/연세대2단리플렛3.png',
+                'images/연세대2단리플렛4.png',
             ]
         },
         {
