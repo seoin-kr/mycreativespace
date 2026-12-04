@@ -92,33 +92,6 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         },
         {
-            title: '공기업 취업특강 안내포스터 리디자인',
-            category: 'Poster',
-            description: '이제는 취업하세요!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
-                치환한 타이틀을 가장 먼저 보이도록 배치하여 
-                특강 참여가 참여자를 긍정적인 방향으로 
-                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `레드 계열의 컬러를 사용하여
-                가독성에 부담을 준다고 판단하여
-                블루 계열의 컬러를 사용함으로써
-                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/공기업취업특강포스터3.png',
-            detailImages: [
-                'images/공기업취업특강포스터2.png',
-                'images/공기업취업특강포스터1.png'
-            ]
-        },
-        {
             title: '연세대 2단 리플렛',
             category: 'leaflet',
             description: '힘내라 우리 후배들!',
@@ -147,6 +120,33 @@ document.addEventListener('DOMContentLoaded', function () {
                 'images/연세대2단리플렛2.png',
                 'images/연세대2단리플렛3.png',
                 'images/연세대2단리플렛4.png',
+            ]
+        },
+        {
+            title: '공기업 취업특강 안내포스터 리디자인',
+            category: 'Poster',
+            description: '이제는 취업하세요!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
+                치환한 타이틀을 가장 먼저 보이도록 배치하여 
+                특강 참여가 참여자를 긍정적인 방향으로 
+                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `레드 계열의 컬러를 사용하여
+                가독성에 부담을 준다고 판단하여
+                블루 계열의 컬러를 사용함으로써
+                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/공기업취업특강포스터3.png',
+            detailImages: [
+                'images/공기업취업특강포스터2.png',
+                'images/공기업취업특강포스터1.png'
             ]
         },
         {
