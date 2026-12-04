@@ -63,7 +63,9 @@ document.addEventListener('DOMContentLoaded', function () {
             image: 'images/덕진공원포스터1.png',
             detailImages: [
                 'images/덕진공원포스터1.png',
-                'images/덕진공원포스터2.png'
+                'images/덕진공원포스터2.png',
+                'images/덕진공원포스터3.png',
+
             ]
         },
         {
