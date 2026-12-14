@@ -42,6 +42,28 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const workData = {
         visual: [{
+            title: 'YENA [LOVE CATCHER] 앨범 커버 디자인',
+            category: 'Album Cover',
+            description: '사랑을 잡아채는 순간, Catch! catch!',
+            detailDescription: `YENA의 5번째 미니앨범 [LOVE CATCHER]를 가정해 디자인한 비공식 팬메이드 앨범 커버입니다. (비상업적 개인 작업)`,
+            format: '3000 × 3000 px / CD 패키지 · 스트리밍 커버',
+            role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
+            tools: 'Photoshop',
+            designIntent: `타이틀 'Catch! catch!'의 장난스럽고 사랑스러운 에너지를 한눈에 전달하는 데 집중했습니다.
+                손가락 사이로 시선을 마주치는 클로즈업 사진을 중심에 두고, 타이틀이 얼굴 위를 가로지르도록 배치해
+                '마음을 붙잡는 순간'을 시각적으로 표현했습니다.`,
+            designApproach: `첫 'Catch!'는 흐르는 필기체로, 두 번째 'catch!'는 별 장식을 넣은 버블 글자로 만들어 리듬감과 대비를 주었습니다.
+                레터링에는 크롬처럼 반짝이는 질감과 핑크 그림자를 더해 사진의 핑크 톤과 어울리게 했고,
+                전체에 필름 노이즈를 입혀 Y2K 감성을 살렸습니다. 앨범 정보는 얇은 산세리프로 작게 정리해 레터링이 돋보이도록 했습니다.`,
+            layout: 'portrait',
+            image: 'images/work/yena-album-cd-thumb.webp',
+            detailImages: [
+                'images/work/yena-album-cd-thumb.webp',
+                'images/work/yena-album-cover.jpg',
+                'images/work/yena-album-phone.jpg'
+            ]
+        },
+        {
             title: '덕진공원의 밤 홍보포스터',
             category: 'Poster',
             description: '달빛이 연못에 내려앉는 시간.',
@@ -60,10 +82,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
                 심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'portrait',
-            image: 'images/덕진공원포스터1.png',
+            image: 'images/work/deokjin-poster1-thumb.webp',
             detailImages: [
-                'images/덕진공원포스터2.png',
-                'images/덕진공원포스터3.png',
+                'images/work/deokjin-poster1-thumb.webp',
+                'images/work/deokjin-poster2.jpg',
+                'images/work/deokjin-poster3.jpg',
 
             ]
         },
@@ -86,10 +109,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 유지하면서도 활기찬 청년을 보여주는 일러스트 요소를
                 활용하여 친근하고 적극적인 분위기를 표현했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'portrait',
-            image: 'images/청년창업지원포스터3.png',
+            image: 'images/work/youth-startup-poster3-thumb.webp',
             detailImages: [
-                'images/청년창업지원포스터2.png',
-                'images/청년창업지원포스터1.png'
+                'images/work/youth-startup-poster2.jpg',
+                'images/work/youth-startup-poster1.jpg'
             ]
         },
         {
@@ -113,15 +136,15 @@ document.addEventListener('DOMContentLoaded', function () {
                 블루 계열의 컬러를 사용함으로써
                 이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'portrait',
-            image: 'images/공기업취업특강포스터3.png',
+            image: 'images/work/job-lecture-poster3-thumb.webp',
             detailImages: [
-                'images/공기업취업특강포스터2.png',
-                'images/공기업취업특강포스터1.png'
+                'images/work/job-lecture-poster2.jpg',
+                'images/work/job-lecture-poster1.jpg'
             ]
         },
         {
             title: '스타벅스 3단 리플렛',
-            category: 'leaflet',
+            category: 'Leaflet',
             description: '스타벅스와 함께 특별한 순간을.',
             // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
             detailDescription: ``,
@@ -134,18 +157,18 @@ document.addEventListener('DOMContentLoaded', function () {
 `,    // 작업의 목적 · 대상 · 전달할 메시지
             designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'wide',
-            image: 'images/스타벅스3단리플렛1.png',
+            image: 'images/work/starbucks-leaflet1-thumb.webp',
             detailImages: [
-                'images/스타벅스3단리플렛5.png',
-                'images/스타벅스3단리플렛1.png',
-                'images/스타벅스3단리플렛2.png',
-                'images/스타벅스3단리플렛3.png',
-                'images/스타벅스3단리플렛4.png',
+                'images/work/starbucks-leaflet5.jpg',
+                'images/work/starbucks-leaflet1.jpg',
+                'images/work/starbucks-leaflet2.jpg',
+                'images/work/starbucks-leaflet3.jpg',
+                'images/work/starbucks-leaflet4.jpg',
             ]
         },
         {
             title: '연세대 2단 리플렛',
-            category: 'leaflet',
+            category: 'Leaflet',
             description: '힘내라 우리 후배들!',
             // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
             detailDescription: ``,
@@ -165,18 +188,18 @@ document.addEventListener('DOMContentLoaded', function () {
                 원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
                 이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'wide',
-            image: 'images/연세대2단리플렛1.png',
+            image: 'images/work/yonsei-leaflet1-thumb.webp',
             detailImages: [
-                'images/연세대2단리플렛5.png',
-                'images/연세대2단리플렛1.png',
-                'images/연세대2단리플렛2.png',
-                'images/연세대2단리플렛3.png',
-                'images/연세대2단리플렛4.png',
+                'images/work/yonsei-leaflet5.jpg',
+                'images/work/yonsei-leaflet1.jpg',
+                'images/work/yonsei-leaflet2.jpg',
+                'images/work/yonsei-leaflet3.jpg',
+                'images/work/yonsei-leaflet4.jpg',
             ]
         },
         {
             title: '민생회복소비쿠폰 카드뉴스',
-            category: 'Card news',
+            category: 'Card News',
             description: '일상에 닿는 정책의 언어.',
             // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
             detailDescription: ``,
@@ -194,16 +217,16 @@ document.addEventListener('DOMContentLoaded', function () {
                 신청을 유도하고, 정보를 직관적으로 인지할 수 있도록
                 일러스트 요소를 활용했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
             layout: 'portrait',
-            image: 'images/민생회복7.png',
+            image: 'images/work/coupon-cardnews7-thumb.webp',
             detailImages: [
-                'images/민생회복7.png',
-                'images/민생회복8.png',
-                'images/민생회복1.jpg',
-                'images/민생회복2.jpg',
-                'images/민생회복3.jpg',
-                'images/민생회복4.jpg',
-                'images/민생회복5.jpg',
-                'images/민생회복6.jpg'
+                'images/work/coupon-cardnews7.jpg',
+                'images/work/coupon-cardnews8.jpg',
+                'images/work/coupon-cardnews1-jpg.jpg',
+                'images/work/coupon-cardnews2-jpg.jpg',
+                'images/work/coupon-cardnews3-jpg.jpg',
+                'images/work/coupon-cardnews4-jpg.jpg',
+                'images/work/coupon-cardnews5-jpg.jpg',
+                'images/work/coupon-cardnews6-jpg.jpg'
 
             ]
         },
@@ -213,7 +236,7 @@ document.addEventListener('DOMContentLoaded', function () {
         web: [
             {
                 title: 'CHERIE 코스메틱 웹사이트 메인배너 디자인',
-                category: 'Banner',
+                category: 'Web Banner',
                 description: '당신의 무드를 말하는 단 하나의 컬러.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -232,17 +255,18 @@ document.addEventListener('DOMContentLoaded', function () {
                 굵은 산세리프 제목에 가는 필기체를 겹쳐 형태의 대비를 주었으며 
                 제목 아래에 설명과 컬렉션 이동 버튼을 배치해 읽는 순서를 정리했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
                 layout: 'portrait',
-                image: 'images/CHERIE 가상브랜드히어로배너1.png',
+                image: 'images/work/cherie-banner1-thumb.webp',
                 detailImages: [
-                    'images/CHERIE 가상브랜드히어로배너2.jpg'
+                    'images/work/cherie-banner1-thumb.webp',
+                    'images/work/cherie-banner2-jpg.jpg'
                 ]
             },
             {
                 title: 'IOPE 맨즈 웹사이트 & 상세페이지 리디자인 프로젝트',
-                category: 'Web Design, Detailed Page',
+                category: 'Web · Detail Page',
                 description: '남자의 스킨케어, 하나로 완성되는 자신감.',
                 detailDescription: ``,
-                format: '1920 * 5390 px' & '860 * 16775 px',
+                format: '1920 * 5390 px / 860 * 16775 px',
                 role: '디자인 / 개인 작업 100%',
                 tools: 'Figma · ChatGPT',
                 designIntent: `간편하면서도 효과적인 피부 관리를 원하는 사용자를 위해 ‘하나로 충분한 스킨케어’라는 메시지를 시각적으로 전달하고자 했습니다.
@@ -258,8 +282,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 정보가 이어지는 구간 사이에는 제품 사진을 에디토리얼 무드로 배치하고, 주요 기능과 성분은 아이콘과 도식으로 시각화했습니다.
                 하단에는 제형의 질감과 손등에 덜어낸 모습을 차례로 보여주어 제품을 어떻게 사용할지 떠올릴 수 있도록 했습니다.`,
                 layout: 'wide',
-                image: 'images/아이오페맨즈웹사이트1.png',
-                detailImages: ['images/아이오페맨즈웹사이트2.png', 'images/아이오페 상세페이지2.png'],
+                image: 'images/work/iope-web1-thumb.webp',
+                detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.jpg', 'images/work/iope-detail2.jpg'],
                 projectUrl: ''
             },
 
@@ -270,7 +294,7 @@ document.addEventListener('DOMContentLoaded', function () {
             {
                 slug: 'fold',
                 title: 'fold',
-                category: 'Branding',
+                category: 'Naming · Logo',
                 description: '겹겹이 쌓이는 일상의 따뜻함과 소중함을 담은 베이커리 브랜드',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -281,15 +305,15 @@ document.addEventListener('DOMContentLoaded', function () {
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
-                image: 'images/fold-thumb.png',
+                image: 'images/work/fold-thumb.webp',
                 detailImages: [
-                    'images/fold.png'
+                    'images/work/fold.jpg'
                 ]
             },
             {
                 slug: 'burgerclub',
                 title: 'BURGERCLUB',
-                category: 'Branding',
+                category: 'Brand Identity · Package',
                 description: '편하게 맛있는 버거를 마음껏 먹고 싶은 사람들을 위한 수제버거 브랜드',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -300,14 +324,14 @@ document.addEventListener('DOMContentLoaded', function () {
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
-                image: 'images/burgerclub-thumb.png',
+                image: 'images/work/burgerclub-thumb.webp',
                 detailImages: [
-                    'images/burgerclub.png'
+                    'images/work/burgerclub.jpg'
                 ]
             },
             {
                 title: '올리브베러 리브랜딩 & 패키지 디자인 프로젝트',
-                category: 'Web Design',
+                category: 'Rebranding · Package',
                 description: '나에게 필요한 웰니스를 찾다.',
                 detailDescription: ``,
                 format: 'Desktop 메인 페이지',
@@ -318,8 +342,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 designApproach: `사용자가 자신의 생활에 맞춰 상품을 살펴볼 수 있도록 하루의 상황을 보여주는 이미지 옆에 관련 제품을 배치했습니다.
                 이어 식탁 준비·홈트레이닝·휴식 공간을 다룬 팁을 제공해 제품의 사용 장면을 제안하고, 하단에는 이벤트와 매장 정보를 배치해 브랜드 탐색으로 이어지도록 구성했습니다.`,
                 layout: 'wide',
-                image: 'images/올리브베러웹사이트1.png',
-                detailImages: ['images/올리브베러웹사이트2.png'],
+                image: 'images/work/olivebetter-web1-thumb.webp',
+                detailImages: ['images/work/olivebetter-web2.jpg'],
                 projectUrl: ''
             }
         ],
@@ -327,7 +351,7 @@ document.addEventListener('DOMContentLoaded', function () {
         motion: [
             {
                 title: '한국수목원정원관리원 공모전 생성형 AI 활용 (숏폼 부문)',
-                category: 'Video',
+                category: 'AI Short-form',
                 description: '한국수목원정원관리원의 역할을 캐릭터로 풀어낸 생성형 AI 숏폼',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -351,24 +375,24 @@ document.addEventListener('DOMContentLoaded', function () {
                 projectUrl: '',                // 상세 페이지가 있으면 주소 입력
 
                 layout: 'wide',
-                image: 'images/한수정썸네일1.png',
+                image: 'images/work/kna-shortform1-thumb.webp',
 
                 // ★ 여기 수정: 실제 영상 파일 경로로 변경
                 youtubeId: '51oUgEjIf9U',
                 videoPortrait: true, // 모달 미리보기: 9:16 세로형, 수목원 영상과 동일한 높이
 
                 detailImages: [
-                    'images/한수정썸네일1.png',
-                    'images/한수정썸네일2.png',
-                    'images/한수정썸네일3.png',
-                    'images/한수정썸네일4.png',
-                    'images/한수정썸네일5.png',
-                    'images/한수정썸네일6.png'
+                    'images/work/kna-shortform1.jpg',
+                    'images/work/kna-shortform2.jpg',
+                    'images/work/kna-shortform3.jpg',
+                    'images/work/kna-shortform4.jpg',
+                    'images/work/kna-shortform5.jpg',
+                    'images/work/kna-shortform6.jpg'
                 ]
             },
             {
                 title: 'G-MARKET 2D 30s 모션그래픽',
-                category: 'Motion',
+                category: 'Motion Graphics',
                 description: '검색부터 선택까지, 쇼핑의 흐름을 담은 2D 모션그래픽',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -396,17 +420,17 @@ document.addEventListener('DOMContentLoaded', function () {
                 projectUrl: '',                // 상세 페이지가 있으면 주소 입력
 
                 layout: 'wide',
-                image: 'images/지마켓썸네일1.png',
+                image: 'images/work/gmarket1-thumb.webp',
 
                 // YouTube 공유 주소의 영상 ID
                 youtubeId: 'F6jmoRrXnYE',
 
                 detailImages: [
-                    'images/지마켓썸네일2.png'
+                    'images/work/gmarket2.jpg'
                 ]
             }, {
                 title: '넷플릭스 인트로 활용 식전영상',
-                category: 'Video',
+                category: 'Video Editing',
                 description: '두 사람의 이야기가 한 편의 시리즈가 되다.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -430,19 +454,22 @@ document.addEventListener('DOMContentLoaded', function () {
                 projectUrl: '',                // 상세 페이지가 있으면 주소 입력
 
                 layout: 'wide',
-                image: 'images/넷플릭스1.png',
+                image: 'images/work/netflix1-thumb.webp',
 
                 // YouTube 공유 주소의 영상 ID
                 youtubeId: 'IDifG2mUUxw',
 
                 detailImages: [
-                    'images/넷플릭스2.png'
+                    'images/work/netflix2.jpg'
                 ]
             }
         ]
 
 
     };
+
+    // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
+    const RATIO = { "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.jpg": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.jpg": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.jpg": 1.25, "images/work/deokjin-poster3.jpg": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.3731, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.jpg": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/yonsei-leaflet1-thumb.webp": 0.8, "images/work/yonsei-leaflet1.jpg": 0.8003, "images/work/yonsei-leaflet2.jpg": 0.8, "images/work/yonsei-leaflet3.jpg": 0.7078, "images/work/yonsei-leaflet4.jpg": 0.7078, "images/work/yonsei-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {
@@ -461,11 +488,32 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
     /* =========================================================
-       04. Work 요소
+       04. 공통 / 모션 설정
        ========================================================= */
 
-    const workTabs = document.querySelectorAll('.work-tabs button');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const HAS_GSAP = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
+    const MOTION = HAS_GSAP && !reducedMotion.matches;
+    const EASE = 'power3.out';
+    if (HAS_GSAP) gsap.registerPlugin(ScrollTrigger);
 
+    function esc(value) {
+        return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+    }
+    function paragraphs(text) {
+        return String(text || '').split(/\n\s*\n/).map(function (p) {
+            return p.replace(/\s*\n\s*/g, ' ').trim();
+        }).filter(Boolean);
+    }
+
+    /* =========================================================
+       05. Work 목록: 가로 슬라이드 (Swiper)
+       ========================================================= */
+
+    const CATS = { visual: 'Visual', web: 'Web', branding: 'Branding', motion: 'Video' };
+    const workTabs = document.querySelectorAll('.work-tabs button');
     const workPanels = {
         visual: document.getElementById('panel-visual'),
         web: document.getElementById('panel-web'),
@@ -473,12 +521,16 @@ document.addEventListener('DOMContentLoaded', function () {
         motion: document.getElementById('panel-motion')
     };
 
-    const modal = document.getElementById('project-modal');
-    let currentSwiper = null;
-
-    /* =========================================================
-       05. Work 카드 생성 / 데이터 순서 유지
-       ========================================================= */
+    // 상세 페이지 이전/다음 이동을 위해 전체 작업을 한 줄로 모읍니다.
+    const allWorks = [];
+    Object.keys(CATS).forEach(function (cat) {
+        (workData[cat] || []).forEach(function (w, i) {
+            allWorks.push(Object.assign({ _cat: cat, _index: i }, w));
+        });
+    });
+    document.querySelectorAll('[data-work-total]').forEach(function (el) {
+        el.textContent = String(allWorks.length).padStart(2, '0');
+    });
 
     const workSwipers = {};
 
@@ -628,6 +680,14 @@ document.addEventListener('DOMContentLoaded', function () {
                         enabled: true,
                         onlyInViewport: true
                     },
+                    // 트랙패드 두 손가락 가로 스와이프(또는 가로 휠)로 넘기기.
+                    // 위아래 스크롤은 그대로 페이지를 내립니다.
+                    mousewheel: {
+                        forceToAxis: true,
+                        sensitivity: 1,
+                        thresholdDelta: 12,
+                        thresholdTime: 350
+                    },
                     a11y: {
                         enabled: true,
                         prevSlideMessage: '이전 작업물',
@@ -678,733 +738,247 @@ document.addEventListener('DOMContentLoaded', function () {
                     return;
                 }
 
-                openProjectModal(
-                    card.dataset.category,
-                    Number(card.dataset.index)
-                );
+                openProjectModal(allWorks.findIndex(function (w) {
+                    return w._cat === card.dataset.category && w._index === Number(card.dataset.index);
+                }));
             });
         });
     }
 
     /* =========================================================
-       07. 카테고리 전환
+       06. 카테고리 전환
        ========================================================= */
 
-    function switchCategory(category) {
-        const targetPanel = workPanels[category];
-        if (!targetPanel) return;
+    let currentCat = null;
 
-        const currentPanel =
-            document.querySelector('.work-grid.is-active');
-
-        workTabs.forEach(function (button) {
-            const isActive = button.dataset.category === category;
-
-            button.setAttribute('aria-selected', String(isActive));
-            button.classList.toggle('is-active', isActive);
-            button.tabIndex = isActive ? 0 : -1;
+    function revealIn(panel) {
+        const items = panel.querySelectorAll('.work-card-button');
+        if (!MOTION) {
+            items.forEach(function (el) { el.style.opacity = 1; el.style.transform = 'none'; });
+            return;
+        }
+        gsap.fromTo(items, { opacity: 0, y: 32 }, {
+            opacity: 1, y: 0, duration: .8, ease: EASE, stagger: .08, overwrite: true
         });
+    }
 
+    // Shift + 세로 휠로 작업을 넘길 때 페이지까지 같이 내려가지 않게 막습니다.
+    Object.values(workPanels).forEach(function (panel) {
+        if (!panel) return;
+        panel.addEventListener('wheel', function (e) {
+            if (e.shiftKey && e.target.closest('.work-swiper')) { e.preventDefault(); e.stopPropagation(); }
+        }, { passive: false });
+    });
+
+    function switchCategory(cat, focus) {
+        const targetPanel = workPanels[cat];
+        if (!targetPanel || cat === currentCat) return;
+        const first = currentCat === null;
+        currentCat = cat;
+        workTabs.forEach(function (button) {
+            const on = button.dataset.category === cat;
+            button.setAttribute('aria-selected', String(on));
+            button.classList.toggle('is-active', on);
+            button.tabIndex = on ? 0 : -1;
+            if (on && focus) button.focus();
+        });
         Object.values(workPanels).forEach(function (panel) {
             if (!panel) return;
-
-            if (typeof gsap !== 'undefined') {
-                gsap.killTweensOf(panel);
-            }
-
-            const isActive = panel === targetPanel;
-
-            panel.hidden = !isActive;
-            panel.classList.toggle('is-active', isActive);
+            const on = panel === targetPanel;
+            panel.hidden = !on;
+            panel.classList.toggle('is-active', on);
         });
-
-        activateWorkSwiper(category);
-
-        if (typeof gsap !== 'undefined') {
-            if (currentPanel === targetPanel) {
-                gsap.set(targetPanel, {
-                    opacity: 1,
-                    y: 0
-                });
-            } else {
-                gsap.fromTo(
-                    targetPanel,
-                    {
-                        opacity: 0,
-                        y: 20
-                    },
-                    {
-                        opacity: 1,
-                        y: 0,
-                        duration: 0.45,
-                        ease: 'power3.out'
-                    }
-                );
-            }
-        }
+        activateWorkSwiper(cat);
+        if (!first) revealIn(targetPanel);
+        if (HAS_GSAP) ScrollTrigger.refresh();
+        pageScroll.resize();
     }
 
     /* =========================================================
-       08. 프로젝트 모달 열기
+       07. 작업 상세 모달
        ========================================================= */
 
-    const reducedMotion = window.matchMedia(
-        '(prefers-reduced-motion: reduce)'
-    );
+    const page = document.getElementById('work-page');
+    let pageIndex = 0;
+    let lastFocus = null;
 
-    let modalClosing = false;
-    let returnFocus = null;
-    let originalOverflow = '';
-    let backgroundState = [];
+    function factRow(label, value) {
+        return value ? '<div><dt>' + label + '</dt><dd>' + esc(value) + '</dd></div>' : '';
+    }
+    function processRow(label, text) {
+        const ps = paragraphs(text);
+        return ps.length
+            ? '<div><dt>' + label + '</dt><dd>' + ps.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</dd></div>'
+            : '';
+    }
 
-    function openProjectModal(category, index) {
-        const project =
-            workData[category] &&
-            workData[category][index];
+    function fillWorkPage(i) {
+        pageIndex = (i + allWorks.length) % allWorks.length;
+        const w = allWorks[pageIndex];
+        const cat = w._cat;
+        const catLabel = (w.category && !w.category.startsWith(CATS[cat]))
+            ? CATS[cat] + ' · ' + w.category : (w.category || CATS[cat]);
 
-        if (!project) return;
-        if (!modal || modalClosing) return;
+        document.getElementById('wp-count').textContent =
+            String(pageIndex + 1).padStart(2, '0') + ' / ' + String(allWorks.length).padStart(2, '0');
+        document.getElementById('wp-category').textContent = catLabel;
+        document.getElementById('wp-title').textContent = w.title;
+        document.getElementById('wp-desc').innerHTML =
+            paragraphs(w.detailDescription || w.description).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
-        const overlay = modal.querySelector('.modal-overlay');
-        const container = modal.querySelector('.modal-container');
+        const third = cat === 'motion' ? ['RUNNING TIME', w.duration]
+            : cat === 'branding' ? ['SCOPE', w.scope] : ['FORMAT', w.format];
+        document.getElementById('wp-facts').innerHTML =
+            factRow('PROJECT TYPE', catLabel) + factRow(third[0], third[1]) +
+            factRow('ROLE · CONTRIBUTION', w.role) + factRow('TOOLS', w.tools);
 
-        if (!overlay || !container) return;
+        let process = '';
+        if (cat === 'motion') process = processRow('기획 의도 · 제작 과정', w.productionNotes);
+        else if (cat === 'branding') process = processRow('브랜드 콘셉트', w.brandConcept) + processRow('아이덴티티 전개', w.identityNotes);
+        else process = processRow('디자인 의도', w.designIntent) + processRow('표현 방식 · 제작 과정', w.designApproach);
+        document.getElementById('wp-process').innerHTML = process;
+        document.getElementById('wp-process-wrap').hidden = !process;
 
-        if (!modal.classList.contains('is-open')) {
-            returnFocus = document.activeElement;
-            originalOverflow = document.body.style.overflow;
+        const link = document.getElementById('wp-link');
+        const yt = youtubeWatchUrl(w);
+        if (yt) { link.href = yt; link.textContent = '유튜브에서 영상 보기 ↗'; link.hidden = false; }
+        else if (w.projectUrl) { link.href = w.projectUrl; link.textContent = '프로젝트 자세히 보기 ↗'; link.hidden = false; }
+        else link.hidden = true;
 
-            backgroundState = Array.from(document.body.children)
-                .filter(function (el) {
-                    return (
-                        el !== modal &&
-                        !['SCRIPT', 'STYLE'].includes(el.tagName)
-                    );
-                })
-                .map(function (el) {
-                    const state = [el, el.inert];
-                    el.inert = true;
-                    return state;
-                });
-        }
-
-        if (currentSwiper) {
-            currentSwiper.destroy(true, true);
-            currentSwiper = null;
-        }
-
-        const fields = {
-            'modal-title': project.title,
-            'modal-category': project.category,
-            'modal-description':
-                typeof project.detailDescription === 'string' &&
-                    project.detailDescription.trim()
-                    ? project.detailDescription.trim()
-                    : project.description,
-            'modal-type': project.category,
-            'modal-type-2': project.category
-        };
-
-        Object.keys(fields).forEach(function (id) {
-            const el = document.getElementById(id);
-            if (el) el.textContent = fields[id];
-        });
-
-        const isMotion = category === 'motion';
-        modal.classList.toggle('modal--motion', isMotion);
-        modal.classList.toggle('modal--branding', category === 'branding');
-        modal.classList.toggle('modal--visual', category === 'visual');
-        modal.classList.add('modal--details');
-        // 각 작업의 데이터로 정보 영역을 새로 구성합니다.
-        const facts = modal.querySelector('.modal-facts');
-        const factItems = [
-            ['PROJECT TYPE', project.category],
-            isMotion
-                ? ['RUNNING TIME', project.duration || '러닝타임을 입력해 주세요.']
-                : category === 'branding'
-                    ? ['SCOPE', project.scope || '브랜드 작업 범위를 입력해 주세요.']
-                    : ['FORMAT', project.format || '작업 규격과 매체를 입력해 주세요.'],
-            ['ROLE · CONTRIBUTION', project.role || '담당 역할과 기여도를 입력해 주세요.'],
-            ['TOOLS', project.tools || '사용 프로그램을 입력해 주세요.']
-        ];
-        if (facts) {
-            facts.replaceChildren();
-            factItems.forEach(function (entry) {
-                const item = document.createElement('div');
-                const label = document.createElement('dt');
-                const value = document.createElement('dd');
-                label.textContent = entry[0];
-                value.textContent = entry[1];
-                item.append(label, value);
-                facts.appendChild(item);
-            });
-        }
-        const processHeading = modal.querySelector('.process-heading');
-        if (processHeading) processHeading.hidden = true;
-        const process = document.getElementById('project-process');
-        const sections = isMotion ? [
-            ['기획 의도 · 제작 과정', project.productionNotes,
-                '기획 의도, 표현 방식, 제작 과정에서 고민한 내용을 적어 주세요.']
-        ] : category === 'branding' ? [
-            ['브랜드 콘셉트', project.brandConcept,
-                project.title + '의 브랜드 가치, 타깃과 핵심 콘셉트를 적어 주세요.'],
-            ['아이덴티티 전개', project.identityNotes,
-                '로고의 의미, 컬러와 서체 선정 이유, 패키지와 응용 디자인으로 이어지는 방식을 적어 주세요.']
-        ] : [
-            ['디자인 의도', project.designIntent,
-                project.title + '의 제작 목적, 대상과 전달할 메시지를 적어 주세요.'],
-            ['표현 방식 · 제작 과정', project.designApproach,
-                '이 작업의 컬러, 서체, 이미지와 레이아웃을 선택한 이유와 제작 과정을 적어 주세요.']
-        ];
-        if (process) {
-            process.replaceChildren();
-            sections.forEach(function (section) {
-                const item = document.createElement('div');
-                const heading = document.createElement('dt');
-                const body = document.createElement('dd');
-                heading.textContent = section[0];
-                body.textContent = (section[1] || '').trim() || section[2];
-                item.append(heading, body);
-                process.appendChild(item);
-            });
-        }
-        const sampleNote = modal.querySelector('.sample-note');
-        if (sampleNote) sampleNote.hidden = true;
-        const detailLink = document.getElementById('motion-detail-link');
-        if (detailLink) {
-            detailLink.hidden = true;
-            detailLink.removeAttribute('href');
-            if (project.projectUrl) {
-                try {
-                    const url = new URL(project.projectUrl, window.location.href);
-                    if (['http:', 'https:'].includes(url.protocol)) {
-                        detailLink.href = url.href;
-                        detailLink.hidden = false;
-                    }
-                } catch (error) { /* 주소를 입력할 때까지 버튼 숨김 */ }
-            }
-        }
-        const player = document.getElementById('motion-player');
-        const previousVideo = document.getElementById('modal-video');
-        const youtubeId = /^[A-Za-z0-9_-]{11}$/.test(project.youtubeId || '')
-            ? project.youtubeId : '';
-        const hasVideo = isMotion && Boolean(youtubeId || project.videoSrc);
-        if (player) player.hidden = !hasVideo;
-        if (previousVideo) {
-            stopModalVideo(previousVideo);
-            // 매번 새 플레이어를 사용해 이전 영상의 로딩/오류 이벤트가 섞이지 않게 합니다.
-            const video = document.createElement(hasVideo && youtubeId ? 'div' : 'video');
-            video.id = 'modal-video';
-            video.controls = true;
-            video.playsInline = true;
-            video.preload = 'metadata';
-            previousVideo.replaceWith(video);
-            const errorNote = document.getElementById('modal-video-error');
-            if (errorNote) errorNote.hidden = true;
-            if (hasVideo && youtubeId) {
-                // 영상 소개는 모달에서 확인하고, 재생은 유튜브 새 탭에서 합니다.
-                video.style.cssText = 'display:block;width:100%;';
-                const url = youtubeWatchUrl(project);
-                const thumbnailLink = document.createElement('a');
-                thumbnailLink.href = url;
-                thumbnailLink.target = '_blank';
-                thumbnailLink.rel = 'noopener noreferrer';
-                thumbnailLink.setAttribute('aria-label', project.title + ' — 유튜브에서 영상 보기 (새 탭)');
-                thumbnailLink.style.cssText = 'position:relative;display:block;width:100%;overflow:hidden;border-radius:12px;background:#111;text-decoration:none;';
-                const thumbnail = document.createElement('img');
-                thumbnail.src = project.image;
-                thumbnail.alt = project.title + ' 영상 썸네일';
-                thumbnail.style.cssText = 'display:block;width:100%;height:auto;';
-                if (project.videoPortrait === true) {
-                    // 세로형 원본을 자르지 않고, 미리보기 높이만 줄입니다.
-                    video.style.display = 'flex';
-                    video.style.justifyContent = 'center';
-                    thumbnailLink.style.width = 'auto';
-                    thumbnailLink.style.height = 'min(50dvh, 450px)';
-                    thumbnailLink.style.maxWidth = '100%';
-                    thumbnailLink.style.aspectRatio = '9 / 16';
-                    thumbnail.style.width = '100%';
-                    thumbnail.style.height = '100%';
-                    thumbnail.style.objectFit = 'contain';
-                    thumbnail.style.objectPosition = 'center';
-                }
-                const playIcon = document.createElement('span');
-                playIcon.textContent = '▶';
-                playIcon.setAttribute('aria-hidden', 'true');
-                playIcon.style.cssText = 'position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:68px;height:68px;padding-left:4px;box-sizing:border-box;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:26px;pointer-events:none;';
-                thumbnailLink.append(thumbnail, playIcon);
-                video.append(thumbnailLink);
-            } else if (hasVideo) {
-                video.poster = project.image;
-                video.addEventListener('loadedmetadata', function () {
-                    if (errorNote) errorNote.hidden = true;
-                });
-                video.addEventListener('error', function () {
-                    if (!video.error || !errorNote || !video.isConnected) return;
-                    const reasons = {
-                        1: '영상 로딩이 중단됐습니다.',
-                        2: '영상 파일을 읽지 못했습니다.',
-                        3: '영상 데이터를 재생하지 못했습니다.',
-                        4: '영상 파일을 찾지 못했거나 지원되지 않는 형식입니다.'
-                    };
-                    errorNote.textContent = (reasons[video.error.code] ||
-                        '영상을 불러오지 못했습니다.') + ' 파일: ' + project.videoSrc;
-                    errorNote.hidden = false;
-                });
-                // index.html을 기준으로 해석되는 기존 프로젝트 경로를 그대로 사용합니다.
-                video.src = project.videoSrc;
-                video.load();
-            }
-        }
-        const gallery = document.getElementById('project-detail-swiper');
-        if (gallery) {
-            ['width', 'max-width', 'height'].forEach(function (name) { gallery.style.removeProperty(name); });
-            gallery.hidden = hasVideo;
-        }
-        const galleryMeta = modal.querySelector('.modal-swiper-meta');
-        if (galleryMeta) galleryMeta.hidden = hasVideo;
-        const description = modal.querySelector('.modal-description');
-        if (description) description.hidden = false;
-
-        const wrapper = document.getElementById('modal-slides');
-        if (!wrapper) return;
-
-        wrapper.replaceChildren();
-        // 이전 브랜딩 미리보기에서 지정한 스타일을 다음 작품으로 넘기지 않습니다.
-        ['display', 'height', 'transform'].forEach(function (name) {
-            wrapper.style.removeProperty(name);
-        });
-
-        const images =
-            project.detailImages && project.detailImages.length
-                ? project.detailImages
-                : [project.image];
-
-        // 긴 브랜딩 이미지 한 장은 Swiper 높이 계산 없이 모달 내부에서 스크롤합니다.
-        const isSingleBranding = category === 'branding' && images.length === 1;
-        modal.querySelectorAll('.modal-gallery-shell > .modal-nav').forEach(function (button) {
-            button.hidden = hasVideo || isSingleBranding;
-        });
-        if (isSingleBranding) {
-            if (gallery) {
-                gallery.style.setProperty('height', 'auto', 'important');
-                gallery.style.setProperty('width', '100%', 'important');
-            }
-            wrapper.style.setProperty('display', 'block', 'important');
-            wrapper.style.setProperty('height', 'auto', 'important');
-            wrapper.style.setProperty('transform', 'none', 'important');
-            const counter = document.getElementById('modal-slide-count');
-            if (counter) counter.textContent = '01 / 01';
-        }
-
-        images.forEach(function (src, i) {
-            const slide = document.createElement('div');
-            slide.className = 'swiper-slide';
-
-            const img = document.createElement('img');
-
-            img.alt =
-                project.title + ' 상세 이미지 ' + (i + 1);
-
-            img.style.cssText =
-                'display:block;max-width:100%;max-height:100%;' +
-                'width:auto;height:auto;object-fit:contain';
-
-            if (isSingleBranding) {
-                slide.style.cssText = 'display:block;width:100%;height:auto;padding:0;';
-                img.style.cssText = 'display:block;width:100%!important;height:auto!important;' +
-                    'max-width:100%!important;max-height:none!important;';
-            }
-
-            let fallbackUsed = false;
-            let detailRetried = false;
-
-            img.addEventListener('error', function () {
-                if (category === 'branding' && !detailRetried) {
-                    detailRetried = true;
-                    const retryUrl = new URL(src, document.baseURI);
-                    retryUrl.searchParams.set('detailRetry', String(Date.now()));
-                    img.src = retryUrl.href;
-                    return;
-                }
-                if (category !== 'branding' && !fallbackUsed && src !== project.image) {
-                    fallbackUsed = true;
-                    img.src = project.image;
-                } else {
-                    img.hidden = true;
-                    img.style.display = 'none';
-
-                    const note = document.createElement('p');
-                    note.textContent =
-                        '상세 이미지를 불러오지 못했습니다.';
-
-                    slide.appendChild(note);
-                }
-            });
-
-            img.addEventListener('load', function () {
-                const isLandscapeVisual = category === 'visual' && img.naturalWidth > img.naturalHeight;
-                img.classList.toggle('visual-landscape', isLandscapeVisual);
-                if (category === 'visual') {
-                    const frame = document.getElementById('project-detail-swiper');
-                    frame.style.setProperty('width', '100%', 'important');
-                    frame.style.setProperty('max-width', '700px', 'important');
-                    frame.style.setProperty('height', '500px', 'important');
-                    slide.style.setProperty('height', '500px', 'important');
-                    slide.style.setProperty('padding', '0', 'important');
-                    slide.style.setProperty('overflow', 'hidden', 'important');
-                    img.style.setProperty('width', isLandscapeVisual ? '100%' : 'auto', 'important');
-                    img.style.setProperty('height', isLandscapeVisual ? '500px' : 'auto', 'important');
-                    img.style.setProperty('max-width', '100%', 'important');
-                    img.style.setProperty('max-height', '500px', 'important');
-                    img.style.setProperty('object-fit', isLandscapeVisual ? 'cover' : 'contain', 'important');
-                    img.style.setProperty('object-position', 'center', 'important');
-                }
-                if (currentSwiper && !currentSwiper.destroyed) {
-                    currentSwiper.updateAutoHeight(0);
-                }
-            });
-
-            if (category === 'branding') {
-                const detailUrl = new URL(src, document.baseURI);
-                detailUrl.searchParams.set('detailVersion', '20261201');
-                img.src = detailUrl.href;
-            } else {
-                img.src = src;
-            }
-
-            slide.appendChild(img);
-            wrapper.appendChild(slide);
-        });
-
-        Object.values(workSwipers).forEach(function (swiper) {
-            if (swiper.keyboard) swiper.keyboard.disable();
-        });
-
-        modal.hidden = false;
-        modal.classList.add('is-open');
-        modal.setAttribute('aria-hidden', 'false');
-
-        pageScroll.stop();
-        document.body.style.overflow = 'hidden';
-        container.scrollTop = 0;
-
-        if (
-            typeof gsap !== 'undefined' &&
-            !reducedMotion.matches
-        ) {
-            gsap.killTweensOf([overlay, container]);
-
-            gsap.fromTo(
-                overlay,
-                { opacity: 0 },
-                { opacity: 1, duration: 0.25 }
-            );
-
-            gsap.fromTo(
-                container,
-                {
-                    opacity: 0,
-                    y: 24,
-                    scale: 0.98
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    scale: 1,
-                    duration: 0.35,
-                    ease: 'power2.out'
-                }
-            );
+        let media = '';
+        if (yt) {
+            // 영상은 유튜브 새 탭에서 재생합니다. (로컬 파일로 열어도 재생 가능)
+            media = '<a class="wp-video' + (w.videoPortrait ? ' wp-video--portrait' : '') + '" href="' + yt + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(w.title) + ' — 유튜브에서 영상 보기 (새 탭)">' +
+                '<img src="' + esc(w.image) + '" alt="' + esc(w.title) + ' 영상 썸네일" decoding="async"><span class="wp-video__play" aria-hidden="true">▶</span></a>';
         } else {
-            overlay.style.opacity = '1';
-            container.style.opacity = '1';
-            container.style.transform = 'none';
+            const imgs = (w.detailImages && w.detailImages.length) ? w.detailImages : [w.image];
+            media = imgs.map(function (src, k) {
+                // 비율을 미리 잡아 두어 이미지가 로딩되면서 화면이 밀리지 않게 합니다.
+                const ratioStyle = RATIO[src] ? ' style="aspect-ratio: 1 / ' + RATIO[src] + '"' : '';
+                const img = '<img src="' + esc(src) + '" alt="' + esc(w.title) + ' 상세 이미지 ' + (k + 1) + '"' + ratioStyle + ' loading="' + (k < 1 ? 'eager' : 'lazy') + '" decoding="async">';
+                // 아주 긴 상세페이지 이미지는 접어 두고 '전체 보기'로 펼칩니다.
+                return (RATIO[src] || 0) > 2.4
+                    ? '<div class="wp-long">' + img + '<button class="wp-long__toggle" type="button" aria-expanded="false">전체 보기 ↓</button></div>'
+                    : img;
+            }).join('');
         }
+        document.getElementById('wp-media').innerHTML = media;
+        document.getElementById('wp-dialog').scrollTop = 0;
 
-        if (!hasVideo && !isSingleBranding) initSwiper();
-
-        const close = modal.querySelector('.modal-close');
-
-        if (close) {
-            close.focus({ preventScroll: true });
-        }
     }
 
-    /* =========================================================
-       09. 상세 이미지 Swiper
-       ========================================================= */
-
-    function initSwiper() {
-        const el = document.getElementById('project-detail-swiper');
-
-        if (!modal || !el) return;
-
-        const total = el.querySelectorAll('.swiper-slide').length;
-        const counter = document.getElementById('modal-slide-count');
-
-        function update(swiper) {
-            if (!counter) return;
-
-            const current = String(
-                swiper ? swiper.realIndex + 1 : 1
-            ).padStart(2, '0');
-
-            counter.textContent =
-                current + ' / ' + String(total).padStart(2, '0');
-        }
-
-        update();
-
-        if (typeof Swiper === 'undefined') return;
-
-        currentSwiper = new Swiper(el, {
-            slidesPerView: 1,
-            autoHeight: true, // 현재 이미지 높이에 맞춰 영역 조절
-            spaceBetween: 20,
-            speed: reducedMotion.matches ? 0 : 450,
-            rewind: true,
-            navigation: {
-                nextEl: modal.querySelector('.swiper-button-next'),
-                prevEl: modal.querySelector('.swiper-button-prev')
-            },
-            keyboard: {
-                enabled: true,
-                onlyInViewport: true
-            },
-            observer: true,
-            observeParents: true,
-            on: {
-                init: update,
-                slideChange: update
+    // 이전/다음: 내용이 부드럽게 사라졌다가 새 작업으로 나타납니다. (연타해도 꼬이지 않게)
+    let pageBusy = false;
+    function goWorkPage(i) {
+        if (pageBusy) return;
+        const inner = page.querySelector('.wp-inner');
+        if (!MOTION) { fillWorkPage(i); return; }
+        pageBusy = true;
+        gsap.to(inner, {
+            opacity: 0, duration: .22, ease: 'power2.out', overwrite: true,
+            onComplete: function () {
+                fillWorkPage(i);
+                gsap.fromTo(inner, { opacity: 0, y: 12 }, {
+                    opacity: 1, y: 0, duration: .5, ease: EASE, clearProps: 'transform',
+                    onComplete: function () { pageBusy = false; }
+                });
             }
         });
     }
 
-    /* =========================================================
-       10. 모달 닫기 / 키보드 처리
-       ========================================================= */
-
-    // iframe을 비우면 모달을 닫는 즉시 YouTube 재생도 종료됩니다.
-    function stopModalVideo(video) {
-        if (!video) return;
-        if (video.tagName === 'IFRAME') {
-            video.src = 'about:blank';
-        } else if (typeof video.pause === 'function') {
-            video.pause();
+    function openProjectModal(i) {
+        lastFocus = document.activeElement;
+        fillWorkPage(i);
+        pageBusy = false;
+        if (HAS_GSAP) gsap.set(page.querySelector('.wp-inner'), { clearProps: 'opacity,transform' });
+        page.hidden = false;
+        page.setAttribute('aria-hidden', 'false');
+        document.documentElement.classList.add('wp-open');
+        pageScroll.stop();
+        if (MOTION) {
+            gsap.fromTo(page.querySelector('.wp-backdrop'), { opacity: 0 }, { opacity: 1, duration: .45, ease: 'power2.out' });
+            gsap.fromTo('#wp-dialog', { opacity: 0, y: 40, scale: .98 }, { opacity: 1, y: 0, scale: 1, duration: .6, ease: EASE });
         }
+        // 닫기 버튼에 강조 테두리가 생기지 않도록 모달 창 자체에 포커스를 둡니다. (키보드 Tab으로 버튼 이동 가능)
+        const dialog = document.getElementById('wp-dialog');
+        dialog.setAttribute('tabindex', '-1');
+        dialog.focus({ preventScroll: true });
     }
 
     function closeProjectModal() {
-        if (
-            !modal ||
-            !modal.classList.contains('is-open') ||
-            modalClosing
-        ) {
-            return;
-        }
-
-        modalClosing = true;
-        const video = document.getElementById('modal-video');
-        stopModalVideo(video);
-
-        const overlay = modal.querySelector('.modal-overlay');
-        const container = modal.querySelector('.modal-container');
-
-        function finishClose() {
-            if (currentSwiper) {
-                currentSwiper.destroy(true, true);
-                currentSwiper = null;
-            }
-
-            modal.classList.remove('is-open');
-            modal.hidden = true;
-            modal.setAttribute('aria-hidden', 'true');
-
-            document.body.style.overflow = originalOverflow;
+        if (page.hidden) return;
+        function done() {
+            page.hidden = true;
+            page.setAttribute('aria-hidden', 'true');
+            document.getElementById('wp-media').innerHTML = '';
+            document.documentElement.classList.remove('wp-open');
             pageScroll.start();
-
-            backgroundState.forEach(function (state) {
-                state[0].inert = state[1];
-            });
-
-            backgroundState = [];
-
-            if (typeof gsap !== 'undefined') {
-                gsap.set([overlay, container], {
-                    clearProps: 'opacity,transform'
-                });
-            }
-
-            modalClosing = false;
-
-            Object.keys(workSwipers).forEach(function (key) {
-                if (
-                    !workPanels[key].hidden &&
-                    workSwipers[key].keyboard
-                ) {
-                    workSwipers[key].keyboard.enable();
-                }
-            });
-
-            if (returnFocus && returnFocus.isConnected) {
-                returnFocus.focus({ preventScroll: true });
-            }
+            if (lastFocus) lastFocus.focus({ preventScroll: true });
         }
-
-        if (
-            typeof gsap !== 'undefined' &&
-            !reducedMotion.matches
-        ) {
-            gsap.killTweensOf([overlay, container]);
-
-            gsap.to(container, {
-                opacity: 0,
-                y: 16,
-                duration: 0.2
-            });
-
-            gsap.to(overlay, {
-                opacity: 0,
-                duration: 0.2,
-                onComplete: finishClose
-            });
-        } else {
-            finishClose();
+        if (MOTION) {
+            gsap.to(page.querySelector('.wp-backdrop'), { opacity: 0, duration: .35, ease: 'power2.out' });
+            gsap.to('#wp-dialog', { opacity: 0, y: 24, duration: .35, ease: 'power2.out', onComplete: done });
         }
+        else done();
     }
 
-    document.addEventListener('keydown', function (event) {
-        if (!modal || !modal.classList.contains('is-open')) return;
-
-        if (event.key === 'Escape') {
-            event.preventDefault();
-            closeProjectModal();
-        } else if (event.key === 'Tab') {
-            const items = Array.from(
-                modal.querySelectorAll(
-                    'button, a[href], input, select, textarea, [tabindex]'
-                )
-            ).filter(function (el) {
-                return (
-                    !el.disabled &&
-                    el.tabIndex >= 0 &&
-                    el.getClientRects().length
-                );
-            });
-
-            const first = items[0];
-            const last = items[items.length - 1];
-
-            if (!first) {
-                event.preventDefault();
-                return;
-            }
-
-            if (
-                event.shiftKey &&
-                (
-                    document.activeElement === first ||
-                    !items.includes(document.activeElement)
-                )
-            ) {
-                event.preventDefault();
-                last.focus();
-            } else if (
-                !event.shiftKey &&
-                (
-                    document.activeElement === last ||
-                    !items.includes(document.activeElement)
-                )
-            ) {
-                event.preventDefault();
-                first.focus();
-            }
-        }
-    });
-
     /* =========================================================
-       11. Work 초기화
+       08. Work 초기화 / 이벤트
        ========================================================= */
 
     function initWork() {
         if (!workTabs.length) return;
-
-        const totalProjects = Object.values(workData).reduce(function (total, projects) {
-            return total + projects.length;
-        }, 0);
-        document.querySelectorAll('[data-work-total]').forEach(function (count) {
-            count.textContent = String(totalProjects).padStart(2, '0');
-        });
-
-        Object.keys(workPanels).forEach(function (category) {
-            renderProjects(category);
-        });
-
-        const requestedCategory = new URLSearchParams(window.location.search).get('category');
-        switchCategory(Object.prototype.hasOwnProperty.call(workPanels, requestedCategory)
-            ? requestedCategory : 'visual');
-
-        workTabs.forEach(function (button) {
-            const category = button.dataset.category;
+        Object.keys(workPanels).forEach(renderProjects);
+        workTabs.forEach(function (button, i) {
             const count = button.querySelector('sup');
+            const cat = button.dataset.category;
+            if (count && workData[cat]) count.textContent = String(workData[cat].length).padStart(2, '0');
+            button.addEventListener('click', function () { switchCategory(cat); });
+            button.addEventListener('keydown', function (e) {
+                const keys = { ArrowRight: (i + 1) % workTabs.length, ArrowLeft: (i - 1 + workTabs.length) % workTabs.length, Home: 0, End: workTabs.length - 1 };
+                if (e.key in keys) { e.preventDefault(); switchCategory(workTabs[keys[e.key]].dataset.category, true); }
+            });
+        });
+        const requested = new URLSearchParams(window.location.search).get('category');
+        switchCategory(Object.prototype.hasOwnProperty.call(workPanels, requested) ? requested : 'visual');
 
-            if (count && workData[category]) {
-                count.textContent = String(
-                    workData[category].length
-                ).padStart(2, '0');
+        document.addEventListener('click', function (e) {
+            const card = e.target.closest('[data-open-work]');
+            if (card) openProjectModal(parseInt(card.dataset.openWork, 10));
+        });
+        if (!page) return;
+        page.querySelectorAll('[data-wp-close]').forEach(function (b) { b.addEventListener('click', closeProjectModal); });
+        page.querySelectorAll('[data-wp-prev]').forEach(function (b) { b.addEventListener('click', function () { goWorkPage(pageIndex - 1); }); });
+        page.querySelectorAll('[data-wp-next]').forEach(function (b) { b.addEventListener('click', function () { goWorkPage(pageIndex + 1); }); });
+        document.getElementById('wp-media').addEventListener('click', function (e) {
+            const t = e.target.closest('.wp-long__toggle');
+            if (!t) return;
+            const box = t.parentElement;
+            const open = !box.classList.contains('is-open');
+            box.classList.toggle('is-open', open);
+            t.setAttribute('aria-expanded', String(open));
+            t.textContent = open ? '접기 ↑' : '전체 보기 ↓';
+            if (!open) box.scrollIntoView({ block: 'start' });
+        });
+        document.addEventListener('keydown', function (e) {
+            if (page.hidden) return;
+            if (e.key === 'Escape') closeProjectModal();
+            if (e.key === 'Tab') {
+                const f = Array.from(page.querySelectorAll('button, a[href]')).filter(function (el) { return el.offsetParent !== null && !el.hidden; });
+                if (!f.length) return;
+                if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+                else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
             }
-
-            button.addEventListener('click', function () {
-                switchCategory(category);
-            });
         });
-
-        if (!modal) return;
-
-        const closeButtons = modal.querySelectorAll(
-            '[data-modal-close], .modal-close'
-        );
-
-        closeButtons.forEach(function (button) {
-            button.addEventListener('click', function (event) {
-                if (
-                    button.classList.contains('modal-overlay') &&
-                    event.target !== button
-                ) {
-                    return;
-                }
-
-                event.preventDefault();
-                closeProjectModal();
-            });
-        });
-
-        const overlay = modal.querySelector('.modal-overlay');
-
-        if (
-            overlay &&
-            !overlay.matches('[data-modal-close], .modal-close')
-        ) {
-            overlay.addEventListener('click', function (event) {
-                if (event.target === overlay) {
-                    closeProjectModal();
-                }
-            });
-        }
     }
 
     /* =========================================================
        12. 질문 버튼 연결
        ========================================================= */
 
-    document
-        .querySelectorAll('.question-options button')
-        .forEach(function (button) {
-            button.addEventListener('click', function () {
-                selectQuestion(button);
-            });
-        });
+    document.querySelectorAll('.question-options button').forEach(function (button) {
+        button.addEventListener('click', function () { selectQuestion(button); });
+    });
 
     /* =========================================================
        13. Work 기능 시작
@@ -1413,107 +987,109 @@ document.addEventListener('DOMContentLoaded', function () {
     initWork();
 
     /* =========================================================
-       15. GSAP 스크롤 등장 효과
+       15. 등장 모션
+       - 제목: 단어가 아래에서 올라오는 마스크 효과
+       - 나머지: 아래에서 살짝 떠오르며 등장 (한 번만)
        ========================================================= */
-    if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', function () {
-            const distance = window.innerWidth <= 800 ? 24 : 42;
 
-            function reveal(trigger, targets, stagger) {
-                if (!trigger || !targets.length) return;
-                gsap.fromTo(targets, { y: distance, opacity: 0 }, {
-                    y: 0,
-                    opacity: 1,
-                    duration: 1.05,
-                    stagger: stagger || 0,
-                    ease: 'power3.out',
-                    immediateRender: false,
-                    scrollTrigger: {
-                        trigger: trigger,
-                        start: 'top 86%',
-                        end: 'bottom top',
-                        toggleActions: 'restart none restart none'
-                    }
+    function splitWords(el) {
+        const frag = document.createDocumentFragment();
+        let last = null;
+        function makeWord() {
+            const w = document.createElement('span');
+            w.className = 'op-w';
+            w.setAttribute('aria-hidden', 'true');
+            w.appendChild(document.createElement('span'));
+            return w;
+        }
+        Array.from(el.childNodes).forEach(function (node) {
+            if (node.nodeType === 3) {
+                node.textContent.split(/(\s+)/).forEach(function (part) {
+                    if (!part) return;
+                    if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); last = null; return; }
+                    // 공백 없이 이어진 글자(예: 강조어 뒤 '으로')는 앞 단어에 붙입니다.
+                    if (last) { last.firstChild.appendChild(document.createTextNode(part)); return; }
+                    const w = makeWord();
+                    w.firstChild.textContent = part;
+                    frag.appendChild(w);
+                    last = w;
                 });
-            }
-
-            document.querySelectorAll(
-                '#work .work-heading, ' +
-                '#about .about-heading, #contact .contact-title'
-            ).forEach(function (el) { reveal(el, [el]); });
-
-            document.querySelectorAll(
-                '#about .about-profile, #about .about-fact, ' +
-                '#contact .contact-conversation, #contact .social-links, ' +
-                '#main .conversation, #main .hero-bottom, #work .work-tabs'
-            ).forEach(function (el) { reveal(el, [el]); });
-
-            // Animate the visible carousel contents without moving Swiper tracks.
-            const work = document.querySelector('#work');
-            function floatWorkCards() {
-                const cards = work.querySelectorAll('.work-grid:not([hidden]) .work-card-button');
-                gsap.killTweensOf(cards);
-                gsap.fromTo(cards, { y: distance, opacity: 0 }, {
-                    y: 0, opacity: 1, duration: 1.05,
-                    stagger: 0.08, ease: 'power3.out', overwrite: 'auto'
-                });
-            }
-            if (work) {
-                ScrollTrigger.create({
-                    trigger: work,
-                    start: 'top 65%',
-                    end: 'bottom top',
-                    onEnter: floatWorkCards,
-                    onEnterBack: floatWorkCards
-                });
+            } else if (node.nodeName === 'BR') {
+                frag.appendChild(node.cloneNode());
+                last = null;
+            } else {
+                // 강조 단어(span)는 통째로 한 단어처럼 움직입니다.
+                const clone = node.cloneNode(true);
+                if (last) { last.firstChild.appendChild(clone); }
+                else { const w = makeWord(); w.firstChild.appendChild(clone); frag.appendChild(w); last = w; }
             }
         });
-        window.addEventListener('load', function () { ScrollTrigger.refresh(); }, { once: true });
-        if (document.fonts && document.fonts.ready) {
-            document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
+        el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+        el.textContent = '';
+        el.appendChild(frag);
+        return el.querySelectorAll('.op-w > span');
+    }
+
+    if (MOTION) {
+        // 히어로: 첫 화면 등장
+        const heroTitle = document.querySelector('#main h1');
+        if (heroTitle) {
+            // 큰 강조어와 일반 글자의 기준선이 어긋나지 않도록 히어로는 잘라내지 않고 떠오르게 합니다.
+            const words = splitWords(heroTitle);
+            heroTitle.classList.add('op-soft');
+            gsap.timeline({ defaults: { ease: EASE } })
+                .from('#main .eyebrow', { opacity: 0, y: 16, duration: .7 }, .1)
+                .fromTo(words, { opacity: 0, yPercent: 45 }, { opacity: 1, yPercent: 0, duration: 1, stagger: .08 }, .2)
+                .from('#main .prompt-display', { opacity: 0, y: 24, duration: .8 }, .55)
+                .from('#main .question-options button', { opacity: 0, y: 20, duration: .7, stagger: .08 }, .7);
         }
-    }
 
-    /* =========================================================
-       16. 히어로 제목 반복 등장
-       ========================================================= */
+        // 섹션 제목
+        document.querySelectorAll('#work .work-heading h2, #about .about-heading h2, #about .about-profile-copy h2, #contact .contact-title').forEach(function (el) {
+            const words = splitWords(el);
+            gsap.set(words, { yPercent: 110 });
+            ScrollTrigger.create({
+                trigger: el, start: 'top 92%', once: true,
+                onEnter: function () { gsap.to(words, { yPercent: 0, duration: .9, ease: EASE, stagger: .08 }); }
+            });
+        });
 
-    if (
-        typeof gsap !== 'undefined' &&
-        typeof ScrollTrigger !== 'undefined'
-    ) {
-        gsap.registerPlugin(ScrollTrigger);
+        // 나머지 요소
+        document.querySelectorAll(
+            '#work .section-kicker, #work .work-intro, #work .work-tabs, ' +
+            '#about .section-kicker, #about .portrait, #about .about-principle, #about .about-fact, ' +
+            '#contact .section-kicker, #contact .contact-conversation, #contact .social-links, #contact .contact-bottom'
+        ).forEach(function (el) { el.setAttribute('data-reveal', ''); });
 
-        gsap.matchMedia().add(
-            '(prefers-reduced-motion: no-preference)',
-            function () {
-                const title = document.querySelector('#main h1');
-                if (!title) return;
-
-                gsap.fromTo(
-                    title,
-                    {
-                        y: 16,
-                        opacity: 0
-                    },
-                    {
-                        y: 0,
-                        opacity: 1,
-                        duration: 0.7,
-                        ease: 'power2.out',
-                        immediateRender: false,
-                        scrollTrigger: {
-                            trigger: title,
-                            start: 'top 90%',
-                            end: 'bottom top',
-                            toggleActions: 'restart none restart none'
-                        }
-                    }
-                );
+        gsap.set('[data-reveal]', { opacity: 0, y: 32 });
+        ScrollTrigger.batch('[data-reveal]', {
+            start: 'top 94%', once: true,
+            onEnter: function (batch) {
+                gsap.to(batch, { opacity: 1, y: 0, duration: .8, ease: EASE, stagger: .08, overwrite: true });
             }
-        );
+        });
+
+        // 작업 카드: Work 영역에 들어올 때 떠오르기
+        const workSection = document.getElementById('work');
+        if (workSection) {
+            gsap.set('#work .work-card-button', { opacity: 0, y: 32 });
+            ScrollTrigger.create({
+                trigger: workSection, start: 'top 70%', once: true,
+                onEnter: function () { revealIn(workSection.querySelector('.work-grid:not([hidden])')); gsap.set('#work .work-grid[hidden] .work-card-button', { opacity: 1, y: 0 }); }
+            });
+        }
+
+        // 프로필 사진: 살짝 확대된 상태에서 제자리로 + 스크롤에 따라 미세하게 움직임
+        const photo = document.querySelector('#profile-photo');
+        if (photo) {
+            gsap.fromTo(photo, { scale: 1.12 }, { scale: 1.04, duration: 1.4, ease: EASE, scrollTrigger: { trigger: photo, start: 'top 88%', once: true } });
+            gsap.fromTo(photo, { yPercent: -2 }, { yPercent: 2, ease: 'none', scrollTrigger: { trigger: photo, start: 'top bottom', end: 'bottom top', scrub: true } });
+        }
+
+        window.addEventListener('load', function () { ScrollTrigger.refresh(); }, { once: true });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
     }
+
 
     /* =========================================================
        17. GNB 선택 메뉴 밑줄
@@ -1652,70 +1228,85 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
     /* =========================================================
-       19. Hero 질문 Typed.js
-       타이핑 → 삭제 → 무한 반복
+       19. Hero 질문 타이핑
+       타이핑 → 삭제 → 무한 반복 (외부 라이브러리 없이 동작)
        ========================================================= */
 
     const prompt = document.getElementById('prompt-text');
 
-    if (
-        prompt &&
-        typeof Typed !== 'undefined' &&
-        !reducedMotion.matches
-    ) {
+    if (prompt && !reducedMotion.matches) {
         const promptText = prompt.textContent.trim();
-
         const typingTarget = document.createElement('span');
+        const cursor = document.createElement('span');
         typingTarget.setAttribute('aria-hidden', 'true');
-
+        cursor.className = 'typed-cursor';
+        cursor.setAttribute('aria-hidden', 'true');
+        cursor.textContent = '|';
         prompt.setAttribute('aria-label', promptText);
-        prompt.replaceChildren(typingTarget);
+        prompt.replaceChildren(typingTarget, cursor);
 
-        try {
-            new Typed(typingTarget, {
-                strings: [promptText],
+        const TYPE_SPEED = 40;     // 글씨 써지는 속도
+        const BACK_SPEED = 25;     // 글씨 지워지는 속도
+        const START_DELAY = 500;   // 처음 시작 전 대기
+        const BACK_DELAY = 3600;   // 다 써진 뒤 지우기 전 대기
+        const chars = Array.from(promptText);
+        let n = 0;
+        let deleting = false;
 
-                typeSpeed: 40,      // 글씨 써지는 속도
-                backSpeed: 25,      // 글씨 지워지는 속도
-
-                startDelay: 500,    // 처음 시작 전 대기
-                backDelay: 3600,    // 다 써진 뒤 지우기 전 대기
-
-                showCursor: true,
-                cursorChar: '|',
-
-                loop: true,         // 계속 반복
-
-                contentType: 'null'
-            });
-        } catch (error) {
-            prompt.textContent = promptText;
-        }
+        (function step() {
+            typingTarget.textContent = chars.slice(0, n).join('');
+            let wait = deleting ? BACK_SPEED : TYPE_SPEED;
+            if (!deleting && n === chars.length) { deleting = true; wait = BACK_DELAY; }
+            else if (deleting && n === 0) { deleting = false; wait = START_DELAY; }
+            n += deleting ? -1 : 1;
+            if (deleting && n < 0) n = 0;
+            setTimeout(step, wait);
+        })();
     }
 
+
+    /* =========================================================
+       20. 등장 위치 다시 계산
+       학력/자격증 접기, 글꼴·이미지 로딩으로 페이지 높이가 바뀌면
+       About·Contact가 늦게 나타나므로 그때마다 위치를 다시 잡습니다.
+       ========================================================= */
+
+    if (HAS_GSAP) {
+        let refreshTimer = null;
+        const queueRefresh = function () {
+            clearTimeout(refreshTimer);
+            refreshTimer = setTimeout(function () {
+                pageScroll.resize();
+                ScrollTrigger.refresh();
+            }, 120);
+        };
+        queueRefresh();
+        document.querySelectorAll('img').forEach(function (img) {
+            if (!img.complete) img.addEventListener('load', queueRefresh, { once: true });
+        });
+        if (window.ResizeObserver) new ResizeObserver(queueRefresh).observe(document.body);
+    }
 });
 
-/* 스무스 스크롤: Lenis 1.3.27 자동 로드. 실패 시 브라우저 기본 스크롤 유지. */
+/* 스무스 스크롤: Lenis (js/vendor/lenis.min.js, 사이트에 포함) + GSAP 티커 연동.
+   움직임 줄이기 설정을 켠 사용자는 브라우저 기본 스크롤을 사용합니다. */
 function createPortfolioSmoothScroll() {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     let lenis = null;
     let blocked = false;
-    let loading = null;
     let tick = null;
-    let frame = 0;
 
     function offset() {
-        const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
         const header = document.querySelector('header');
-        const height = header ? header.getBoundingClientRect().height : 0;
-        return Math.max(padding, height + 12);
+        return (header ? header.getBoundingClientRect().height : 0) + 12;
     }
 
     function scrollToElement(target) {
         if (blocked || !target) return;
         if (lenis) {
             lenis.resize();
-            lenis.scrollTo(target, { offset: -offset(), duration: 1.05 });
+            // 숫자 위치로 이동해야 CSS scroll-margin/padding이 중복으로 빠지지 않습니다.
+            lenis.scrollTo(Math.max(0, window.scrollY + target.getBoundingClientRect().top - offset()), { duration: 1.2 });
         } else {
             window.scrollTo({
                 top: Math.max(0, window.scrollY + target.getBoundingClientRect().top - offset()),
@@ -1727,107 +1318,59 @@ function createPortfolioSmoothScroll() {
     function destroy() {
         if (tick && window.gsap) window.gsap.ticker.remove(tick);
         tick = null;
-        cancelAnimationFrame(frame);
         if (lenis) lenis.destroy();
         lenis = null;
     }
 
-    function loadLibrary() {
-        if (window.Lenis) return Promise.resolve();
-        if (loading) return loading;
-        loading = new Promise(function (resolve, reject) {
-            const script = document.createElement('script');
-            script.src = 'https://unpkg.com/lenis@1.3.27/dist/lenis.min.js';
-            script.async = true;
-            script.onload = resolve;
-            script.onerror = reject;
-            document.head.appendChild(script);
-        });
-        return loading;
-    }
-
     function start() {
-        if (motion.matches || lenis) return;
-        loadLibrary().then(function () {
-            if (motion.matches || lenis || !window.Lenis) return;
-            lenis = new window.Lenis({
-                duration: 1.05, // 숫자를 높이면 더 천천히 멈춥니다.
-                smoothWheel: true,
-                syncTouch: false, // 모바일 터치는 기본 스크롤 유지
-                autoRaf: false,
-                anchors: false,
-                allowNestedScroll: true,
-                prevent: function (node) {
-                    return node instanceof Element && Boolean(node.closest(
-                        '#project-modal, [data-lenis-prevent], textarea, select'
-                    ));
-                }
-            });
-            lenis.on('scroll', function () {
-                if (window.ScrollTrigger) window.ScrollTrigger.update();
-            });
-            if (window.gsap) {
-                tick = function (time) { if (lenis) lenis.raf(time * 1000); };
-                window.gsap.ticker.add(tick);
-            } else {
-                const raf = function (time) {
-                    if (!lenis) return;
-                    lenis.raf(time);
-                    frame = requestAnimationFrame(raf);
-                };
-                frame = requestAnimationFrame(raf);
+        if (motion.matches || lenis || !window.Lenis) return;
+        lenis = new window.Lenis({
+            duration: 1.1,                                   // 숫자를 높이면 더 천천히 멈춥니다.
+            easing: function (t) { return 1 - Math.pow(1 - t, 3); },
+            smoothWheel: true,
+            syncTouch: false,                                // 모바일 터치는 기본 스크롤 유지
+            autoRaf: false,
+            prevent: function (node) {
+                return node instanceof Element && Boolean(node.closest('#work-page, [data-lenis-prevent]'));
             }
-            if (blocked) lenis.stop();
-        }).catch(function () {
-            // CDN 접속 실패 시에도 메뉴, 작품, 기본 스크롤은 그대로 작동합니다.
         });
+        if (window.gsap && window.ScrollTrigger) {
+            lenis.on('scroll', window.ScrollTrigger.update);
+            tick = function (time) { if (lenis) lenis.raf(time * 1000); };
+            window.gsap.ticker.add(tick);
+            window.gsap.ticker.lagSmoothing(0);
+        } else {
+            const raf = function (time) { if (!lenis) return; lenis.raf(time); requestAnimationFrame(raf); };
+            requestAnimationFrame(raf);
+        }
+        if (blocked) lenis.stop();
     }
 
-    // HTML/CSS 파일을 따로 수정하지 않아도 필요한 스타일을 적용합니다.
-    if (!document.getElementById('portfolio-lenis-style')) {
-        const style = document.createElement('style');
-        style.id = 'portfolio-lenis-style';
-        style.textContent = `
-            html.lenis, html.lenis body { height: auto; }
-            html.lenis.lenis-smooth { scroll-behavior: auto !important; }
-            .lenis.lenis-stopped { overflow: hidden; }
-            #project-modal .modal-container { overscroll-behavior: contain; }
-            @media (prefers-reduced-motion: reduce) {
-                html { scroll-behavior: auto !important; }
-            }
-        `;
-        document.head.appendChild(style);
-    }
-
+    // 메뉴의 #앵커 링크도 같은 부드러운 스크롤로 이동합니다.
     document.addEventListener('click', function (event) {
         if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
             event.ctrlKey || event.shiftKey || event.altKey || blocked) return;
-        const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
-        if (!link || link.hasAttribute('download') ||
-            (link.target && link.target !== '_self')) return;
-        const url = new URL(link.href, location.href);
-        if (url.origin !== location.origin || url.pathname !== location.pathname ||
-            url.search !== location.search || !url.hash || url.hash === '#') return;
-        let id;
-        try { id = decodeURIComponent(url.hash.slice(1)); } catch (_) { return; }
-        const target = document.getElementById(id);
-        if (!target || target.closest('#project-modal')) return;
+        const link = event.target instanceof Element ? event.target.closest('a[href^="#"]') : null;
+        if (!link) return;
+        const id = decodeURIComponent(link.getAttribute('href').slice(1));
+        const target = id ? document.getElementById(id) : null;
+        if (!target) return;
         event.preventDefault();
-        if (location.hash !== url.hash) history.pushState(null, '', url.hash);
-        // 기본 앵커 이동과 동일하게 키보드 포커스도 대상에 전달합니다.
-        if (!target.hasAttribute('tabindex')) {
-            target.setAttribute('tabindex', '-1');
-            target.addEventListener('blur', function () { target.removeAttribute('tabindex'); }, { once: true });
+        if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+        if (id === 'main') {
+            if (lenis) lenis.scrollTo(0, { duration: 1.2 });
+            else window.scrollTo({ top: 0, behavior: motion.matches ? 'instant' : 'smooth' });
+        } else {
+            scrollToElement(target);
         }
-        target.focus({ preventScroll: true });
-        scrollToElement(target);
     });
-    motion.addEventListener('change', function () {
-        if (motion.matches) destroy(); else start();
-    });
+
+    motion.addEventListener('change', function () { if (motion.matches) destroy(); else start(); });
     start();
+
     return {
         scrollTo: scrollToElement,
+        resize: function () { if (lenis) lenis.resize(); },
         stop: function () { blocked = true; if (lenis) lenis.stop(); },
         start: function () { blocked = false; if (lenis) { lenis.resize(); lenis.start(); } }
     };
