@@ -5717,3 +5717,28 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     border-radius: 50%; filter: blur(80px);
     background: radial-gradient(closest-side, rgba(214, 202, 246, .55), rgba(214, 202, 246, 0));
 }
+
+/* ---- Contact: fill one screen as the closing page (2026-12-14) ---- */
+@media (min-width: 801px) {
+    #contact.contact {
+        min-height: calc(100svh - 82px) !important;
+        padding-top: 150px !important;
+        padding-bottom: 130px !important;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+#contact .contact-bottom { opacity: 1 !important; transform: none !important; }
+/* Contact on large monitors: slightly larger content + more breathing room */
+@media (min-width: 1800px) {
+    #contact .contact-title { font-size: 74px !important; }
+    #contact .contact-conversation { width: 960px !important; max-width: 960px !important; margin-top: 38px !important; }
+    #contact .contact-prompt-hint { font-size: 18px !important; width: auto !important; max-width: none !important; }
+    #contact .contact-details { margin-top: 30px !important; }
+    #contact .contact-email-plain { font-size: 26px !important; }
+    #contact .social-links { margin-top: 42px !important; gap: 18px !important; }
+    #contact .social-link { width: 68px !important; height: 68px !important; min-width: 68px !important; flex: 0 0 68px !important; border-radius: 50% !important; }
+    #contact .social-link svg { width: 22px !important; height: 22px !important; }
+    #contact .social-link .behance-mark { font-size: 19px !important; }
+}
