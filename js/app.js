@@ -1258,40 +1258,144 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
     /* =========================================================
-       19. Hero 질문 타이핑
-       타이핑 → 삭제 → 무한 반복 (외부 라이브러리 없이 동작)
+       19. Hero 질문 타이핑 + 검색 결과 미리보기
+       소개 문장 → 4개 질문을 차례로 타이핑하고,
+       질문이 다 써지면 그 분야 대표 작업이 "검색 결과"처럼 나타납니다.
        ========================================================= */
 
     const prompt = document.getElementById('prompt-text');
+    const promptBox = prompt ? prompt.closest('.prompt-display') : null;
 
-    if (prompt && !reducedMotion.matches) {
-        const promptText = prompt.textContent.trim();
-        const typingTarget = document.createElement('span');
-        const cursor = document.createElement('span');
-        typingTarget.setAttribute('aria-hidden', 'true');
-        cursor.className = 'typed-cursor';
-        cursor.setAttribute('aria-hidden', 'true');
-        cursor.textContent = '|';
-        prompt.setAttribute('aria-label', promptText);
-        prompt.replaceChildren(typingTarget, cursor);
+    // 분야별로 보여 줄 대표 작업 (각 분야 안에서 몇 번째 작업인지, 0부터)
+    const HERO_PICKS = { visual: 0, web: 0, branding: 0, motion: 0 };
 
-        const TYPE_SPEED = 40;     // 글씨 써지는 속도
-        const BACK_SPEED = 25;     // 글씨 지워지는 속도
-        const START_DELAY = 500;   // 처음 시작 전 대기
-        const BACK_DELAY = 3600;   // 다 써진 뒤 지우기 전 대기
-        const chars = Array.from(promptText);
-        let n = 0;
-        let deleting = false;
+    if (prompt && promptBox) {
+        const introText = prompt.textContent.trim();
+        const questionButtons = Array.from(document.querySelectorAll('#main .question-options [data-question]'));
 
-        (function step() {
-            typingTarget.textContent = chars.slice(0, n).join('');
-            let wait = deleting ? BACK_SPEED : TYPE_SPEED;
-            if (!deleting && n === chars.length) { deleting = true; wait = BACK_DELAY; }
-            else if (deleting && n === 0) { deleting = false; wait = START_DELAY; }
-            n += deleting ? -1 : 1;
-            if (deleting && n < 0) n = 0;
-            setTimeout(step, wait);
-        })();
+        const steps = [{ text: introText, cat: null }].concat(questionButtons.map(function (btn) {
+            const label = btn.cloneNode(true);
+            label.querySelectorAll('span').forEach(function (s) { s.remove(); });
+            return { text: label.textContent.replace(/\s+/g, ' ').trim(), cat: btn.dataset.question };
+        }));
+
+        // 검색 결과 카드
+        const result = document.createElement('button');
+        result.type = 'button';
+        result.className = 'hero-result';
+        result.setAttribute('tabindex', '-1');
+        result.innerHTML = '<span class="hero-result-thumb"><img alt="" decoding="async"></span>' +
+            '<span class="hero-result-text"><span class="hero-result-label"></span><span class="hero-result-title"></span></span>' +
+            '<span class="hero-result-go" aria-hidden="true">↗</span>';
+        const resultSlot = document.createElement('div');
+        resultSlot.className = 'hero-result-slot';
+        resultSlot.appendChild(result);
+        const conversation = document.querySelector('#main .conversation');
+        if (conversation) conversation.insertBefore(resultSlot, conversation.firstChild);
+        else promptBox.after(resultSlot);
+        const resultImg = result.querySelector('img');
+        const resultLabel = result.querySelector('.hero-result-label');
+        const resultTitle = result.querySelector('.hero-result-title');
+        let resultIndex = -1;
+
+        function pickFor(cat) {
+            const i = HERO_PICKS[cat] || 0;
+            const globalIndex = allWorks.findIndex(function (w) { return w._cat === cat && w._index === i; });
+            return globalIndex < 0 ? null : { globalIndex: globalIndex, work: allWorks[globalIndex] };
+        }
+
+        // 썸네일 미리 받아 두기
+        steps.forEach(function (s) {
+            const p = s.cat && pickFor(s.cat);
+            if (p) { const img = new Image(); img.src = p.work.image; }
+        });
+
+        function showResult(cat) {
+            const p = pickFor(cat);
+            if (!p) return;
+            resultIndex = p.globalIndex;
+            resultImg.src = p.work.image;
+            resultLabel.textContent = (CATS[cat] || cat).toUpperCase() + ' · ' + String(p.globalIndex + 1).padStart(2, '0');
+            resultTitle.textContent = p.work.title;
+            result.setAttribute('aria-label', p.work.title + ' 작업 보기');
+            result.removeAttribute('tabindex');
+            result.classList.add('is-visible');
+            questionButtons.forEach(function (b) { b.classList.toggle('is-matched', b.dataset.question === cat); });
+        }
+
+        function hideResult() {
+            result.classList.remove('is-visible');
+            result.setAttribute('tabindex', '-1');
+            questionButtons.forEach(function (b) { b.classList.remove('is-matched'); });
+        }
+
+        result.addEventListener('click', function () {
+            if (resultIndex >= 0 && result.classList.contains('is-visible')) openProjectModal(resultIndex);
+        });
+
+        if (reducedMotion.matches) {
+            // 움직임 줄이기 설정: 타이핑 없이 첫 질문 결과만 고정해서 보여 줍니다.
+            if (steps[1]) showResult(steps[1].cat);
+        } else {
+            const typingTarget = document.createElement('span');
+            const cursor = document.createElement('span');
+            typingTarget.setAttribute('aria-hidden', 'true');
+            cursor.className = 'typed-cursor';
+            cursor.setAttribute('aria-hidden', 'true');
+            cursor.textContent = '|';
+            prompt.setAttribute('aria-label', introText);
+            prompt.replaceChildren(typingTarget, cursor);
+
+            const TYPE_SPEED = 55;      // 글씨 써지는 속도
+            const BACK_SPEED = 22;      // 글씨 지워지는 속도
+            const START_DELAY = 500;    // 다음 문장 시작 전 대기
+            const INTRO_HOLD = 2600;    // 소개 문장이 다 써진 뒤 대기
+            const RESULT_DELAY = 250;   // 질문이 다 써진 뒤 결과가 뜨기까지
+            const RESULT_HOLD = 3400;   // 결과를 보여 주는 시간
+
+            let s = 0;
+            let chars = Array.from(steps[0].text);
+            let n = 0;
+            let deleting = false;
+            let paused = false;
+
+            // 결과 카드에 마우스를 올리거나 포커스하면 잠시 멈춥니다.
+            let resume = null;
+            function hold() { paused = true; }
+            function release() { paused = false; if (resume) { const r = resume; resume = null; setTimeout(r, 600); } }
+            result.addEventListener('mouseenter', hold);
+            result.addEventListener('mouseleave', release);
+            result.addEventListener('focus', hold);
+            result.addEventListener('blur', release);
+
+            function step() {
+                if (paused) { resume = step; return; }
+                typingTarget.textContent = chars.slice(0, n).join('');
+                const cur = steps[s];
+                if (!deleting && n === chars.length) {
+                    deleting = true;
+                    if (cur.cat) {
+                        setTimeout(function () { showResult(cur.cat); }, RESULT_DELAY);
+                        setTimeout(step, RESULT_DELAY + RESULT_HOLD);
+                    } else {
+                        setTimeout(step, INTRO_HOLD);
+                    }
+                    return;
+                }
+                if (deleting && n === chars.length) hideResult();
+                if (deleting && n === 0) {
+                    deleting = false;
+                    s = (s + 1) % steps.length;
+                    chars = Array.from(steps[s].text);
+                    prompt.setAttribute('aria-label', steps[s].text);
+                    setTimeout(step, START_DELAY);
+                    return;
+                }
+                n += deleting ? -1 : 1;
+                setTimeout(step, deleting ? BACK_SPEED : TYPE_SPEED);
+            }
+            setTimeout(step, START_DELAY);
+        }
     }
 
 

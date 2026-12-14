@@ -5574,3 +5574,133 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 @media (max-width: 800px) { .hero-scroll { bottom: 22px; } }
 @media (prefers-reduced-motion: reduce) { .hero-scroll i::after { animation: none; top: 30%; } }
 @media (max-width: 800px) { .hero-scroll { display: none; } }
+
+/* =========================================================
+   Hero 검색 결과 미리보기
+   ========================================================= */
+#main .hero-result-slot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 74px;
+}
+
+#main .conversation.conversation--expanded { margin-top: 4px !important; }
+
+#main .hero-result {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: min(440px, 100%);
+    padding: 8px 20px 8px 8px;
+    border: 1px solid rgba(255, 255, 255, .7);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .62);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgb(73 53 107 / 10%);
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity .45s ease, transform .55s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .55s, box-shadow .3s ease;
+}
+
+#main .hero-result.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity .45s ease, transform .55s cubic-bezier(.22, 1, .36, 1), visibility 0s, box-shadow .3s ease;
+}
+
+#main .hero-result-thumb {
+    flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
+    overflow: hidden;
+    border-radius: 11px;
+    background: #ece6f7;
+}
+
+#main .hero-result-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#main .hero-result-text {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+#main .hero-result-label {
+    color: #7a68a3;
+    font-size: 11px;
+    letter-spacing: .14em;
+    line-height: 1.2;
+}
+
+#main .hero-result-title {
+    overflow: hidden;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.35;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#main .hero-result-go {
+    flex: 0 0 auto;
+    margin-left: 4px;
+    color: #49356B;
+    font-size: 14px;
+    transition: transform .3s ease;
+}
+
+#main .hero-result:focus-visible {
+    outline: 2px solid #49356B;
+    outline-offset: 3px;
+}
+
+@media (hover: hover) {
+    #main .hero-result.is-visible:hover {
+        box-shadow: 0 14px 36px rgb(73 53 107 / 16%);
+    }
+
+    #main .hero-result:hover .hero-result-go {
+        transform: translate(2px, -2px);
+    }
+}
+
+/* 지금 결과가 뜬 질문 버튼은 살짝만 표시 */
+#main .question-options button.is-matched {
+    border-color: rgba(73, 53, 107, .38) !important;
+    background: rgba(255, 255, 255, .78) !important;
+    color: #49356B !important;
+}
+
+@media (max-width: 520px) {
+    #main .hero-result-slot { height: 60px; }
+
+    #main .hero-result {
+        gap: 12px;
+        width: calc(100% - 8px);
+        padding: 6px 14px 6px 6px;
+    }
+
+    #main .hero-result-thumb {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+    }
+
+    #main .hero-result-title { font-size: 13px; }
+}
