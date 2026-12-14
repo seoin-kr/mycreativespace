@@ -1417,9 +1417,27 @@ document.addEventListener('DOMContentLoaded', function () {
                 startStep(i);
             }
 
+            // 호버 의도 감지: 버튼 위를 스쳐 지나갈 때는 바꾸지 않고,
+            // 마우스가 버튼 위에서 잠깐 멈추거나(180ms) 충분히 머물 때(450ms)만 질문을 바꿉니다.
+            var intent = { timer: null, maxTimer: null, x: 0, y: 0 };
+            function cancelIntent() { clearTimeout(intent.timer); clearTimeout(intent.maxTimer); intent.timer = intent.maxTimer = null; }
+            function armIntent(i, e) {
+                cancelIntent();
+                intent.x = e.clientX; intent.y = e.clientY;
+                intent.timer = setTimeout(function () { cancelIntent(); askQuestion(i); }, 180);
+                intent.maxTimer = setTimeout(function () { cancelIntent(); askQuestion(i); }, 450);
+            }
             questionButtons.forEach(function (btn, i) {
-                btn.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') askQuestion(i); });
-                btn.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') release(); });
+                btn.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') armIntent(i, e); });
+                btn.addEventListener('pointermove', function (e) {
+                    if (e.pointerType !== 'mouse' || !intent.timer) return;
+                    if (Math.abs(e.clientX - intent.x) + Math.abs(e.clientY - intent.y) > 6) {
+                        intent.x = e.clientX; intent.y = e.clientY;
+                        clearTimeout(intent.timer);
+                        intent.timer = setTimeout(function () { cancelIntent(); askQuestion(i); }, 180);
+                    }
+                });
+                btn.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { cancelIntent(); release(); } });
                 btn.addEventListener('focus', function () { if (btn.matches(':focus-visible')) askQuestion(i); });
                 btn.addEventListener('blur', release);
             });
