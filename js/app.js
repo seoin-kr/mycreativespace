@@ -1273,11 +1273,12 @@ document.addEventListener('DOMContentLoaded', function () {
         const introText = prompt.textContent.trim();
         const questionButtons = Array.from(document.querySelectorAll('#main .question-options [data-question]'));
 
-        const steps = [{ text: introText, cat: null }].concat(questionButtons.map(function (btn) {
+        // 4개 질문을 먼저 보여 주고, 소개 문장은 한 바퀴의 마지막에 나옵니다.
+        const steps = questionButtons.map(function (btn) {
             const label = btn.cloneNode(true);
             label.querySelectorAll('span').forEach(function (s) { s.remove(); });
             return { text: label.textContent.replace(/\s+/g, ' ').trim(), cat: btn.dataset.question };
-        }));
+        }).concat([{ text: introText, cat: null }]);
 
         // 검색 결과 카드
         const result = document.createElement('button');
@@ -1335,7 +1336,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         if (reducedMotion.matches) {
             // 움직임 줄이기 설정: 타이핑 없이 첫 질문 결과만 고정해서 보여 줍니다.
-            if (steps[1]) showResult(steps[1].cat);
+            if (steps[0]) showResult(steps[0].cat);
         } else {
             const typingTarget = document.createElement('span');
             const cursor = document.createElement('span');
@@ -1350,51 +1351,84 @@ document.addEventListener('DOMContentLoaded', function () {
             const BACK_SPEED = 22;      // 글씨 지워지는 속도
             const START_DELAY = 500;    // 다음 문장 시작 전 대기
             const INTRO_HOLD = 2600;    // 소개 문장이 다 써진 뒤 대기
-            const RESULT_DELAY = 250;   // 질문이 다 써진 뒤 결과가 뜨기까지
             const RESULT_HOLD = 3400;   // 결과를 보여 주는 시간
 
-            let s = 0;
-            let chars = Array.from(steps[0].text);
-            let n = 0;
-            let deleting = false;
-            let paused = false;
+            const RELEASE_HOLD = 1400;  // 마우스를 뗀 뒤 다음 질문으로 넘어가기까지
 
-            // 결과 카드에 마우스를 올리거나 포커스하면 잠시 멈춥니다.
-            let resume = null;
-            function hold() { paused = true; }
-            function release() { paused = false; if (resume) { const r = resume; resume = null; setTimeout(r, 600); } }
-            result.addEventListener('mouseenter', hold);
-            result.addEventListener('mouseleave', release);
+            let s = 0;
+            let chars = [];
+            let n = 0;
+            let phase = 'idle';   // type → hold → delete
+            let held = false;     // 질문 버튼·결과 카드에 마우스가 올라가 있는 동안 멈춤
+            let timer = null;
+
+            function go(fn, ms) { clearTimeout(timer); timer = setTimeout(fn, ms); }
+            function render() { typingTarget.textContent = chars.slice(0, n).join(''); }
+
+            function startStep(i) {
+                s = i;
+                chars = Array.from(steps[s].text);
+                n = 0;
+                render();
+                prompt.setAttribute('aria-label', steps[s].text);
+                phase = 'type';
+                if (steps[s].cat) showResult(steps[s].cat);   // 작품은 타이핑 시작과 함께 나타납니다.
+                typeTick();
+            }
+
+            function typeTick() {
+                if (n < chars.length) { n++; render(); go(typeTick, TYPE_SPEED); return; }
+                waitThenDelete(steps[s].cat ? RESULT_HOLD : INTRO_HOLD);
+            }
+
+            function waitThenDelete(ms) {
+                phase = 'hold';
+                if (held) { clearTimeout(timer); return; }
+                go(startDelete, ms);
+            }
+
+            function startDelete() { phase = 'delete'; hideResult(); deleteTick(); }
+
+            function deleteTick() {
+                if (n > 0) { n--; render(); go(deleteTick, BACK_SPEED); return; }
+                go(function () { startStep((s + 1) % steps.length); }, START_DELAY);
+            }
+
+            function hold() {
+                held = true;
+                if (phase === 'hold') clearTimeout(timer);
+            }
+
+            function release() {
+                held = false;
+                if (phase === 'hold') go(startDelete, RELEASE_HOLD);
+            }
+
+            // 질문 버튼에 마우스를 올리면 그 질문을 처음부터 다시 쓰고 결과를 보여 줍니다.
+            function askQuestion(i) {
+                held = true;
+                if (s === i && phase !== 'delete' && phase !== 'idle') {
+                    if (phase === 'hold') clearTimeout(timer);
+                    return;
+                }
+                clearTimeout(timer);
+                hideResult();
+                startStep(i);
+            }
+
+            questionButtons.forEach(function (btn, i) {
+                btn.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') askQuestion(i); });
+                btn.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') release(); });
+                btn.addEventListener('focus', function () { if (btn.matches(':focus-visible')) askQuestion(i); });
+                btn.addEventListener('blur', release);
+            });
+
+            result.addEventListener('pointerenter', hold);
+            result.addEventListener('pointerleave', release);
             result.addEventListener('focus', hold);
             result.addEventListener('blur', release);
 
-            function step() {
-                if (paused) { resume = step; return; }
-                typingTarget.textContent = chars.slice(0, n).join('');
-                const cur = steps[s];
-                if (!deleting && n === chars.length) {
-                    deleting = true;
-                    if (cur.cat) {
-                        setTimeout(function () { showResult(cur.cat); }, RESULT_DELAY);
-                        setTimeout(step, RESULT_DELAY + RESULT_HOLD);
-                    } else {
-                        setTimeout(step, INTRO_HOLD);
-                    }
-                    return;
-                }
-                if (deleting && n === chars.length) hideResult();
-                if (deleting && n === 0) {
-                    deleting = false;
-                    s = (s + 1) % steps.length;
-                    chars = Array.from(steps[s].text);
-                    prompt.setAttribute('aria-label', steps[s].text);
-                    setTimeout(step, START_DELAY);
-                    return;
-                }
-                n += deleting ? -1 : 1;
-                setTimeout(step, deleting ? BACK_SPEED : TYPE_SPEED);
-            }
-            setTimeout(step, START_DELAY);
+            go(function () { startStep(0); }, START_DELAY);
         }
     }
 
