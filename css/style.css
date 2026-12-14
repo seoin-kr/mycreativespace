@@ -5704,3 +5704,16 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 
     #main .hero-result-title { font-size: 13px; }
 }
+
+/* ---- hero ambient: reach the bottom of the hero and fade out softly (2026-12-14) ---- */
+.hero-ambient {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, rgba(0,0,0,.45) 88%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 0%, #000 72%, rgba(0,0,0,.45) 88%, transparent 100%);
+}
+.hero-ambient .a1 { height: max(34vw, 62%) !important; top: 30% !important; }
+.hero-ambient .a2 { height: max(24vw, 46%) !important; top: 50% !important; }
+.hero-ambient::after {
+    content: ""; position: absolute; left: 8%; right: 8%; bottom: -6%; height: 48%;
+    border-radius: 50%; filter: blur(80px);
+    background: radial-gradient(closest-side, rgba(214, 202, 246, .55), rgba(214, 202, 246, 0));
+}
