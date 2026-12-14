@@ -294,9 +294,9 @@ document.addEventListener('DOMContentLoaded', function () {
         branding: [
             {
                 slug: 'fold',
-                title: 'fold',
+                title: '페이스트리 하우스, fold',
                 category: 'Naming · Logo',
-                description: '겹겹이 쌓이는 일상의 따뜻함과 소중함을 담은 베이커리 브랜드',
+                description: '겹겹이 쌓이는 일상의 온기.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
                 // 이 브랜드의 모달에 표시할 내용을 입력하세요.
