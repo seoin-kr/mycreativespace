@@ -987,6 +987,36 @@ document.addEventListener('DOMContentLoaded', function () {
     initWork();
 
     /* =========================================================
+       14. 메인: 앰비언트 그라디언트 · 스크롤 안내
+       ========================================================= */
+
+    (function initHeroExtras() {
+        const hero = document.getElementById('main');
+        if (!hero) return;
+
+        // 앰비언트 빛 (은은하게, 아주 천천히 움직임)
+        const ambient = document.createElement('div');
+        ambient.className = 'hero-ambient';
+        ambient.setAttribute('aria-hidden', 'true');
+        ambient.innerHTML = '<span class="a1"></span><span class="a2"></span><span class="a3"></span>';
+        hero.prepend(ambient);
+        if (MOTION) {
+            gsap.to(ambient.querySelector('.a1'), { xPercent: 6, yPercent: -8, duration: 14, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+            gsap.to(ambient.querySelector('.a2'), { xPercent: 12, yPercent: 6, duration: 17, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+            gsap.to(ambient.querySelector('.a3'), { xPercent: -10, yPercent: 10, duration: 19, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+        }
+
+        // 스크롤 안내
+        const cue = document.createElement('a');
+        cue.className = 'hero-scroll';
+        cue.href = '#work';
+        cue.innerHTML = 'SCROLL<i aria-hidden="true"></i>';
+        cue.setAttribute('aria-label', '작업 보기로 이동');
+        hero.appendChild(cue);
+
+    })();
+
+    /* =========================================================
        15. 등장 모션
        - 제목: 단어가 아래에서 올라오는 마스크 효과
        - 나머지: 아래에서 살짝 떠오르며 등장 (한 번만)

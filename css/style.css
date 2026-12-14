@@ -5519,3 +5519,58 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     #contact > .section-kicker { top: 44px; }
     #contact .contact-bottom { bottom: 40px; }
 }
+
+/* =========================================================
+   2026.12 메인 디벨롭: 앰비언트 그라디언트 · 글래스 질문 버튼 · 스크롤 안내
+   ========================================================= */
+#main.hero { overflow: hidden; isolation: isolate; }
+/* 별 장식: 큰 별 두 개만 남기고 가장 작은 별은 정리 */
+#main.hero { background-size: 100px 100px, 64px 64px, 0 0; }
+
+/* 앰비언트 그라디언트: 검색창 뒤에서 은은하게 번지는 라벤더 빛 */
+.hero-ambient { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.hero-ambient span {
+    position: absolute; border-radius: 50%; filter: blur(70px); will-change: transform;
+}
+.hero-ambient .a1 { width: 54vw; height: 34vw; left: 23vw; top: 34%; background: radial-gradient(closest-side, rgba(200, 186, 242, .7), rgba(200, 186, 242, 0)); }
+.hero-ambient .a2 { width: 30vw; height: 24vw; left: 16vw; top: 52%; background: radial-gradient(closest-side, rgba(232, 214, 246, .75), rgba(232, 214, 246, 0)); }
+.hero-ambient .a3 { width: 30vw; height: 24vw; right: 14vw; top: 22%; background: radial-gradient(closest-side, rgba(214, 222, 250, .7), rgba(214, 222, 250, 0)); }
+
+/* 검색창: 흰색 유지 + 아주 옅은 빛 */
+#main .prompt-display {
+    background: rgba(255, 255, 255, .82) !important;
+    border-color: rgba(255, 255, 255, .9) !important;
+    box-shadow: 0 10px 40px rgba(104, 84, 163, .10), inset 0 1px 0 rgba(255, 255, 255, .9) !important;
+    -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+}
+
+/* 절제된 글래스: 질문 버튼에만 */
+#main .question-options button {
+    background: rgba(255, 255, 255, .42) !important;
+    border: 1px solid rgba(255, 255, 255, .75) !important;
+    box-shadow: 0 6px 22px rgba(104, 84, 163, .08), inset 0 1px 0 rgba(255, 255, 255, .8) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
+    color: #3b2c57 !important;
+    transition: background .35s ease, box-shadow .35s ease, transform .35s cubic-bezier(.2, .7, .2, 1) !important;
+}
+#main .question-options button span { color: #6854a3; }
+@media (hover: hover) {
+    #main .question-options button:hover {
+        background: rgba(255, 255, 255, .72) !important;
+        box-shadow: 0 10px 30px rgba(104, 84, 163, .16), inset 0 1px 0 #fff !important;
+        transform: translateY(-2px);
+    }
+}
+
+/* 스크롤 안내 */
+.hero-scroll {
+    position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    font-size: 11px; letter-spacing: .18em; color: #8a7fa3; text-decoration: none;
+}
+.hero-scroll i { position: relative; display: block; width: 1px; height: 38px; background: rgba(104, 84, 163, .18); overflow: hidden; }
+.hero-scroll i::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: #6854a3; animation: hero-scroll 2.2s cubic-bezier(.6, 0, .3, 1) infinite; }
+@keyframes hero-scroll { to { top: 100%; } }
+@media (max-width: 800px) { .hero-scroll { bottom: 22px; } }
+@media (prefers-reduced-motion: reduce) { .hero-scroll i::after { animation: none; top: 30%; } }
+@media (max-width: 800px) { .hero-scroll { display: none; } }
