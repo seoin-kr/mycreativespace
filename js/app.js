@@ -85,8 +85,8 @@ document.addEventListener('DOMContentLoaded', function () {
             image: 'images/work/deokjin-poster1-thumb.webp',
             detailImages: [
                 'images/work/deokjin-poster1-thumb.webp',
-                'images/work/deokjin-poster2.jpg',
                 'images/work/deokjin-poster3.jpg',
+                'images/work/deokjin-poster2.jpg',
 
             ]
         },
@@ -112,9 +112,8 @@ document.addEventListener('DOMContentLoaded', function () {
             image: 'images/work/youth-startup-mockup-thumb.webp',
             detailImages: [
                 'images/work/youth-startup-mockup.jpg',
-                'images/work/youth-startup-poster3-thumb.webp',
-                'images/work/youth-startup-poster2.jpg',
-                'images/work/youth-startup-poster1.jpg'
+                'images/work/youth-startup-poster1.jpg',
+                'images/work/youth-startup-poster2.jpg'
             ]
         },
         {
@@ -197,8 +196,6 @@ document.addEventListener('DOMContentLoaded', function () {
             detailImages: [
                 'images/work/job-lecture-mockup.jpg',
                 'images/work/job-lecture-before-after.jpg',
-                'images/work/job-lecture-poster3-thumb.webp',
-                'images/work/job-lecture-poster2.jpg',
                 'images/work/job-lecture-poster1.jpg'
             ]
         },
