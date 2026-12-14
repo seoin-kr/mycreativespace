@@ -64,33 +64,6 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         },
         {
-            title: '덕진공원의 밤 홍보포스터',
-            category: 'Poster',
-            description: '달빛이 연못에 내려앉는 시간.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Photoshop · Illustrator',           // 사용 프로그램
-            designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
-                설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
-                보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `압도적인 크기의 보랏빛 슈퍼문과 대비감이 뚜렷한 연화정도서관을 배치해 초현실적이고 몽환적인 공간감을 연출했습니다.
-                어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
-                심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/deokjin-poster1-thumb.webp',
-            detailImages: [
-                'images/work/deokjin-poster1-thumb.webp',
-                'images/work/deokjin-poster2.jpg',
-                'images/work/deokjin-poster3.jpg',
-
-            ]
-        },
-        {
             title: '청년창업지원사업 안내포스터',
             category: 'Poster',
             description: '청년의 시작을 그리다.',
@@ -115,59 +88,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 'images/work/youth-startup-poster3-thumb.webp',
                 'images/work/youth-startup-poster2.jpg',
                 'images/work/youth-startup-poster1.jpg'
-            ]
-        },
-        {
-            title: '공기업 취업특강 안내포스터 리디자인',
-            category: 'Poster',
-            description: '이제는 취업하세요!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
-                치환한 타이틀을 가장 먼저 보이도록 배치하여 
-                특강 참여가 참여자를 긍정적인 방향으로 
-                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `레드 계열의 컬러를 사용하여
-                가독성에 부담을 준다고 판단하여
-                블루 계열의 컬러를 사용함으로써
-                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/job-lecture-mockup-thumb.webp',
-            detailImages: [
-                'images/work/job-lecture-mockup.jpg',
-                'images/work/job-lecture-poster3-thumb.webp',
-                'images/work/job-lecture-poster2.jpg',
-                'images/work/job-lecture-poster1.jpg'
-            ]
-        },
-        {
-            title: '스타벅스 3단 리플렛',
-            category: 'Leaflet',
-            description: '스타벅스와 함께 특별한 순간을.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-            designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/work/starbucks-leaflet1-thumb.webp',
-            detailImages: [
-                'images/work/starbucks-leaflet5.jpg',
-                'images/work/starbucks-leaflet1.jpg',
-                'images/work/starbucks-leaflet2.jpg',
-                'images/work/starbucks-leaflet3.jpg',
-                'images/work/starbucks-leaflet4.jpg',
             ]
         },
         {
@@ -199,6 +119,86 @@ document.addEventListener('DOMContentLoaded', function () {
                 'images/work/yonsei-leaflet2.jpg',
                 'images/work/yonsei-leaflet3.jpg',
                 'images/work/yonsei-leaflet4.jpg',
+            ]
+        },
+        {
+            title: '덕진공원의 밤 홍보포스터',
+            category: 'Poster',
+            description: '달빛이 연못에 내려앉는 시간.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Photoshop · Illustrator',           // 사용 프로그램
+            designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
+                설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
+                보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `압도적인 크기의 보랏빛 슈퍼문과 대비감이 뚜렷한 연화정도서관을 배치해 초현실적이고 몽환적인 공간감을 연출했습니다.
+                어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
+                심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/deokjin-poster1-thumb.webp',
+            detailImages: [
+                'images/work/deokjin-poster1-thumb.webp',
+                'images/work/deokjin-poster2.jpg',
+                'images/work/deokjin-poster3.jpg',
+
+            ]
+        },
+        {
+            title: '스타벅스 3단 리플렛',
+            category: 'Leaflet',
+            description: '스타벅스와 함께 특별한 순간을.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'wide',
+            image: 'images/work/starbucks-leaflet1-thumb.webp',
+            detailImages: [
+                'images/work/starbucks-leaflet5.jpg',
+                'images/work/starbucks-leaflet1.jpg',
+                'images/work/starbucks-leaflet2.jpg',
+                'images/work/starbucks-leaflet3.jpg',
+                'images/work/starbucks-leaflet4.jpg',
+            ]
+        },
+        {
+            title: '공기업 취업특강 안내포스터 리디자인',
+            category: 'Poster',
+            description: '이제는 취업하세요!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
+                치환한 타이틀을 가장 먼저 보이도록 배치하여 
+                특강 참여가 참여자를 긍정적인 방향으로 
+                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `레드 계열의 컬러를 사용하여
+                가독성에 부담을 준다고 판단하여
+                블루 계열의 컬러를 사용함으로써
+                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/job-lecture-mockup-thumb.webp',
+            detailImages: [
+                'images/work/job-lecture-mockup.jpg',
+                'images/work/job-lecture-poster3-thumb.webp',
+                'images/work/job-lecture-poster2.jpg',
+                'images/work/job-lecture-poster1.jpg'
             ]
         },
         {
@@ -234,7 +234,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
             ]
         },
-
         ],
 
         web: [
