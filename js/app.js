@@ -41,256 +41,6 @@ document.addEventListener('DOMContentLoaded', function () {
        ========================================================= */
 
     const workData = {
-        visual: [{
-            title: 'YENA [LOVE CATCHER] 앨범 커버 디자인',
-            category: 'Album Cover',
-            description: '사랑을 잡아채는 순간, Catch! catch!',
-            detailDescription: `YENA의 5번째 미니앨범 [LOVE CATCHER]를 가정해 디자인한 비공식 팬메이드 앨범 커버입니다. (비상업적 개인 작업)`,
-            format: '3000 × 3000 px / CD 패키지 · 스트리밍 커버',
-            role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
-            tools: 'Photoshop',
-            designIntent: `타이틀 'Catch! catch!'의 장난스럽고 사랑스러운 에너지를 한눈에 전달하는 데 집중했습니다.
-                손가락 사이로 시선을 마주치는 클로즈업 사진을 중심에 두고, 타이틀이 얼굴 위를 가로지르도록 배치해
-                '마음을 붙잡는 순간'을 시각적으로 표현했습니다.`,
-            designApproach: `첫 'Catch!'는 흐르는 필기체로, 두 번째 'catch!'는 별 장식을 넣은 버블 글자로 만들어 리듬감과 대비를 주었습니다.
-                레터링에는 크롬처럼 반짝이는 질감과 핑크 그림자를 더해 사진의 핑크 톤과 어울리게 했고,
-                전체에 필름 노이즈를 입혀 Y2K 감성을 살렸습니다. 앨범 정보는 얇은 산세리프로 작게 정리해 레터링이 돋보이도록 했습니다.`,
-            layout: 'portrait',
-            image: 'images/work/yena-album-cd-thumb.webp',
-            detailImages: [
-                'images/work/yena-album-cd-thumb.webp',
-                'images/work/yena-album-cover.jpg',
-                'images/work/yena-album-phone.jpg'
-            ]
-        },
-        {
-            title: '덕진공원의 밤 홍보포스터',
-            category: 'Poster',
-            description: '달빛이 연못에 내려앉는 시간.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Photoshop · Illustrator',           // 사용 프로그램
-            designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
-                설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
-                보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `압도적인 크기의 보랏빛 슈퍼문과 대비감이 뚜렷한 연화정도서관을 배치해 초현실적이고 몽환적인 공간감을 연출했습니다.
-                어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
-                심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/deokjin-poster1-thumb.webp',
-            detailImages: [
-                'images/work/deokjin-poster1-thumb.webp',
-                'images/work/deokjin-poster3.jpg',
-                'images/work/deokjin-poster2.jpg',
-
-            ]
-        },
-        {
-            title: '청년창업지원사업 안내포스터',
-            category: 'Poster',
-            description: '청년의 시작을 그리다.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `청년층을 대상으로 하는 홍보물인 만큼 
-                성장과 시작을 상징하는 초록색 컬러를 
-                메인으로 사용하였습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `공공기관 홍보물의 기본적인 정보 전달 구조는 
-                유지하면서도 활기찬 청년을 보여주는 일러스트 요소를
-                활용하여 친근하고 적극적인 분위기를 표현했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/youth-startup-mockup-thumb.webp',
-            detailImages: [
-                'images/work/youth-startup-mockup.jpg',
-                'images/work/youth-startup-poster1.jpg',
-                'images/work/youth-startup-poster2.jpg'
-            ]
-        },
-        {
-            title: '스타벅스 3단 리플렛',
-            category: 'Leaflet',
-            description: '스타벅스와 함께 특별한 순간을.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-            designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/work/starbucks-leaflet1-thumb.webp',
-            detailImages: [
-                'images/work/starbucks-leaflet5.jpg',
-                'images/work/starbucks-leaflet1.jpg',
-                'images/work/starbucks-leaflet2.jpg',
-                'images/work/starbucks-leaflet3.jpg',
-                'images/work/starbucks-leaflet4.jpg',
-            ]
-        },
-        {
-            title: '연세대 2단 리플렛',
-            category: 'Leaflet',
-            description: '힘내라 우리 후배들!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
-                전달하기 위해 블루 컬러를 중심으로 전체적인 
-                톤앤매너를 구성했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `
-
-                외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
-                응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
-                원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
-                이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/work/yonsei-leaflet1-thumb.webp',
-            detailImages: [
-                'images/work/yonsei-leaflet5.jpg',
-                'images/work/yonsei-leaflet1.jpg',
-                'images/work/yonsei-leaflet2.jpg',
-                'images/work/yonsei-leaflet3.jpg',
-                'images/work/yonsei-leaflet4.jpg',
-            ]
-        },
-        {
-            title: '공기업 취업특강 안내포스터 리디자인',
-            category: 'Poster',
-            description: '이제는 취업하세요!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
-                치환한 타이틀을 가장 먼저 보이도록 배치하여 
-                특강 참여가 참여자를 긍정적인 방향으로 
-                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `레드 계열의 컬러를 사용하여
-                가독성에 부담을 준다고 판단하여
-                블루 계열의 컬러를 사용함으로써
-                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/job-lecture-mockup-thumb.webp',
-            detailImages: [
-                'images/work/job-lecture-mockup.jpg',
-                'images/work/job-lecture-before-after.jpg',
-                'images/work/job-lecture-poster1.jpg'
-            ]
-        },
-        {
-            title: '민생회복소비쿠폰 카드뉴스',
-            category: 'Card News',
-            description: '일상에 닿는 정책의 언어.',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: '1080 * 1080 px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator',           // 사용 프로그램
-            designIntent: `복잡한 정책 정보를 한눈에 파악할 수 있도록
-                페이지의 내용마다 컬러를 다르게 사용하였습니다.
-                중요한 내용은 레드 컬러와 크기 대비를 통해
-                자연스럽게 강조했습니다.
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `첫 페이지에서 시선을 유도하기 위해
-                큰 사이즈의 타이포그래피를 적용하였습니다.
-                신청을 유도하고, 정보를 직관적으로 인지할 수 있도록
-                일러스트 요소를 활용했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'portrait',
-            image: 'images/work/coupon-cardnews7-thumb.webp',
-            detailImages: [
-                'images/work/coupon-cardnews7.jpg',
-                'images/work/coupon-cardnews8.jpg',
-                'images/work/coupon-cardnews1-jpg.jpg',
-                'images/work/coupon-cardnews2-jpg.jpg',
-                'images/work/coupon-cardnews3-jpg.jpg',
-                'images/work/coupon-cardnews4-jpg.jpg',
-                'images/work/coupon-cardnews5-jpg.jpg',
-                'images/work/coupon-cardnews6-jpg.jpg'
-
-            ]
-        },
-        ],
-
-        web: [
-            {
-                title: 'CHERIE 코스메틱 웹사이트 메인배너 디자인',
-                category: 'Web Banner',
-                description: '당신의 무드를 말하는 단 하나의 컬러.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 이 작업의 모달에 표시할 내용을 입력하세요.
-                format: '1280 * 720px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator · Photoshop',           // 사용 프로그램
-                designIntent: `색조 제품을 선택할 때 확인하는 발색과 광택을 
-                첫 화면에서 함께 보여주고자 했습니다.
-                입술을 크게 드러낸 모델 이미지에 틴트 용기와 제형을 연결하여 
-                제품의 사용 모습과 실제 형태를 한 화면에서 확인하도록 구성했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-                designApproach: `립 컬러에서 가져온 버건디와 브라운을 화면 전반에 적용하고, 
-                왼쪽 배경의 명도를 낮춰 카피 영역을 확보했습니다. 
-                굵은 산세리프 제목에 가는 필기체를 겹쳐 형태의 대비를 주었으며 
-                제목 아래에 설명과 컬렉션 이동 버튼을 배치해 읽는 순서를 정리했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-                layout: 'portrait',
-                image: 'images/work/cherie-banner1-thumb.webp',
-                detailImages: [
-                    'images/work/cherie-banner1-thumb.webp',
-                    'images/work/cherie-banner2-jpg.jpg'
-                ]
-            },
-            {
-                title: 'IOPE 맨즈 웹사이트 & 상세페이지 리디자인 프로젝트',
-                category: 'Web · Detail Page',
-                description: '남자의 스킨케어, 하나로 완성되는 자신감.',
-                detailDescription: ``,
-                format: '1920 * 5390 px / 860 * 16775 px',
-                role: '디자인 / 개인 작업 100%',
-                tools: 'Figma · ChatGPT',
-                designIntent: `간편하면서도 효과적인 피부 관리를 원하는 사용자를 위해 ‘하나로 충분한 스킨케어’라는 메시지를 시각적으로 전달하고자 했습니다.
-                딥 네이비와 화이트를 중심으로 정제된 브랜드 이미지를 표현하고, 제품 이미지와 핵심 정보를 명확하게 제시해 제품에 대한 관심이 구매 및 탐색으로 이어지도록 설계했습니다.
-                또한, 상세페이지에서는 여러 단계의 스킨케어를 한 번에 끝내고 싶은 남성 사용자를 위해, 아이오페 맨 프로 레티놀 올인원의 기능과 사용법을 한 페이지에 담았습니다.
-                ‘사용 7일 후’를 기준으로 피부 개선 항목과 사용자 만족도를 구분해, 구매 전 궁금한 효과를 쉽게 찾아볼 수 있도록 기획했습니다.`,
-                designApproach: `메인 배너는 딥 네이비 배경과 스톤 질감의 받침으로 제품의 존재감을 강조하고, 좌측 카피와 우측 제품 이미지로 시선을 분리했습니다.
-                제품 라인업은 일정한 그리드로 정렬해 비교가 쉽도록 구성했으며, 주력 제품 영역은 연출 이미지와 효능 수치를 함께 배치해 정보의 주목도를 높였습니다.
-                넓은 여백과 블루 포인트 컬러로 시각적 일관성을 유지하고, 브랜드 배너와 높낮이를 달리한 리뷰 카드로 화면에 리듬을 더했습니다.
-                하단에는 기프트 이미지를 활용한 이벤트 영역을 배치해 구매 혜택을 안내했습니다.
-                또한, 상세페이지에서는 블랙과 화이트를 중심으로 섹션 제목을 검은 띠에 통일하고, 연초록을 포인트 컬러로 피부 개선 부위와 리뷰의 핵심 문구를 짚는 데 사용했습니다.
-                7일 후 개선 항목은 모델의 눈가와 볼 위에 표시하고, 4주 후 만족도는 가로 막대로 구성해 항목별 응답 비율을 비교할 수 있도록 했습니다.
-                정보가 이어지는 구간 사이에는 제품 사진을 에디토리얼 무드로 배치하고, 주요 기능과 성분은 아이콘과 도식으로 시각화했습니다.
-                하단에는 제형의 질감과 손등에 덜어낸 모습을 차례로 보여주어 제품을 어떻게 사용할지 떠올릴 수 있도록 했습니다.`,
-                layout: 'wide',
-                image: 'images/work/iope-web1-thumb.webp',
-                detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.jpg', 'images/work/iope-detail2.jpg'],
-                projectUrl: ''
-            },
-
-
-        ],
-
         branding: [
             {
                 slug: 'fold',
@@ -349,7 +99,292 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         ],
 
-        motion: [
+        graphic: [
+            {
+            title: 'YENA [LOVE CATCHER] 앨범 커버 디자인',
+            category: 'Album Cover',
+            description: '사랑을 잡아채는 순간, Catch! catch!',
+            detailDescription: `YENA의 5번째 미니앨범 [LOVE CATCHER]를 가정해 디자인한 비공식 팬메이드 앨범 커버입니다. (비상업적 개인 작업)`,
+            format: '3000 × 3000 px / CD 패키지 · 스트리밍 커버',
+            role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
+            tools: 'Photoshop',
+            designIntent: `타이틀 'Catch! catch!'의 장난스럽고 사랑스러운 에너지를 한눈에 전달하는 데 집중했습니다.
+                손가락 사이로 시선을 마주치는 클로즈업 사진을 중심에 두고, 타이틀이 얼굴 위를 가로지르도록 배치해
+                '마음을 붙잡는 순간'을 시각적으로 표현했습니다.`,
+            designApproach: `첫 'Catch!'는 흐르는 필기체로, 두 번째 'catch!'는 별 장식을 넣은 버블 글자로 만들어 리듬감과 대비를 주었습니다.
+                레터링에는 크롬처럼 반짝이는 질감과 핑크 그림자를 더해 사진의 핑크 톤과 어울리게 했고,
+                전체에 필름 노이즈를 입혀 Y2K 감성을 살렸습니다. 앨범 정보는 얇은 산세리프로 작게 정리해 레터링이 돋보이도록 했습니다.`,
+            layout: 'portrait',
+            image: 'images/work/yena-album-cd-thumb.webp',
+            detailImages: [
+                'images/work/yena-album-cd-thumb.webp',
+                'images/work/yena-album-cover.jpg',
+                'images/work/yena-album-phone.jpg'
+            ]
+        },
+            {
+            title: '청년창업지원사업 안내포스터',
+            category: 'Poster',
+            description: '청년의 시작을 그리다.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `청년층을 대상으로 하는 홍보물인 만큼 
+                성장과 시작을 상징하는 초록색 컬러를 
+                메인으로 사용하였습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `공공기관 홍보물의 기본적인 정보 전달 구조는 
+                유지하면서도 활기찬 청년을 보여주는 일러스트 요소를
+                활용하여 친근하고 적극적인 분위기를 표현했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/youth-startup-mockup-thumb.webp',
+            detailImages: [
+                'images/work/youth-startup-mockup.jpg',
+                'images/work/youth-startup-poster1.jpg',
+                'images/work/youth-startup-poster2.jpg'
+            ]
+        },
+            {
+            title: '스타벅스 3단 리플렛',
+            category: 'Leaflet',
+            description: '스타벅스와 함께 특별한 순간을.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `내지에서는 많은 정보량을 압축하여 한눈에 이해할 수 있도록 메뉴를 아이콘으로 만들어 디자인했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'wide',
+            image: 'images/work/starbucks-leaflet1-thumb.webp',
+            detailImages: [
+                'images/work/starbucks-leaflet5.jpg',
+                'images/work/starbucks-leaflet1.jpg',
+                'images/work/starbucks-leaflet2.jpg',
+                'images/work/starbucks-leaflet3.jpg',
+                'images/work/starbucks-leaflet4.jpg',
+            ]
+        },
+            {
+            title: '연세대 2단 리플렛',
+            category: 'Leaflet',
+            description: '힘내라 우리 후배들!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
+                전달하기 위해 블루 컬러를 중심으로 전체적인 
+                톤앤매너를 구성했습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `
+
+                외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
+                응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
+                원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
+                이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'wide',
+            image: 'images/work/yonsei-leaflet1-thumb.webp',
+            detailImages: [
+                'images/work/yonsei-leaflet5.jpg',
+                'images/work/yonsei-leaflet1.jpg',
+                'images/work/yonsei-leaflet2.jpg',
+                'images/work/yonsei-leaflet3.jpg',
+                'images/work/yonsei-leaflet4.jpg',
+            ]
+        },
+            {
+            title: '공기업 취업특강 안내포스터 리디자인',
+            category: 'Poster',
+            description: '이제는 취업하세요!',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
+                치환한 타이틀을 가장 먼저 보이도록 배치하여 
+                특강 참여가 참여자를 긍정적인 방향으로 
+                이끌어줄 수 있다는 느낌을 주도록 하였습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `레드 계열의 컬러를 사용하여
+                가독성에 부담을 준다고 판단하여
+                블루 계열의 컬러를 사용함으로써
+                이를 개선하였습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/job-lecture-mockup-thumb.webp',
+            detailImages: [
+                'images/work/job-lecture-mockup.jpg',
+                'images/work/job-lecture-before-after.jpg',
+                'images/work/job-lecture-poster1.jpg'
+            ]
+        },
+            {
+            title: '민생회복소비쿠폰 카드뉴스',
+            category: 'Card News',
+            description: '일상에 닿는 정책의 언어.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: '1080 * 1080 px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Illustrator',           // 사용 프로그램
+            designIntent: `복잡한 정책 정보를 한눈에 파악할 수 있도록
+                페이지의 내용마다 컬러를 다르게 사용하였습니다.
+                중요한 내용은 레드 컬러와 크기 대비를 통해
+                자연스럽게 강조했습니다.
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `첫 페이지에서 시선을 유도하기 위해
+                큰 사이즈의 타이포그래피를 적용하였습니다.
+                신청을 유도하고, 정보를 직관적으로 인지할 수 있도록
+                일러스트 요소를 활용했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/coupon-cardnews7-thumb.webp',
+            detailImages: [
+                'images/work/coupon-cardnews7.jpg',
+                'images/work/coupon-cardnews8.jpg',
+                'images/work/coupon-cardnews1-jpg.jpg',
+                'images/work/coupon-cardnews2-jpg.jpg',
+                'images/work/coupon-cardnews3-jpg.jpg',
+                'images/work/coupon-cardnews4-jpg.jpg',
+                'images/work/coupon-cardnews5-jpg.jpg',
+                'images/work/coupon-cardnews6-jpg.jpg'
+
+            ]
+        }
+        ],
+
+        contents: [
+            {
+                title: 'IOPE 맨즈 웹사이트 & 상세페이지 리디자인 프로젝트',
+                category: 'Web · Detail Page',
+                description: '남자의 스킨케어, 하나로 완성되는 자신감.',
+                detailDescription: ``,
+                format: '1920 * 5390 px / 860 * 16775 px',
+                role: '디자인 / 개인 작업 100%',
+                tools: 'Figma · ChatGPT',
+                designIntent: `간편하면서도 효과적인 피부 관리를 원하는 사용자를 위해 ‘하나로 충분한 스킨케어’라는 메시지를 시각적으로 전달하고자 했습니다.
+                딥 네이비와 화이트를 중심으로 정제된 브랜드 이미지를 표현하고, 제품 이미지와 핵심 정보를 명확하게 제시해 제품에 대한 관심이 구매 및 탐색으로 이어지도록 설계했습니다.
+                또한, 상세페이지에서는 여러 단계의 스킨케어를 한 번에 끝내고 싶은 남성 사용자를 위해, 아이오페 맨 프로 레티놀 올인원의 기능과 사용법을 한 페이지에 담았습니다.
+                ‘사용 7일 후’를 기준으로 피부 개선 항목과 사용자 만족도를 구분해, 구매 전 궁금한 효과를 쉽게 찾아볼 수 있도록 기획했습니다.`,
+                designApproach: `메인 배너는 딥 네이비 배경과 스톤 질감의 받침으로 제품의 존재감을 강조하고, 좌측 카피와 우측 제품 이미지로 시선을 분리했습니다.
+                제품 라인업은 일정한 그리드로 정렬해 비교가 쉽도록 구성했으며, 주력 제품 영역은 연출 이미지와 효능 수치를 함께 배치해 정보의 주목도를 높였습니다.
+                넓은 여백과 블루 포인트 컬러로 시각적 일관성을 유지하고, 브랜드 배너와 높낮이를 달리한 리뷰 카드로 화면에 리듬을 더했습니다.
+                하단에는 기프트 이미지를 활용한 이벤트 영역을 배치해 구매 혜택을 안내했습니다.
+                또한, 상세페이지에서는 블랙과 화이트를 중심으로 섹션 제목을 검은 띠에 통일하고, 연초록을 포인트 컬러로 피부 개선 부위와 리뷰의 핵심 문구를 짚는 데 사용했습니다.
+                7일 후 개선 항목은 모델의 눈가와 볼 위에 표시하고, 4주 후 만족도는 가로 막대로 구성해 항목별 응답 비율을 비교할 수 있도록 했습니다.
+                정보가 이어지는 구간 사이에는 제품 사진을 에디토리얼 무드로 배치하고, 주요 기능과 성분은 아이콘과 도식으로 시각화했습니다.
+                하단에는 제형의 질감과 손등에 덜어낸 모습을 차례로 보여주어 제품을 어떻게 사용할지 떠올릴 수 있도록 했습니다.`,
+                layout: 'wide',
+                image: 'images/work/iope-web1-thumb.webp',
+                detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.jpg', 'images/work/iope-detail2.jpg'],
+                projectUrl: ''
+            },
+            {
+                title: 'CHERIE 코스메틱 웹사이트 메인배너 디자인',
+                category: 'Web Banner',
+                description: '당신의 무드를 말하는 단 하나의 컬러.',
+                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+                detailDescription: ``,
+                // 이 작업의 모달에 표시할 내용을 입력하세요.
+                format: '1280 * 720px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+                role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+                tools: 'Illustrator · Photoshop',           // 사용 프로그램
+                designIntent: `색조 제품을 선택할 때 확인하는 발색과 광택을 
+                첫 화면에서 함께 보여주고자 했습니다.
+                입술을 크게 드러낸 모델 이미지에 틴트 용기와 제형을 연결하여 
+                제품의 사용 모습과 실제 형태를 한 화면에서 확인하도록 구성했습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+                designApproach: `립 컬러에서 가져온 버건디와 브라운을 화면 전반에 적용하고, 
+                왼쪽 배경의 명도를 낮춰 카피 영역을 확보했습니다. 
+                굵은 산세리프 제목에 가는 필기체를 겹쳐 형태의 대비를 주었으며 
+                제목 아래에 설명과 컬렉션 이동 버튼을 배치해 읽는 순서를 정리했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+                layout: 'portrait',
+                image: 'images/work/cherie-banner1-thumb.webp',
+                detailImages: [
+                    'images/work/cherie-banner1-thumb.webp',
+                    'images/work/cherie-banner2-jpg.jpg'
+                ]
+            },
+            {
+            title: '덕진공원의 밤 홍보포스터',
+            category: 'Poster',
+            description: '달빛이 연못에 내려앉는 시간.',
+            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+            detailDescription: ``,
+            // 이 작업의 모달에 표시할 내용을 입력하세요.
+            format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
+            role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            tools: 'Photoshop · Illustrator',           // 사용 프로그램
+            designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
+                설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
+                보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
+
+`,    // 작업의 목적 · 대상 · 전달할 메시지
+            designApproach: `압도적인 크기의 보랏빛 슈퍼문과 대비감이 뚜렷한 연화정도서관을 배치해 초현실적이고 몽환적인 공간감을 연출했습니다.
+                어두운 밤하늘 배경 위에 따뜻한 크림 옐로우 톤의 타이틀과 은은한 그림자를 더해 가독성과 입체감을 높였으며,
+                심플한 화이트 단색 심볼 로고('VISIT JEONJU')를 우측 상단에 정렬하여 아트 포스터로서의 세련된 균형을 완성했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
+            layout: 'portrait',
+            image: 'images/work/deokjin-poster1-thumb.webp',
+            detailImages: [
+                'images/work/deokjin-poster1-thumb.webp',
+                'images/work/deokjin-poster3.jpg',
+                'images/work/deokjin-poster2.jpg',
+
+            ]
+        },
+            {
+                title: 'G-MARKET 2D 30s 모션그래픽',
+                category: 'Motion Graphics',
+                description: '검색부터 선택까지, 쇼핑의 흐름을 담은 2D 모션그래픽',
+                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
+                detailDescription: ``,
+                // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
+                duration: '00:30',                  // 예: '00:30'
+                role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
+                tools: 'After Effects · Illustrator · ChatGPT',                     // 예: 'After Effects · Premiere Pro'
+                productionNotes: `온라인 쇼핑 플랫폼 G마켓을 주제로, 검색부터 상품을 발견하고 선택해 장바구니에 담는 과정을
+                하나의 흐름으로 구성한 30초 모션그래픽 광고 영상을 제작했습니다.
+
+                전체 영상은 SEARCH → FIND → CHOOSE → ADD의 쇼핑 경험을 중심으로 전개했으며,
+                검색창에 키워드를 직접 입력하고 삭제하는 타이핑 모션, 상품 카드의 이동과 회전, 아이콘 및
+                타이포그래피 전환 등 다양한 2D 모션을 활용해 짧은 러닝타임 안에서도 화면의 리듬이 끊기지
+                않도록 구성했습니다.
+                
+                특히 ‘사람과 상품을 잇는, 취향과 브랜드를 잇는’이라는 메시지를 중심으로 ‘잇는’이라는 키워드가
+                자연스럽게 연결되도록 연출하고, 검색과 선택이라는 익숙한 쇼핑 행동을 직관적인 그래픽으로
+                시각화했습니다.
+                
+                G마켓의 브랜드 컬러와 쇼핑 UI에서 연상되는 그래픽 요소를 적극적으로 활용하되,
+                실제 웹 화면을 그대로 재현하기보다는 광고 영상에 적합한 타이포그래피와 카드형 레이아웃으로
+                재구성했습니다.
+
+                빠르고 경쾌한 온라인 쇼핑 경험을 표현하는 데 중점을 두었습니다.`,           // 기획 의도와 제작 과정을 여러 문단으로 입력
+                projectUrl: '',                // 상세 페이지가 있으면 주소 입력
+
+                layout: 'wide',
+                image: 'images/work/gmarket1-thumb.webp',
+
+                // YouTube 공유 주소의 영상 ID
+                youtubeId: 'F6jmoRrXnYE',
+
+                detailImages: [
+                    'images/work/gmarket2.jpg'
+                ]
+            },
             {
                 title: '한국수목원정원관리원 공모전 생성형 AI 활용 (숏폼 부문)',
                 category: 'AI Short-form',
@@ -392,44 +427,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 ]
             },
             {
-                title: 'G-MARKET 2D 30s 모션그래픽',
-                category: 'Motion Graphics',
-                description: '검색부터 선택까지, 쇼핑의 흐름을 담은 2D 모션그래픽',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
-                duration: '00:30',                  // 예: '00:30'
-                role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
-                tools: 'After Effects · Illustrator · ChatGPT',                     // 예: 'After Effects · Premiere Pro'
-                productionNotes: `온라인 쇼핑 플랫폼 G마켓을 주제로, 검색부터 상품을 발견하고 선택해 장바구니에 담는 과정을
-                하나의 흐름으로 구성한 30초 모션그래픽 광고 영상을 제작했습니다.
-
-                전체 영상은 SEARCH → FIND → CHOOSE → ADD의 쇼핑 경험을 중심으로 전개했으며,
-                검색창에 키워드를 직접 입력하고 삭제하는 타이핑 모션, 상품 카드의 이동과 회전, 아이콘 및
-                타이포그래피 전환 등 다양한 2D 모션을 활용해 짧은 러닝타임 안에서도 화면의 리듬이 끊기지
-                않도록 구성했습니다.
-                
-                특히 ‘사람과 상품을 잇는, 취향과 브랜드를 잇는’이라는 메시지를 중심으로 ‘잇는’이라는 키워드가
-                자연스럽게 연결되도록 연출하고, 검색과 선택이라는 익숙한 쇼핑 행동을 직관적인 그래픽으로
-                시각화했습니다.
-                
-                G마켓의 브랜드 컬러와 쇼핑 UI에서 연상되는 그래픽 요소를 적극적으로 활용하되,
-                실제 웹 화면을 그대로 재현하기보다는 광고 영상에 적합한 타이포그래피와 카드형 레이아웃으로
-                재구성했습니다.
-
-                빠르고 경쾌한 온라인 쇼핑 경험을 표현하는 데 중점을 두었습니다.`,           // 기획 의도와 제작 과정을 여러 문단으로 입력
-                projectUrl: '',                // 상세 페이지가 있으면 주소 입력
-
-                layout: 'wide',
-                image: 'images/work/gmarket1-thumb.webp',
-
-                // YouTube 공유 주소의 영상 ID
-                youtubeId: 'F6jmoRrXnYE',
-
-                detailImages: [
-                    'images/work/gmarket2.jpg'
-                ]
-            }, {
                 title: '넷플릭스 인트로 활용 식전영상',
                 category: 'Video Editing',
                 description: '두 사람의 이야기가 한 편의 시리즈가 되다.',
@@ -465,8 +462,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 ]
             }
         ]
-
-
     };
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
@@ -513,13 +508,12 @@ document.addEventListener('DOMContentLoaded', function () {
        05. Work 목록: 가로 슬라이드 (Swiper)
        ========================================================= */
 
-    const CATS = { visual: 'Visual', web: 'Web', branding: 'Branding', motion: 'Video' };
+    const CATS = { branding: 'Branding', graphic: 'Graphic', contents: 'Contents' };
     const workTabs = document.querySelectorAll('.work-tabs button');
     const workPanels = {
-        visual: document.getElementById('panel-visual'),
-        web: document.getElementById('panel-web'),
         branding: document.getElementById('panel-branding'),
-        motion: document.getElementById('panel-motion')
+        graphic: document.getElementById('panel-graphic'),
+        contents: document.getElementById('panel-contents')
     };
 
     // 상세 페이지 이전/다음 이동을 위해 전체 작업을 한 줄로 모읍니다.
@@ -827,14 +821,15 @@ document.addEventListener('DOMContentLoaded', function () {
         document.getElementById('wp-desc').innerHTML =
             paragraphs(w.detailDescription || w.description).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
-        const third = cat === 'motion' ? ['RUNNING TIME', w.duration]
+        const isVideo = !!(w.youtubeId || w.duration);
+        const third = isVideo ? ['RUNNING TIME', w.duration]
             : cat === 'branding' ? ['SCOPE', w.scope] : ['FORMAT', w.format];
         document.getElementById('wp-facts').innerHTML =
             factRow('PROJECT TYPE', catLabel) + factRow(third[0], third[1]) +
             factRow('ROLE · CONTRIBUTION', w.role) + factRow('TOOLS', w.tools);
 
         let process = '';
-        if (cat === 'motion') process = processRow('기획 의도 · 제작 과정', w.productionNotes);
+        if (isVideo) process = processRow('기획 의도 · 제작 과정', w.productionNotes);
         else if (cat === 'branding') process = processRow('브랜드 콘셉트', w.brandConcept) + processRow('아이덴티티 전개', w.identityNotes);
         else process = processRow('디자인 의도', w.designIntent) + processRow('표현 방식 · 제작 과정', w.designApproach);
         document.getElementById('wp-process').innerHTML = process;
@@ -941,7 +936,7 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
         const requested = new URLSearchParams(window.location.search).get('category');
-        switchCategory(Object.prototype.hasOwnProperty.call(workPanels, requested) ? requested : 'visual');
+        switchCategory(Object.prototype.hasOwnProperty.call(workPanels, requested) ? requested : 'branding');
 
         document.addEventListener('click', function (e) {
             const card = e.target.closest('[data-open-work]');
@@ -1268,7 +1263,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const promptBox = prompt ? prompt.closest('.prompt-display') : null;
 
     // 분야별로 보여 줄 대표 작업 (각 분야 안에서 몇 번째 작업인지, 0부터)
-    const HERO_PICKS = { visual: 0, web: 0, branding: 0, motion: 0 };
+    const HERO_PICKS = { branding: 0, graphic: 0, contents: 0 };
 
     if (prompt && promptBox) {
         const introText = prompt.textContent.trim();

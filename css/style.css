@@ -5742,3 +5742,16 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     #contact .social-link svg { width: 22px !important; height: 22px !important; }
     #contact .social-link .behance-mark { font-size: 19px !important; }
 }
+
+/* 3 question buttons: center the last one under the first row (2026-12-21) */
+@media (min-width: 701px) {
+    #main .question-options button:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 6px);
+    }
+}
+@media (max-width: 700px) {
+    #main.hero > .eyebrow { justify-content: center; letter-spacing: .08em !important; }
+    #main.hero > .eyebrow span { white-space: nowrap; max-width: none !important; width: auto !important; flex: none !important; font-size: 10px !important; }
+}
