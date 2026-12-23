@@ -200,37 +200,6 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         },
             {
-            title: '연세대 2단 리플렛',
-            category: 'Leaflet',
-            description: '힘내라 우리 후배들!',
-            // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-            detailDescription: ``,
-            // 이 작업의 모달에 표시할 내용을 입력하세요.
-            format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
-            role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
-            designIntent: `캠페인의 목적과 신뢰감을 효과적으로 
-                전달하기 위해 블루 컬러를 중심으로 전체적인 
-                톤앤매너를 구성했습니다.
-
-`,    // 작업의 목적 · 대상 · 전달할 메시지
-            designApproach: `
-
-                외지에서는 캠페인의 메시지와 일러스트를 활용해 후배를
-                응원하는 따뜻한 의미를 강조하고, 내지에서는 기부자가
-                원하는 장학금 유형을 선택하여 약정서 작성까지 빠르게
-                이어갈 수 있도록 설계했습니다.`,  // 컬러 · 서체 · 이미지 · 레이아웃의 표현 의도
-            layout: 'wide',
-            image: 'images/work/yonsei-leaflet1-thumb.webp',
-            detailImages: [
-                'images/work/yonsei-leaflet5.jpg',
-                'images/work/yonsei-leaflet1.jpg',
-                'images/work/yonsei-leaflet2.jpg',
-                'images/work/yonsei-leaflet3.jpg',
-                'images/work/yonsei-leaflet4.jpg',
-            ]
-        },
-            {
             title: '공기업 취업특강 안내포스터 리디자인',
             category: 'Poster',
             description: '이제는 취업하세요!',
@@ -465,7 +434,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
-    const RATIO = { "images/work/fold-exterior-thumb.webp": 1.5, "images/work/job-lecture-before-after.jpg": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.jpg": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.jpg": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.jpg": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.jpg": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.jpg": 1.25, "images/work/deokjin-poster3.jpg": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.jpg": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/yonsei-leaflet1-thumb.webp": 0.8, "images/work/yonsei-leaflet1.jpg": 0.8003, "images/work/yonsei-leaflet2.jpg": 0.8, "images/work/yonsei-leaflet3.jpg": 0.7078, "images/work/yonsei-leaflet4.jpg": 0.7078, "images/work/yonsei-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
+    const RATIO = { "images/work/fold-exterior-thumb.webp": 1.5, "images/work/job-lecture-before-after.jpg": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.jpg": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.jpg": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.jpg": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.jpg": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.jpg": 1.25, "images/work/deokjin-poster3.jpg": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.jpg": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {
