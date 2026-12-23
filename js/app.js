@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
             {
                 slug: 'liton',
                 title: 'LIT:ON',
-                category: 'Brand Identity',
+                category: 'Brand Identity · Detail Page',
                 description: '',                // 목록에 보일 짧은 감성 문구
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
             },
             {
                 title: '올리브베러 리브랜딩 & 패키지 디자인 프로젝트',
-                category: 'Rebranding · Package',
+                category: 'Rebranding · Logo · Package · Web',
                 description: '나에게 필요한 웰니스를 찾다.',
                 detailDescription: ``,
                 format: 'Desktop 메인 페이지',
@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
             {
                 slug: 'fold',
                 title: '페이스트리 하우스, fold',
-                category: 'Naming · Logo',
+                category: 'Brand Identity · Logo',
                 description: '겹겹이 쌓이는 일상의 온기.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
