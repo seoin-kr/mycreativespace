@@ -799,8 +799,7 @@ document.addEventListener('DOMContentLoaded', function () {
         pageIndex = (i + allWorks.length) % allWorks.length;
         const w = allWorks[pageIndex];
         const cat = w._cat;
-        const catLabel = (w.category && !w.category.startsWith(CATS[cat]))
-            ? CATS[cat] + ' · ' + w.category : (w.category || CATS[cat]);
+        const catLabel = w.category || CATS[cat];
 
         document.getElementById('wp-count').textContent =
             String(pageIndex + 1).padStart(2, '0') + ' / ' + String(allWorks.length).padStart(2, '0');
