@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
         branding: [
             {
                 slug: 'liton',
-                title: '나이트 스킨케어, LIT:ON',
+                title: '컨템포러리 스킨케어 브랜드, LIT:ON',
                 category: 'Brand Identity · Logo · Package · Detail Page',
                 description: '하루가 끝나고, 내가 빛나는 시간.',                // 목록에 보일 짧은 감성 문구
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
