@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 ]
             },
             {
-                title: '올리브베러 리브랜딩 & 패키지 디자인 프로젝트',
+                title: '웰니스 라이프스타일 브랜드, 올리브베러',
                 category: 'Rebranding · Logo · Package · Web',
                 description: '나에게 필요한 웰니스를 찾다.',
                 detailDescription: ``,
@@ -99,9 +99,9 @@ document.addEventListener('DOMContentLoaded', function () {
             },
             {
                 slug: 'burgerclub',
-                title: 'BURGERCLUB',
+                title: '수제버거 브랜드, BURGERCLUB',
                 category: 'Brand Identity · Package',
-                description: '편하게 맛있는 버거를 마음껏 먹고 싶은 사람들을 위한 수제버거 브랜드',
+                description: '편하게, 맛있게, 마음껏.',
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
                 // 이 브랜드의 모달에 표시할 내용을 입력하세요.
