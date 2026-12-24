@@ -5776,3 +5776,15 @@ html.wp-open, html.wp-open body { overflow: hidden; }
         white-space: nowrap;
     }
 }
+
+/* Branding modal: boards full width first, facts below (2026-12-24) */
+.wp-body.wp-body--stack { display: flex !important; flex-direction: column; gap: 56px; }
+.wp-body--stack .wp-media { order: 1; gap: 0; width: 100%; }
+.wp-body--stack .wp-media > img { border-radius: 0; }
+.wp-body--stack .wp-media > img:first-child { border-radius: 8px 8px 0 0; }
+.wp-body--stack .wp-media > img:last-child { border-radius: 0 0 8px 8px; }
+.wp-body--stack .wp-info { order: 2; position: static; }
+.wp-body--stack .wp-facts { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); column-gap: 32px; }
+.wp-body--stack .wp-info { width: 100% !important; max-width: none !important; }
+.wp-body--stack .wp-facts { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; column-gap: 32px; }
+@media (max-width: 700px) { .wp-body--stack .wp-facts { grid-template-columns: 1fr !important; } }
