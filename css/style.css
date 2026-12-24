@@ -5755,3 +5755,24 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     #main.hero > .eyebrow { justify-content: center; letter-spacing: .08em !important; }
     #main.hero > .eyebrow span { white-space: nowrap; max-width: none !important; width: auto !important; flex: none !important; font-size: 10px !important; }
 }
+
+/* hero question buttons: one row of three (2026-12-24) */
+@media (min-width: 1000px) {
+    #main .question-options {
+        display: flex !important;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 10px;
+        width: auto !important;
+        max-width: none !important;
+    }
+    #main .question-options button,
+    #main .question-options button:last-child:nth-child(odd) {
+        width: auto !important;
+        flex: 0 0 auto;
+        grid-column: auto;
+        justify-self: auto;
+        gap: 14px;
+        white-space: nowrap;
+    }
+}
