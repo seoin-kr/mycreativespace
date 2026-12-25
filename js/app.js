@@ -76,10 +76,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 image: 'images/work/olivebetter-bag-thumb.webp',
                 detailImages: [
-                    'images/work/olivebetter-board1b.jpg',
-                    'images/work/olivebetter-board2.jpg',
-                    'images/work/olivebetter-board3.jpg',
-                    'images/work/olivebetter-board4.jpg',
+                    'images/work/olivebetter-board1b.webp',
+                    'images/work/olivebetter-board2.webp',
+                    'images/work/olivebetter-board3.webp',
+                    'images/work/olivebetter-board4.webp',
                     'images/work/olivebetter-board5.jpg'
                 ],
                 projectUrl: ''
@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 image: 'images/work/fold-exterior-thumb.webp',
                 detailImages: [
-                    'images/work/fold-board.jpg'
+                    'images/work/fold-board.webp'
                 ]
             },
             {
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 image: 'images/work/burgerclub-thumb.webp',
                 detailImages: [
-                    'images/work/burgerclub.jpg'
+                    'images/work/burgerclub.webp'
                 ]
             }
         ],
@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', function () {
             image: 'images/work/yena-album-cd-thumb.webp',
             detailImages: [
                 'images/work/yena-album-cd-thumb.webp',
-                'images/work/yena-album-cover.jpg',
+                'images/work/yena-album-cover.webp',
                 'images/work/yena-album-phone.jpg'
             ]
         },
@@ -169,8 +169,8 @@ document.addEventListener('DOMContentLoaded', function () {
             image: 'images/work/deokjin-poster1-thumb.webp',
             detailImages: [
                 'images/work/deokjin-poster1-thumb.webp',
-                'images/work/deokjin-poster3.jpg',
-                'images/work/deokjin-poster2.jpg',
+                'images/work/deokjin-poster3.webp',
+                'images/work/deokjin-poster2.webp',
 
             ]
         },
@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function () {
             layout: 'portrait',
             image: 'images/work/youth-startup-mockup-thumb.webp',
             detailImages: [
-                'images/work/youth-startup-mockup.jpg',
+                'images/work/youth-startup-mockup.webp',
                 'images/work/youth-startup-poster1.jpg',
                 'images/work/youth-startup-poster2.jpg'
             ]
@@ -247,8 +247,8 @@ document.addEventListener('DOMContentLoaded', function () {
             layout: 'portrait',
             image: 'images/work/job-lecture-mockup-thumb.webp',
             detailImages: [
-                'images/work/job-lecture-mockup.jpg',
-                'images/work/job-lecture-before-after.jpg',
+                'images/work/job-lecture-mockup.webp',
+                'images/work/job-lecture-before-after.webp',
                 'images/work/job-lecture-poster1.jpg'
             ]
         }
@@ -277,7 +277,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 하단에는 제형의 질감과 손등에 덜어낸 모습을 차례로 보여주어 제품을 어떻게 사용할지 떠올릴 수 있도록 했습니다.`,
                 layout: 'wide',
                 image: 'images/work/iope-web1-thumb.webp',
-                detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.jpg', 'images/work/iope-detail2.jpg'],
+                detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.webp', 'images/work/iope-detail2.jpg'],
                 projectUrl: ''
             },
             {
@@ -459,7 +459,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
-    const RATIO = { "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.jpg": 1.1225, "images/work/fold-board.jpg": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.jpg": 2.8125, "images/work/olivebetter-board3.jpg": 2.1656, "images/work/olivebetter-board4.jpg": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.jpg": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.jpg": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.jpg": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.jpg": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.jpg": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.jpg": 1.25, "images/work/deokjin-poster3.jpg": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.jpg": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
+    const RATIO = { "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {
@@ -1062,7 +1062,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 .from('#main .eyebrow', { opacity: 0, y: 16, duration: .7 }, .1)
                 .fromTo(words, { opacity: 0, yPercent: 45 }, { opacity: 1, yPercent: 0, duration: 1, stagger: .08 }, .2)
                 .from('#main .prompt-display', { opacity: 0, y: 24, duration: .8 }, .55)
-                .from('#main .question-options button', { opacity: 0, y: 20, duration: .7, stagger: .08 }, .7);
+                .fromTo('#main .question-options button', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .7, stagger: .08, clearProps: 'transform' }, .7);
         }
 
         // 섹션 제목
@@ -1258,7 +1258,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const promptBox = prompt ? prompt.closest('.prompt-display') : null;
 
     // 분야별로 보여 줄 대표 작업 (각 분야 안에서 몇 번째 작업인지, 0부터)
-    const HERO_PICKS = { branding: 2, graphic: 0, contents: 0 };  // branding 2 = fold (LIT:ON 완성 전까지)
+    const HERO_PICKS = { branding: 0, graphic: 0, contents: 0 };  // 각 카테고리 맨 앞 작업
 
     if (prompt && promptBox) {
         const introText = prompt.textContent.trim();
@@ -1283,7 +1283,7 @@ document.addEventListener('DOMContentLoaded', function () {
         resultSlot.className = 'hero-result-slot';
         resultSlot.appendChild(result);
         const conversation = document.querySelector('#main .conversation');
-        if (conversation) conversation.insertBefore(resultSlot, conversation.firstChild);
+        if (conversation) conversation.appendChild(resultSlot);  // 버튼 아래에 미리보기 카드
         else promptBox.after(resultSlot);
         const resultImg = result.querySelector('img');
         const resultLabel = result.querySelector('.hero-result-label');
@@ -1307,7 +1307,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (!p) return;
             resultIndex = p.globalIndex;
             resultImg.src = p.work.image;
-            resultLabel.textContent = (CATS[cat] || cat).toUpperCase() + ' · ' + String(p.globalIndex + 1).padStart(2, '0');
+            resultLabel.textContent = (CATS[cat] || cat).toUpperCase() + ' · ' + String((HERO_PICKS[cat] || 0) + 1).padStart(2, '0');  // 카테고리 안 순서
             resultTitle.textContent = p.work.title;
             result.setAttribute('aria-label', p.work.title + ' 작업 보기');
             result.removeAttribute('tabindex');

@@ -1,3 +1,10 @@
+@font-face {
+    font-family: 'SUIT Variable';
+    src: url('../fonts/SUIT-Variable.woff2') format('woff2-variations'), url('../fonts/SUIT-Variable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
 :root {
     --lavender-light: #c8baf2;
     --lavender: var(--lavender-light);
@@ -712,7 +719,7 @@ footer {
 h2,
 .hero h1,
 .art strong {
-    font-family: "Manrope", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-family: "Manrope", "SUIT Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 button:focus-visible,
@@ -2596,7 +2603,7 @@ footer {
 #main .hero-heading-group h1,
 #contact .contact-title {
     display: block;
-    font-family: "Manrope", "Noto Sans KR", sans-serif;
+    font-family: "Manrope", "SUIT Variable", sans-serif;
     text-align: center;
     padding: 0;
     word-break: keep-all;
@@ -3528,7 +3535,7 @@ a:focus-visible {
     display: block;
     margin: 0;
     padding: 0;
-    font-family: "Noto Sans KR", sans-serif;
+    font-family: "SUIT Variable", sans-serif;
     font-style: normal;
     line-height: 1.8;
     letter-spacing: 0;
@@ -3589,7 +3596,7 @@ a:focus-visible {
 }
 
 body {
-    font-family: "Noto Sans KR", Arial, sans-serif;
+    font-family: "SUIT Variable", Arial, sans-serif;
 }
 
 header {
@@ -3688,7 +3695,7 @@ header nav a {
 
 #work .work-heading h2,
 #about .about-heading h2 {
-    font-family: Arial, "Noto Sans KR", sans-serif;
+    font-family: Arial, "SUIT Variable", sans-serif;
 }
 
 #work .work-tabs {
@@ -3876,7 +3883,7 @@ header nav a {
 }
 
 :root {
-    --font-ui: "Inter", "Noto Sans KR", sans-serif;
+    --font-ui: "SUIT Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 body {
@@ -4832,7 +4839,8 @@ main {
 /* Latest layout and component adjustments extracted from index.html. */
 @font-face {
     font-family: 'Cafe24ShiningStar';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Shiningstar.woff') format('woff');
+    src: url('../fonts/cafe24-shiningstar-hero.woff2') format('woff2'),
+         url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Shiningstar.woff') format('woff');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -4906,7 +4914,7 @@ main {
 }
 
 #main.hero>.hero-heading-group h1 .hero-emphasis {
-    font-family: 'Cafe24ShiningStar', 'Noto Sans KR', sans-serif;
+    font-family: 'Cafe24ShiningStar', 'SUIT Variable', sans-serif;
     font-weight: 400;
     font-size: 1.3em;
     letter-spacing: -.025em;
@@ -5067,7 +5075,7 @@ main {
 }
 
 #contact .contact-title {
-    font-family: 'Cafe24ShiningStar', 'Noto Sans KR', sans-serif;
+    font-family: 'Cafe24ShiningStar', 'SUIT Variable', sans-serif;
     font-weight: 400;
     line-height: 1.3;
     letter-spacing: -.025em;
@@ -5366,7 +5374,7 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     position: fixed; inset: 0; z-index: 1000;
     overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
     background: #faf9fc; color: #242720;
-    font-family: "Inter", "Noto Sans KR", sans-serif;
+    font-family: "SUIT Variable", sans-serif;
 }
 .work-page[hidden] { display: none; }
 .wp-bar {
@@ -5788,3 +5796,16 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-body--stack .wp-info { width: 100% !important; max-width: none !important; }
 .wp-body--stack .wp-facts { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; column-gap: 32px; }
 @media (max-width: 700px) { .wp-body--stack .wp-facts { grid-template-columns: 1fr !important; } }
+
+/* hero: preview card below the question buttons (2026-12-25) */
+#main .conversation .question-options + .hero-result-slot { margin-top: 14px; }
+
+/* hero: bigger handwritten keywords (2026-12-25) */
+/* hero C: keywords keep their size, the rest is smaller and lighter */
+#main.hero>.hero-heading-group h1 { font-size: clamp(12px, 3.44vw, 52px); font-weight: 300; }
+#main.hero>.hero-heading-group h1 .hero-emphasis { font-size: 1.51em; font-weight: 400; }
+#main .hero-heading-group h1 br.br-m { display: none; }
+@media (max-width: 700px) {
+    #main .hero-heading-group h1 br.br-m { display: inline; }
+    #main.hero>.hero-heading-group h1, #main .hero-heading-group h1 { font-size: 23px !important; line-height: 1.4 !important; }
+}
