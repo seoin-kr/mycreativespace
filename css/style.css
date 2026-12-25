@@ -5794,7 +5794,7 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-body--stack .wp-info { order: 2; position: static; }
 .wp-body--stack .wp-facts { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); column-gap: 32px; }
 .wp-body--stack .wp-info { width: 100% !important; max-width: none !important; }
-.wp-body--stack .wp-facts { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; column-gap: 32px; }
+.wp-body--stack .wp-facts { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; column-gap: 32px; }
 @media (max-width: 700px) { .wp-body--stack .wp-facts { grid-template-columns: 1fr !important; } }
 
 /* hero: preview card below the question buttons (2026-12-25) */

@@ -51,7 +51,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 detailDescription: ``,
                 scope: '',           // 예: 네이밍 · 로고 · 패키지 · 응용 디자인
                 role: '',            // 담당 역할 · 기여도
-                tools: '',           // 사용 프로그램
+                period: '14일',
+                tools: 'Illustrator · Photoshop · Figma · ChatGPT',           // 사용 프로그램
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
@@ -68,7 +69,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 detailDescription: ``,
                 format: 'Desktop 메인 페이지',
                 role: '기획 · 디자인 / 개인 작업 100%',
-                tools: 'Illustrator · Photoshop · ChatGPT',
+                period: '14일',
+                tools: 'Illustrator · Photoshop · Figma · ChatGPT',
                 designIntent: `올리브베러의 웰니스를 일상 속 선택으로 전달하고자, 식사·영양·휴식·운동 소품을 함께 담은 메인 이미지와 생활 장면 중심의 카테고리를 구성했습니다.
                 자연광과 우드 소재의 이미지에 브라운 컬러를 연결하고, 화이트 배경으로 상품과 콘텐츠를 구분했습니다.`,
                 designApproach: `사용자가 자신의 생활에 맞춰 상품을 살펴볼 수 있도록 하루의 상황을 보여주는 이미지 옆에 관련 제품을 배치했습니다.
@@ -94,7 +96,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 이 브랜드의 모달에 표시할 내용을 입력하세요.
                 scope: '네이밍 · 로고',           // 예: 네이밍 · 로고 · 패키지 · 응용 디자인
                 role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator · Photoshop · ChatGPT',           // 사용 프로그램
+                period: '8일',
+                tools: 'Illustrator · Photoshop · Figma · ChatGPT',           // 사용 프로그램
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
@@ -113,7 +116,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 이 브랜드의 모달에 표시할 내용을 입력하세요.
                 scope: '네이밍 · 로고 · 패키지 · 응용 디자인',           // 예: 네이밍 · 로고 · 패키지 · 응용 디자인
                 role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-                tools: 'Illustrator · Photoshop · ChatGPT',           // 사용 프로그램
+                period: '10일',
+                tools: 'Illustrator · Photoshop · Figma · ChatGPT',           // 사용 프로그램
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
@@ -132,6 +136,7 @@ document.addEventListener('DOMContentLoaded', function () {
             detailDescription: `YENA의 5번째 미니앨범 [LOVE CATCHER]를 가정해 디자인한 비공식 팬메이드 앨범 커버입니다. (비상업적 개인 작업)`,
             format: '3000 × 3000 px / CD 패키지 · 스트리밍 커버',
             role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
+            period: '4시간',
             tools: 'Photoshop',
             designIntent: `타이틀 'Catch! catch!'의 장난스럽고 사랑스러운 에너지를 한눈에 전달하는 데 집중했습니다.
                 손가락 사이로 시선을 마주치는 클로즈업 사진을 중심에 두고, 타이틀이 얼굴 위를 가로지르도록 배치해
@@ -156,7 +161,8 @@ document.addEventListener('DOMContentLoaded', function () {
             // 이 작업의 모달에 표시할 내용을 입력하세요.
             format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
             role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Photoshop · Illustrator',           // 사용 프로그램
+            period: '5시간',
+            tools: 'Illustrator · Photoshop',           // 사용 프로그램
             designIntent: `전주를 찾는 관광객과 시민들에게 덕진공원의 밤이 주는 낭만적인 매력을 각인시키고자 했습니다.
                 설명적인 텍스트를 과감히 덜어내고 시적인 카피('달빛이 연못에 내려앉는 시간')와 몽환적인 비주얼을 결합하여,
                 보는 이가 연화정도서관을 거닐며 밤 산책을 상상하고 직접 방문하고 싶도록 유도하는 데 목적을 두었습니다.
@@ -183,6 +189,7 @@ document.addEventListener('DOMContentLoaded', function () {
             // 이 작업의 모달에 표시할 내용을 입력하세요.
             format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
             role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            period: '3시간',
             tools: 'Illustrator',           // 사용 프로그램
             designIntent: `청년층을 대상으로 하는 홍보물인 만큼 
                 성장과 시작을 상징하는 초록색 컬러를 
@@ -209,7 +216,8 @@ document.addEventListener('DOMContentLoaded', function () {
             // 이 작업의 모달에 표시할 내용을 입력하세요.
             format: 'A4',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
             role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
-            tools: 'Illustrator · ChatGPT',           // 사용 프로그램
+            period: '2일',
+            tools: 'Illustrator · Photoshop · ChatGPT',           // 사용 프로그램
             designIntent: `외지에서는 실제 스타벅스의 UI를 첨부하여 사용자가 직접 화면을 따라 딜리버스 서비스를 접수할 수 있도록 유도했습니다.
 
 `,    // 작업의 목적 · 대상 · 전달할 메시지
@@ -233,6 +241,7 @@ document.addEventListener('DOMContentLoaded', function () {
             // 이 작업의 모달에 표시할 내용을 입력하세요.
             format: 'A3',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
             role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            period: '1일',
             tools: 'Illustrator',           // 사용 프로그램
             designIntent: `리디자인에서는 제목의 '업'을 'UP'으로 
                 치환한 타이틀을 가장 먼저 보이도록 배치하여 
@@ -262,6 +271,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 detailDescription: ``,
                 format: '1920 * 5390 px / 860 * 16775 px',
                 role: '디자인 / 개인 작업 100%',
+                period: '6일',
                 tools: 'Figma · ChatGPT',
                 designIntent: `간편하면서도 효과적인 피부 관리를 원하는 사용자를 위해 ‘하나로 충분한 스킨케어’라는 메시지를 시각적으로 전달하고자 했습니다.
                 딥 네이비와 화이트를 중심으로 정제된 브랜드 이미지를 표현하고, 제품 이미지와 핵심 정보를 명확하게 제시해 제품에 대한 관심이 구매 및 탐색으로 이어지도록 설계했습니다.
@@ -289,6 +299,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 이 작업의 모달에 표시할 내용을 입력하세요.
                 format: '1280 * 720px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
                 role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+                period: '2시간',
                 tools: 'Illustrator · Photoshop',           // 사용 프로그램
                 designIntent: `색조 제품을 선택할 때 확인하는 발색과 광택을 
                 첫 화면에서 함께 보여주고자 했습니다.
@@ -316,6 +327,7 @@ document.addEventListener('DOMContentLoaded', function () {
             // 이 작업의 모달에 표시할 내용을 입력하세요.
             format: '1080 * 1080 px',          // 예: A3 포스터 / 3단 리플렛 / SNS 카드뉴스
             role: '디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
+            period: '2일',
             tools: 'Illustrator',           // 사용 프로그램
             designIntent: `복잡한 정책 정보를 한눈에 파악할 수 있도록
                 페이지의 내용마다 컬러를 다르게 사용하였습니다.
@@ -349,7 +361,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
                 duration: '00:30',                  // 예: '00:30'
                 role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
-                tools: 'After Effects · Illustrator · ChatGPT',                     // 예: 'After Effects · Premiere Pro'
+                period: '7일',
+                tools: 'Illustrator · After Effects · ChatGPT',                     // 예: 'After Effects · Premiere Pro'
                 productionNotes: `온라인 쇼핑 플랫폼 G마켓을 주제로, 검색부터 상품을 발견하고 선택해 장바구니에 담는 과정을
                 하나의 흐름으로 구성한 30초 모션그래픽 광고 영상을 제작했습니다.
 
@@ -388,6 +401,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
                 duration: '00:15',                  // 예: '00:30'
                 role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
+                period: '3일',
                 tools: 'ChatGPT · Google Flow',                     // 예: 'After Effects · Premiere Pro'
                 productionNotes: `한국수목원정원관리원의 핵심 업무를 친근하게 전달하기 위해
                 산림생태계 관리, 식물 증식 및 복원, 곤충 관리, 희귀·자생식물 보전, 시설물 관리를
@@ -429,7 +443,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
                 duration: '00:26',                  // 예: '00:30'
                 role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
-                tools: 'After Effects · Illustrator',                     // 예: 'After Effects · Premiere Pro'
+                period: '5일',
+                tools: 'Illustrator · After Effects',                     // 예: 'After Effects · Premiere Pro'
                 productionNotes: `두 사람의 만남과 결혼을 하나의 시리즈로 소개하는 웨딩 영상입니다.
                 넷플릭스의 프로필 선택, 메인 화면, 콘텐츠 상세 화면을 결혼 소식에 맞게 재구성했습니다.
 
@@ -819,7 +834,7 @@ document.addEventListener('DOMContentLoaded', function () {
             : cat === 'branding' ? ['SCOPE', w.scope] : ['FORMAT', w.format];
         document.getElementById('wp-facts').innerHTML =
             factRow('PROJECT TYPE', catLabel) + factRow(third[0], third[1]) +
-            factRow('ROLE · CONTRIBUTION', w.role) + factRow('TOOLS', w.tools);
+            factRow('ROLE · CONTRIBUTION', w.role) + factRow('PERIOD', w.period) + factRow('TOOLS', w.tools);
 
         let process = '';
         if (isVideo) process = processRow('기획 의도 · 제작 과정', w.productionNotes);
@@ -885,6 +900,9 @@ document.addEventListener('DOMContentLoaded', function () {
         page.hidden = false;
         page.setAttribute('aria-hidden', 'false');
         document.documentElement.classList.add('wp-open');
+        // 다시 열 때 항상 맨 위부터 보이게 합니다.
+        const dlg = document.getElementById('wp-dialog');
+        dlg.scrollTop = 0; requestAnimationFrame(function () { dlg.scrollTop = 0; });
         pageScroll.stop();
         if (MOTION) {
             gsap.fromTo(page.querySelector('.wp-backdrop'), { opacity: 0 }, { opacity: 1, duration: .45, ease: 'power2.out' });
@@ -903,6 +921,7 @@ document.addEventListener('DOMContentLoaded', function () {
             page.setAttribute('aria-hidden', 'true');
             document.getElementById('wp-media').innerHTML = '';
             document.documentElement.classList.remove('wp-open');
+            document.getElementById('wp-dialog').scrollTop = 0;
             pageScroll.start();
             if (lastFocus) lastFocus.focus({ preventScroll: true });
         }
