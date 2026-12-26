@@ -463,6 +463,15 @@ document.addEventListener('DOMContentLoaded', function () {
         // Artwork: 개인 취향의 아트워크 자리입니다. 비어 있으면 Work의 Artwork 탭이 자동으로 숨겨집니다.
         // 채울 때는 아래 예시의 // 를 지우고 내용을 바꾸세요. (정보칸 없이 이미지와 한 줄 코멘트만 보여요)
         artwork: [
+            // 예시 자리: 실제 작품이 생기면 이 항목을 바꾸거나 지우세요.
+            {
+                title: '준비 중인 아트워크',
+                category: 'Personal Artwork',
+                description: '곧 채워질 자리예요.',
+                layout: 'portrait',
+                image: 'images/work/artwork-placeholder.webp',
+                detailImages: ['images/work/artwork-placeholder.webp']
+            },
             // {
             //     title: '작품 제목',
             //     category: 'Personal Artwork',
@@ -476,6 +485,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
     const RATIO = {
+        'images/work/artwork-placeholder.webp': 1.25,
         'images/work/liton-sr1.webp': 3.9547,
         'images/work/liton-sr2.webp': 4.3477,
         'images/work/liton-sr4.webp': 3.7349,
