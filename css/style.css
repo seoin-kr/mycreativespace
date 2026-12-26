@@ -5817,3 +5817,24 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-body--narrow .wp-media { max-width: 860px; margin-left: auto; margin-right: auto; }
 .wp-body--narrow .wp-media > :first-child { border-radius: 8px 8px 0 0; }
 .wp-body--narrow .wp-media > :last-child { border-radius: 0 0 8px 8px; }
+
+/* 상세페이지 탭 (LIT:ON 마스크 · 세럼) */
+.wp-tabs {
+    position: sticky; top: 68px; z-index: 1;
+    display: flex; justify-content: center; gap: 8px;
+    padding: 14px 0; margin-bottom: 16px;
+    background: rgba(250, 249, 252, .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.wp-tab {
+    height: 40px; padding: 0 22px; border-radius: 999px;
+    border: 1px solid #e4dfea; background: #fff; color: #49356B;
+    font-size: 14px; font-weight: 500; cursor: pointer;
+    transition: background .3s ease, color .3s ease, border-color .3s ease;
+}
+.wp-tab:hover { border-color: #C8BAF2; }
+.wp-tab.is-active { background: #49356B; border-color: #49356B; color: #fff; }
+.wp-tabpanel > img, .wp-tabpanel > video { display: block; width: 100%; height: auto; }
+.wp-body--narrow .wp-media > .wp-tabs { border-radius: 0; }
+.wp-tabpanel > :first-child { border-radius: 8px 8px 0 0; }
+.wp-tabpanel > :last-child { border-radius: 0 0 8px 8px; }
+@media (max-width: 700px) { .wp-tabs { top: 60px; } .wp-tab { padding: 0 16px; font-size: 13px; } }

@@ -59,18 +59,31 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 썸네일: 지금은 빈 화면입니다. 완성되면 이미지 경로를 바꿔주세요.
                 image: 'images/work/liton-wide-thumb.webp',
                 narrow: true,      // 상세페이지(860px)는 원래 폭으로 가운데 정렬
-                detailImages: [
-                    'images/work/liton-dp1.webp',
-                    'images/work/liton-dp2.mp4',
-                    'images/work/liton-dp3b.webp',
-                    'images/work/liton-dp4.mp4',
-                    'images/work/liton-dp5.webp',
-                    'images/work/liton-dp6.mp4',
-                    'images/work/liton-dp7.mp4',
-                    'images/work/liton-dp8.webp',
-                    'images/work/liton-dp9.webp',
-                    'images/work/liton-dp10.webp'
-                ]
+                // 상세페이지 두 개를 탭으로 나눠 보여줍니다.
+                detailTabs: [
+                    { label: '하이드로겔 마스크', images: [
+                        'images/work/liton-dp1.webp',
+                        'images/work/liton-dp2.mp4',
+                        'images/work/liton-dp3b.webp',
+                        'images/work/liton-dp4.mp4',
+                        'images/work/liton-dp5.webp',
+                        'images/work/liton-dp6.mp4',
+                        'images/work/liton-dp7.mp4',
+                        'images/work/liton-dp8.webp',
+                        'images/work/liton-dp9.webp',
+                        'images/work/liton-dp10.webp'
+                    ] },
+                    { label: '나이트 세럼', images: [
+                        'images/work/liton-sr1.webp',
+                        'images/work/liton-sr2.webp',
+                        'images/work/liton-dp2.mp4',
+                        'images/work/liton-sr4.webp',
+                        'images/work/liton-sr5.mp4',
+                        'images/work/liton-sr6.webp',
+                        'images/work/liton-sr7.webp'
+                    ] }
+                ],
+                detailImages: ['images/work/liton-dp1.webp']
             },
             {
                 title: '웰니스 라이프스타일 브랜드, 올리브베러',
@@ -485,6 +498,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
     const RATIO = {
+        'images/work/liton-sr1.webp': 3.9547,
+        'images/work/liton-sr2.webp': 4.3477,
+        'images/work/liton-sr4.webp': 3.7349,
+        'images/work/liton-sr5.mp4': 1.6140,
+        'images/work/liton-sr6.webp': 3.5837,
+        'images/work/liton-sr7.webp': 5.0302,
+
         'images/work/liton-dp1.webp': 6.9988,
         'images/work/liton-dp2.mp4': 1.0140,
         'images/work/liton-dp3b.webp': 1.4000,
@@ -876,8 +896,7 @@ document.addEventListener('DOMContentLoaded', function () {
             media = '<a class="wp-video' + (w.videoPortrait ? ' wp-video--portrait' : '') + '" href="' + yt + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(w.title) + ' — 유튜브에서 영상 보기 (새 탭)">' +
                 '<img src="' + esc(w.image) + '" alt="' + esc(w.title) + ' 영상 썸네일" decoding="async"><span class="wp-video__play" aria-hidden="true">▶</span></a>';
         } else {
-            const imgs = (w.detailImages && w.detailImages.length) ? w.detailImages : [w.image];
-            media = imgs.map(function (src, k) {
+            const renderImgs = function (imgs) { return imgs.map(function (src, k) {
                 // 비율을 미리 잡아 두어 이미지가 로딩되면서 화면이 밀리지 않게 합니다.
                 const ratioStyle = RATIO[src] ? ' style="aspect-ratio: 1 / ' + RATIO[src] + '"' : '';
                 // .mp4는 소리 없이 자동 반복되는 영상으로 넣습니다. (움직이는 GIF 대신)
@@ -888,10 +907,20 @@ document.addEventListener('DOMContentLoaded', function () {
                 return (cat !== 'branding' && (RATIO[src] || 0) > 2.4)
                     ? '<div class="wp-long">' + img + '<button class="wp-long__toggle" type="button" aria-expanded="false">전체 보기 ↓</button></div>'
                     : img;
-            }).join('');
+            }).join(''); };
+            if (w.detailTabs && w.detailTabs.length) {
+                // 상세페이지가 여러 개면 탭으로 나눠 보여줍니다.
+                media = '<div class="wp-tabs" role="tablist">' + w.detailTabs.map(function (t, k) {
+                    return '<button type="button" class="wp-tab' + (k ? '' : ' is-active') + '" role="tab" aria-selected="' + (k ? 'false' : 'true') + '" data-tab="' + k + '">' + esc(t.label) + '</button>';
+                }).join('') + '</div>' + w.detailTabs.map(function (t, k) {
+                    return '<div class="wp-tabpanel" role="tabpanel" data-panel="' + k + '"' + (k ? ' hidden' : '') + '>' + renderImgs(t.images) + '</div>';
+                }).join('');
+            } else {
+                media = renderImgs((w.detailImages && w.detailImages.length) ? w.detailImages : [w.image]);
+            }
         }
         document.getElementById('wp-media').innerHTML = media;
-        requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
+        requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { if (v.closest('[hidden]')) return; v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
         // Branding: 보드 이미지를 크게 먼저 보여주고, 작은 정보는 아래에 둡니다.
         page.querySelector('.wp-body').classList.toggle('wp-body--stack', cat === 'branding');
         page.querySelector('.wp-body').classList.toggle('wp-body--narrow', !!w.narrow);
@@ -918,6 +947,24 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    // 상세페이지 탭 전환: 보이는 탭의 영상만 재생하고, 탭이 위에 오도록 스크롤을 맞춥니다.
+    document.getElementById('wp-media').addEventListener('click', function (e) {
+        const btn = e.target.closest('.wp-tab');
+        if (!btn) return;
+        const k = btn.dataset.tab;
+        const media = document.getElementById('wp-media');
+        media.querySelectorAll('.wp-tab').forEach(function (b) { const on = b === btn; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+        media.querySelectorAll('.wp-tabpanel').forEach(function (p) {
+            const on = p.dataset.panel === k; p.hidden = !on;
+            p.querySelectorAll('video').forEach(function (v) { if (on) { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else v.pause(); });
+        });
+        const dlg = document.getElementById('wp-dialog');
+        const tabs = media.querySelector('.wp-tabs');
+        const bar = dlg.querySelector('.wp-bar');
+        const top = media.getBoundingClientRect().top - dlg.getBoundingClientRect().top - (bar ? bar.offsetHeight : 0);
+        if (top < 0) dlg.scrollTop += top;
+    });
+
     function openProjectModal(i) {
         lastFocus = document.activeElement;
         fillWorkPage(i);
@@ -930,7 +977,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const dlg = document.getElementById('wp-dialog');
         dlg.scrollTop = 0; requestAnimationFrame(function () { dlg.scrollTop = 0; });
         // 상세 영상은 모달이 보인 뒤에 재생을 시작합니다. (숨겨진 상태에서는 브라우저가 자동재생을 멈춤)
-        page.querySelectorAll('#wp-media video').forEach(function (v) { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); });
+        page.querySelectorAll('#wp-media video').forEach(function (v) { if (v.closest('[hidden]')) return; v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); });
         pageScroll.stop();
         if (MOTION) {
             gsap.fromTo(page.querySelector('.wp-backdrop'), { opacity: 0 }, { opacity: 1, duration: .45, ease: 'power2.out' });
