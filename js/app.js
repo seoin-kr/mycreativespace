@@ -458,6 +458,19 @@ document.addEventListener('DOMContentLoaded', function () {
                     'images/work/kna-shortform6.jpg'
                 ]
             },
+        ],
+
+        // Artwork: 개인 취향의 아트워크 자리입니다. 비어 있으면 Work의 Artwork 탭이 자동으로 숨겨집니다.
+        // 채울 때는 아래 예시의 // 를 지우고 내용을 바꾸세요. (정보칸 없이 이미지와 한 줄 코멘트만 보여요)
+        artwork: [
+            // {
+            //     title: '작품 제목',
+            //     category: 'Personal Artwork',
+            //     description: '한 줄 코멘트',
+            //     layout: 'portrait',            // 세로 카드: 'portrait' / 가로 카드: 'wide'
+            //     image: 'images/work/artwork1.webp',
+            //     detailImages: ['images/work/artwork1.webp']
+            // },
         ]
     };
 
@@ -523,12 +536,13 @@ document.addEventListener('DOMContentLoaded', function () {
        05. Work 목록: 가로 슬라이드 (Swiper)
        ========================================================= */
 
-    const CATS = { branding: 'Branding', graphic: 'Graphic', contents: 'Contents' };
+    const CATS = { branding: 'Branding', graphic: 'Graphic', contents: 'Contents', artwork: 'Artwork' };
     const workTabs = document.querySelectorAll('.work-tabs button');
     const workPanels = {
         branding: document.getElementById('panel-branding'),
         graphic: document.getElementById('panel-graphic'),
-        contents: document.getElementById('panel-contents')
+        contents: document.getElementById('panel-contents'),
+        artwork: document.getElementById('panel-artwork')
     };
 
     // 상세 페이지 이전/다음 이동을 위해 전체 작업을 한 줄로 모읍니다.
@@ -887,7 +901,9 @@ document.addEventListener('DOMContentLoaded', function () {
         document.getElementById('wp-media').innerHTML = media;
         requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { if (v.closest('[hidden]')) return; v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
         // Branding: 보드 이미지를 크게 먼저 보여주고, 작은 정보는 아래에 둡니다.
-        page.querySelector('.wp-body').classList.toggle('wp-body--stack', cat === 'branding');
+        page.querySelector('.wp-body').classList.toggle('wp-body--stack', cat === 'branding' || cat === 'artwork');
+        // Artwork: 정보칸 없이 이미지만 크게 보여줍니다.
+        page.querySelector('.wp-body').classList.toggle('wp-body--art', cat === 'artwork');
         page.querySelector('.wp-body').classList.toggle('wp-body--narrow', !!w.narrow);
         document.getElementById('wp-dialog').scrollTop = 0;
 
@@ -979,14 +995,17 @@ document.addEventListener('DOMContentLoaded', function () {
     function initWork() {
         if (!workTabs.length) return;
         Object.keys(workPanels).forEach(renderProjects);
-        workTabs.forEach(function (button, i) {
+        // 작업이 하나도 없는 탭(예: 아직 비어 있는 Artwork)은 숨깁니다.
+        workTabs.forEach(function (button) { button.hidden = !(workData[button.dataset.category] || []).length; });
+        const shownTabs = Array.prototype.filter.call(workTabs, function (b) { return !b.hidden; });
+        shownTabs.forEach(function (button, i) {
             const count = button.querySelector('sup');
             const cat = button.dataset.category;
             if (count && workData[cat]) count.textContent = String(workData[cat].length).padStart(2, '0');
             button.addEventListener('click', function () { switchCategory(cat); });
             button.addEventListener('keydown', function (e) {
-                const keys = { ArrowRight: (i + 1) % workTabs.length, ArrowLeft: (i - 1 + workTabs.length) % workTabs.length, Home: 0, End: workTabs.length - 1 };
-                if (e.key in keys) { e.preventDefault(); switchCategory(workTabs[keys[e.key]].dataset.category, true); }
+                const keys = { ArrowRight: (i + 1) % shownTabs.length, ArrowLeft: (i - 1 + shownTabs.length) % shownTabs.length, Home: 0, End: shownTabs.length - 1 };
+                if (e.key in keys) { e.preventDefault(); switchCategory(shownTabs[keys[e.key]].dataset.category, true); }
             });
         });
         const requested = new URLSearchParams(window.location.search).get('category');

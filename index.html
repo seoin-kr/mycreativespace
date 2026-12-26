@@ -11,12 +11,12 @@
     <link rel="preload" href="./fonts/cafe24-shiningstar-hero.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./fonts/SUIT-Variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./css/swiper.min.css">
-    <link rel="stylesheet" href="./css/style.css?v=nonetflix-20261226">
+    <link rel="stylesheet" href="./css/style.css?v=artwork-20261226">
     <script defer src="./js/vendor/gsap.min.js"></script>
     <script defer src="./js/vendor/ScrollTrigger.min.js"></script>
     <script defer src="./js/vendor/lenis.min.js"></script>
     <script defer src="./js/vendor/swiper.min.js"></script>
-    <script defer src="./js/app.js?v=nonetflix-20261226"></script>
+    <script defer src="./js/app.js?v=artwork-20261226"></script>
 </head>
 
 <body><a class="skip" href="#work">작품 바로가기</a>
@@ -71,10 +71,13 @@
                     data-category="graphic">Graphic <sup>05</sup></button>
                 <button id="tab-contents" role="tab" aria-selected="false" aria-controls="panel-contents" tabindex="-1"
                     data-category="contents">Contents <sup>05</sup></button>
+                <button id="tab-artwork" role="tab" aria-selected="false" aria-controls="panel-artwork" tabindex="-1"
+                    data-category="artwork" hidden>Artwork <sup>00</sup></button>
             </div>
             <div id="panel-branding" class="work-grid" role="tabpanel" aria-labelledby="tab-branding"></div>
             <div id="panel-graphic" class="work-grid" role="tabpanel" aria-labelledby="tab-graphic" hidden></div>
             <div id="panel-contents" class="work-grid" role="tabpanel" aria-labelledby="tab-contents" hidden></div>
+            <div id="panel-artwork" class="work-grid" role="tabpanel" aria-labelledby="tab-artwork" hidden></div>
 
         </section>
         <div class="portfolio-marquee" role="img" aria-label="BRANDING · GRAPHIC · CONTENTS">

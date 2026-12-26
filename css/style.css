@@ -5853,3 +5853,9 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 }
 @media (max-width: 700px) { .wp-tabs { top: 66px; } .wp-tab { height: 32px; padding: 0 14px; } }
 @media (max-width: 700px) { .wp-body--stack .wp-facts { grid-template-columns: repeat(2, 1fr) !important; column-gap: 20px; } }
+.work-tabs button[hidden] { display: none !important; }
+
+/* Artwork 모달: 정보칸 없이 이미지를 가운데에 크게 */
+.wp-body--art .wp-info { display: none !important; }
+.wp-body--art .wp-media { max-width: 900px; margin-left: auto; margin-right: auto; gap: 24px !important; }
+.wp-body--art .wp-media > img { border-radius: 8px !important; }
