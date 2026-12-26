@@ -5859,3 +5859,8 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-body--art .wp-info { display: none !important; }
 .wp-body--art .wp-media { max-width: 900px; margin-left: auto; margin-right: auto; gap: 24px !important; }
 .wp-body--art .wp-media > img { border-radius: 8px !important; }
+
+/* 모달 제목: 폭을 끝까지 쓰고 나서 줄바꿈 */
+.wp-head { max-width: none; }
+.wp-head h2 { max-width: none; }
+.wp-desc { max-width: 860px; }
