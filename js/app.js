@@ -311,6 +311,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 image: 'images/work/iope-web1-thumb.webp',
                 detailImages: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.webp', 'images/work/iope-detail2.jpg'],
+                // 웹사이트와 상세페이지를 탭으로 나눠 보여줍니다.
+                detailTabs: [
+                    { label: '웹사이트', images: ['images/work/iope-web1-thumb.webp', 'images/work/iope-web2.webp'] },
+                    { label: '상세페이지', images: ['images/work/iope-detail2.jpg'] }
+                ],
                 projectUrl: ''
             },
             {
@@ -904,7 +909,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     ? '<video src="' + esc(src) + '"' + ratioStyle + ' autoplay muted loop playsinline preload="metadata" aria-label="' + esc(w.title) + ' 상세 영상 ' + (k + 1) + '"></video>'
                     : '<img src="' + esc(src) + '" alt="' + esc(w.title) + ' 상세 이미지 ' + (k + 1) + '"' + ratioStyle + ' loading="' + (k < 1 ? 'eager' : 'lazy') + '" decoding="async">';
                 // 아주 긴 상세페이지 이미지는 접어 두고 '전체 보기'로 펼칩니다.
-                return (cat !== 'branding' && (RATIO[src] || 0) > 2.4)
+                return (cat !== 'branding' && !w.detailTabs && (RATIO[src] || 0) > 2.4)
                     ? '<div class="wp-long">' + img + '<button class="wp-long__toggle" type="button" aria-expanded="false">전체 보기 ↓</button></div>'
                     : img;
             }).join(''); };
