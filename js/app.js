@@ -94,10 +94,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 role: '기획 · 디자인 / 개인 작업 100%',
                 period: '14일',
                 tools: 'Illustrator · Photoshop · Figma · ChatGPT',
-                designIntent: `올리브베러의 웰니스를 일상 속 선택으로 전달하고자, 식사·영양·휴식·운동 소품을 함께 담은 메인 이미지와 생활 장면 중심의 카테고리를 구성했습니다.
-                자연광과 우드 소재의 이미지에 브라운 컬러를 연결하고, 화이트 배경으로 상품과 콘텐츠를 구분했습니다.`,
-                designApproach: `사용자가 자신의 생활에 맞춰 상품을 살펴볼 수 있도록 하루의 상황을 보여주는 이미지 옆에 관련 제품을 배치했습니다.
-                이어 식탁 준비·홈트레이닝·휴식 공간을 다룬 팁을 제공해 제품의 사용 장면을 제안하고, 하단에는 이벤트와 매장 정보를 배치해 브랜드 탐색으로 이어지도록 구성했습니다.`,
                 layout: 'wide',
                 image: 'images/work/olivebetter-bag-thumb.webp',
                 detailImages: [
@@ -462,42 +458,6 @@ document.addEventListener('DOMContentLoaded', function () {
                     'images/work/kna-shortform6.jpg'
                 ]
             },
-            {
-                title: '넷플릭스 인트로 활용 식전영상',
-                category: 'Video Editing',
-                description: '두 사람의 이야기가 한 편의 시리즈가 되다.',
-                // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
-                detailDescription: ``,
-                // 영상 모달 설명: 따옴표/백틱 안에 작업별 내용을 입력하세요.
-                duration: '00:26',                  // 예: '00:30'
-                role: '기획 · 디자인 · 편집 / 개인 작업 100%',                      // 예: '기획 · 디자인 · 편집 / 개인 작업 100%'
-                period: '5일',
-                tools: 'Illustrator · After Effects',                     // 예: 'After Effects · Premiere Pro'
-                productionNotes: `두 사람의 만남과 결혼을 하나의 시리즈로 소개하는 웨딩 영상입니다.
-                넷플릭스의 프로필 선택, 메인 화면, 콘텐츠 상세 화면을 결혼 소식에 맞게 재구성했습니다.
-
-                프로필에는 두 사람의 이름과 사진을 배치하고, 메인 화면에서는
-                ‘오늘, 결혼합니다’를 콘텐츠 제목으로 사용했습니다.
-                함께한 사진은 순위형 콘텐츠 목록으로 구성해,
-                두 사람의 시간을 한 편의 작품을 탐색하듯 살펴보도록 했습니다.
-
-                상단 메뉴와 콘텐츠 소개 문구에는 하객을 향한 감사와 결혼 소식을 담았습니다.
-                기존 인터페이스의 형식을 유지하면서 각 요소를 두 사람의 이야기로 바꾸는 데 중점을 두었습니다.
-
-                커서의 이동과 버튼 선택에 따라 화면이 전환되도록 구성해,
-                프로필 선택에서 메인 화면을 거쳐 상세 소개로 이어지는 흐름을 만들었습니다.`,           // 기획 의도와 제작 과정을 여러 문단으로 입력
-                projectUrl: '',                // 상세 페이지가 있으면 주소 입력
-
-                layout: 'wide',
-                image: 'images/work/netflix1-thumb.webp',
-
-                // YouTube 공유 주소의 영상 ID
-                youtubeId: 'IDifG2mUUxw',
-
-                detailImages: [
-                    'images/work/netflix2.jpg'
-                ]
-            }
         ]
     };
 
@@ -520,7 +480,7 @@ document.addEventListener('DOMContentLoaded', function () {
         'images/work/liton-dp8.webp': 4.6849,
         'images/work/liton-dp9.webp': 4.4140,
         'images/work/liton-dp10.webp': 2.6651,
- "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
+ "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {
