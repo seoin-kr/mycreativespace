@@ -862,8 +862,10 @@ document.addEventListener('DOMContentLoaded', function () {
         const isVideo = !!(w.youtubeId || w.duration);
         const third = isVideo ? ['RUNNING TIME', w.duration]
             : cat === 'branding' ? ['SCOPE', w.scope] : ['FORMAT', w.format];
+        // Graphic · Contents: 정보 4칸은 위, 의도 · 표현 방식은 왼쪽, 이미지는 오른쪽 (FORMAT/RUNNING TIME은 생략)
+        const isSplit = cat === 'graphic' || cat === 'contents';
         document.getElementById('wp-facts').innerHTML =
-            factRow('PROJECT TYPE', catLabel) + factRow(third[0], third[1]) +
+            factRow('PROJECT TYPE', catLabel) + (isSplit ? '' : factRow(third[0], third[1])) +
             factRow('ROLE · CONTRIBUTION', w.role) + factRow('PERIOD', w.period) + factRow('TOOLS', w.tools);
 
         let process = '';
@@ -902,7 +904,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 media = '<div class="wp-tabs" role="tablist">' + w.detailTabs.map(function (t, k) {
                     return '<button type="button" class="wp-tab' + (k ? '' : ' is-active') + '" role="tab" aria-selected="' + (k ? 'false' : 'true') + '" data-tab="' + k + '">' + esc(t.label) + '</button>';
                 }).join('') + '</div>' + w.detailTabs.map(function (t, k) {
-                    return '<div class="wp-tabpanel" role="tabpanel" data-panel="' + k + '"' + (k ? ' hidden' : '') + '>' + renderImgs(t.images) + '</div>';
+                    return '<div class="wp-tabpanel' + (t.narrow ? ' wp-tabpanel--narrow' : '') + '" role="tabpanel" data-panel="' + k + '"' + (k ? ' hidden' : '') + '>' + renderImgs(t.images) + '</div>';
                 }).join('');
             } else {
                 media = renderImgs((w.detailImages && w.detailImages.length) ? w.detailImages : [w.image]);
@@ -912,6 +914,7 @@ document.addEventListener('DOMContentLoaded', function () {
         requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { if (v.closest('[hidden]')) return; v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
         // Branding: 보드 이미지를 크게 먼저 보여주고, 작은 정보는 아래에 둡니다.
         page.querySelector('.wp-body').classList.toggle('wp-body--stack', cat === 'branding' || cat === 'artwork');
+        page.querySelector('.wp-body').classList.toggle('wp-body--split', isSplit);
         // Artwork: 정보칸 없이 이미지만 크게 보여줍니다.
         page.querySelector('.wp-body').classList.toggle('wp-body--art', cat === 'artwork');
         page.querySelector('.wp-body').classList.toggle('wp-body--narrow', !!w.narrow);

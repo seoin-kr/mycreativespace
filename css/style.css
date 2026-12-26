@@ -5864,3 +5864,28 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-head { max-width: none; }
 .wp-head h2 { max-width: none; }
 .wp-desc { max-width: 860px; }
+
+/* 정보가 위로 오는 모달: 디자인 의도 · 표현 방식을 두 칸으로 나란히 */
+.wp-body--stack .wp-process { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+.wp-body--stack .wp-process > div + div { margin-top: 0; }
+@media (max-width: 900px) { .wp-body--stack .wp-process { grid-template-columns: 1fr; row-gap: 20px; } }
+/* 탭별 860px 상세페이지는 원래 폭으로 가운데 */
+.wp-tabpanel--narrow { max-width: 860px; margin-left: auto; margin-right: auto; }
+
+/* split 모달: 정보 4칸은 위 전체 폭, 의도 · 표현 방식은 왼쪽, 이미지는 오른쪽 */
+.wp-body.wp-body--split {
+    display: grid !important; grid-template-columns: minmax(260px, 4fr) 8fr;
+    grid-template-areas: "facts facts" "process media" "link media";
+    column-gap: clamp(32px, 5vw, 80px); row-gap: 40px; align-items: start;
+}
+.wp-body--split .wp-info { display: contents; }
+.wp-body--split .wp-facts { grid-area: facts; display: grid !important; grid-template-columns: repeat(4, 1fr); column-gap: 32px; margin: 0; }
+.wp-body--split .wp-facts > div { align-content: start; }
+.wp-body--split .wp-process-wrap { grid-area: process; margin-top: 0; }
+.wp-body--split .wp-process { margin-top: 0; }
+.wp-body--split .wp-link { grid-area: link; }
+.wp-body--split .wp-media { grid-area: media; min-width: 0; }
+@media (max-width: 900px) {
+    .wp-body.wp-body--split { grid-template-columns: 1fr; grid-template-areas: "facts" "process" "link" "media"; }
+}
+@media (max-width: 700px) { .wp-body--split .wp-facts { grid-template-columns: repeat(2, 1fr); column-gap: 20px; } }
