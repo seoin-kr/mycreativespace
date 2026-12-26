@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 detailImages: [
                     'images/work/liton-dp1.webp',
                     'images/work/liton-dp2.mp4',
-                    'images/work/liton-dp3.webp',
+                    'images/work/liton-dp3b.webp',
                     'images/work/liton-dp4.mp4',
                     'images/work/liton-dp5.webp',
                     'images/work/liton-dp6.mp4',
@@ -487,7 +487,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const RATIO = {
         'images/work/liton-dp1.webp': 6.9988,
         'images/work/liton-dp2.mp4': 1.0140,
-        'images/work/liton-dp3.webp': 1.4000,
+        'images/work/liton-dp3b.webp': 1.4000,
         'images/work/liton-dp4.mp4': 1.8791,
         'images/work/liton-dp5.webp': 1.1895,
         'images/work/liton-dp6.mp4': 2.3907,
