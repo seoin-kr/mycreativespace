@@ -5838,3 +5838,18 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-tabpanel > :first-child { border-radius: 8px 8px 0 0; }
 .wp-tabpanel > :last-child { border-radius: 0 0 8px 8px; }
 @media (max-width: 700px) { .wp-tabs { top: 60px; } .wp-tab { padding: 0 16px; font-size: 13px; } }
+
+/* Branding: 짧은 정보칸(타입 · 역할 · 기간 · 툴)을 제목 바로 아래, 보드 위에 둡니다. */
+.wp-body--stack .wp-info { order: 0; }
+.wp-body--stack { gap: 40px !important; }
+.wp-body--stack .wp-facts > div { align-content: start; }
+
+/* 탭이 화면을 덜 차지하도록: 스크롤하면 맨 위 막대 가운데에 겹쳐 붙습니다. */
+.wp-tabs { padding: 0; margin-bottom: 20px; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none; }
+.wp-tab { pointer-events: auto; height: 36px; padding: 0 18px; box-shadow: 0 2px 10px rgba(73, 53, 107, .06); }
+@media (min-width: 1280px) { .wp-tabs { top: 16px; z-index: 3; } }
+@media (max-width: 1279px) {
+    .wp-tabs { top: 76px; }
+}
+@media (max-width: 700px) { .wp-tabs { top: 66px; } .wp-tab { height: 32px; padding: 0 14px; } }
+@media (max-width: 700px) { .wp-body--stack .wp-facts { grid-template-columns: repeat(2, 1fr) !important; column-gap: 20px; } }
