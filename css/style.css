@@ -5809,3 +5809,11 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     #main .hero-heading-group h1 br.br-m { display: inline; }
     #main.hero>.hero-heading-group h1, #main .hero-heading-group h1 { font-size: 23px !important; line-height: 1.4 !important; }
 }
+
+/* 상세 영상(.mp4)도 이미지처럼 이어 붙입니다. */
+.wp-media > video { display: block; width: 100%; height: auto; }
+.wp-body--stack .wp-media > video { border-radius: 0; }
+/* 860px 상세페이지는 원래 폭 그대로 가운데에 둡니다. */
+.wp-body--narrow .wp-media { max-width: 860px; margin-left: auto; margin-right: auto; }
+.wp-body--narrow .wp-media > :first-child { border-radius: 8px 8px 0 0; }
+.wp-body--narrow .wp-media > :last-child { border-radius: 0 0 8px 8px; }

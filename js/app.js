@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 // 아래 백틱 사이에 이 작업의 긴 설명을 적어주세요.
                 detailDescription: ``,
                 scope: '',           // 예: 네이밍 · 로고 · 패키지 · 응용 디자인
-                role: '',            // 담당 역할 · 기여도
+                role: '기획 · 디자인 / 개인 작업 100%',            // 담당 역할 · 기여도
                 period: '14일',
                 tools: 'Illustrator · Photoshop · Figma · ChatGPT',           // 사용 프로그램
                 brandConcept: ``,    // 브랜드가 지향하는 가치 · 타깃 · 핵심 콘셉트
@@ -58,8 +58,18 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 // 썸네일: 지금은 빈 화면입니다. 완성되면 이미지 경로를 바꿔주세요.
                 image: 'images/work/liton-wide-thumb.webp',
+                narrow: true,      // 상세페이지(860px)는 원래 폭으로 가운데 정렬
                 detailImages: [
-                    'images/work/liton-poster.webp'
+                    'images/work/liton-dp1.webp',
+                    'images/work/liton-dp2.mp4',
+                    'images/work/liton-dp3.webp',
+                    'images/work/liton-dp4.mp4',
+                    'images/work/liton-dp5.webp',
+                    'images/work/liton-dp6.mp4',
+                    'images/work/liton-dp7.mp4',
+                    'images/work/liton-dp8.webp',
+                    'images/work/liton-dp9.webp',
+                    'images/work/liton-dp10.webp'
                 ]
             },
             {
@@ -474,7 +484,18 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
-    const RATIO = { "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
+    const RATIO = {
+        'images/work/liton-dp1.webp': 6.9988,
+        'images/work/liton-dp2.mp4': 1.0140,
+        'images/work/liton-dp3.webp': 1.4000,
+        'images/work/liton-dp4.mp4': 1.8791,
+        'images/work/liton-dp5.webp': 1.1895,
+        'images/work/liton-dp6.mp4': 2.3907,
+        'images/work/liton-dp7.mp4': 1.3767,
+        'images/work/liton-dp8.webp': 4.6849,
+        'images/work/liton-dp9.webp': 4.4140,
+        'images/work/liton-dp10.webp': 2.6651,
+ "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/netflix1-thumb.webp": 0.6664, "images/work/netflix2.jpg": 0.5625, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {
@@ -859,7 +880,10 @@ document.addEventListener('DOMContentLoaded', function () {
             media = imgs.map(function (src, k) {
                 // 비율을 미리 잡아 두어 이미지가 로딩되면서 화면이 밀리지 않게 합니다.
                 const ratioStyle = RATIO[src] ? ' style="aspect-ratio: 1 / ' + RATIO[src] + '"' : '';
-                const img = '<img src="' + esc(src) + '" alt="' + esc(w.title) + ' 상세 이미지 ' + (k + 1) + '"' + ratioStyle + ' loading="' + (k < 1 ? 'eager' : 'lazy') + '" decoding="async">';
+                // .mp4는 소리 없이 자동 반복되는 영상으로 넣습니다. (움직이는 GIF 대신)
+                const img = /\.mp4$/i.test(src)
+                    ? '<video src="' + esc(src) + '"' + ratioStyle + ' autoplay muted loop playsinline preload="metadata" aria-label="' + esc(w.title) + ' 상세 영상 ' + (k + 1) + '"></video>'
+                    : '<img src="' + esc(src) + '" alt="' + esc(w.title) + ' 상세 이미지 ' + (k + 1) + '"' + ratioStyle + ' loading="' + (k < 1 ? 'eager' : 'lazy') + '" decoding="async">';
                 // 아주 긴 상세페이지 이미지는 접어 두고 '전체 보기'로 펼칩니다.
                 return (cat !== 'branding' && (RATIO[src] || 0) > 2.4)
                     ? '<div class="wp-long">' + img + '<button class="wp-long__toggle" type="button" aria-expanded="false">전체 보기 ↓</button></div>'
@@ -867,8 +891,10 @@ document.addEventListener('DOMContentLoaded', function () {
             }).join('');
         }
         document.getElementById('wp-media').innerHTML = media;
+        requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
         // Branding: 보드 이미지를 크게 먼저 보여주고, 작은 정보는 아래에 둡니다.
         page.querySelector('.wp-body').classList.toggle('wp-body--stack', cat === 'branding');
+        page.querySelector('.wp-body').classList.toggle('wp-body--narrow', !!w.narrow);
         document.getElementById('wp-dialog').scrollTop = 0;
 
     }
@@ -903,6 +929,8 @@ document.addEventListener('DOMContentLoaded', function () {
         // 다시 열 때 항상 맨 위부터 보이게 합니다.
         const dlg = document.getElementById('wp-dialog');
         dlg.scrollTop = 0; requestAnimationFrame(function () { dlg.scrollTop = 0; });
+        // 상세 영상은 모달이 보인 뒤에 재생을 시작합니다. (숨겨진 상태에서는 브라우저가 자동재생을 멈춤)
+        page.querySelectorAll('#wp-media video').forEach(function (v) { v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); });
         pageScroll.stop();
         if (MOTION) {
             gsap.fromTo(page.querySelector('.wp-backdrop'), { opacity: 0 }, { opacity: 1, duration: .45, ease: 'power2.out' });
