@@ -1287,7 +1287,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 return item.tagName === 'LI';
             });
 
-            if (items.length <= 1) return;
+            // 접힌 상태에서 보일 개수 (data-about-visible, 기본 1개)
+            const visible = parseInt(list.dataset.aboutVisible || '1', 10);
+            if (items.length <= visible) return;
 
             const label = list.dataset.aboutDisclosure;
 
@@ -1308,7 +1310,7 @@ document.addEventListener('DOMContentLoaded', function () {
             list.insertAdjacentElement('afterend', toggle);
 
             function setExpanded(expanded) {
-                items.slice(1).forEach(function (item) {
+                items.slice(visible).forEach(function (item) {
                     item.hidden = !expanded;
                 });
 
