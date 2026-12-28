@@ -69,17 +69,17 @@ document.addEventListener('DOMContentLoaded', function () {
                         'images/work/liton-dp5.webp',
                         'images/work/liton-dp6.mp4',
                         'images/work/liton-dp7.mp4',
-                        'images/work/liton-dp8.webp',
+                        'images/work/liton-dp8b.webp',
                         'images/work/liton-dp9.webp',
                         'images/work/liton-dp10.webp'
                     ] },
                     { label: '나이트 세럼', images: [
                         'images/work/liton-sr1.webp',
-                        'images/work/liton-sr2.webp',
+                        'images/work/liton-sr2b.webp',
                         'images/work/liton-dp2.mp4',
                         'images/work/liton-sr4.webp',
                         'images/work/liton-sr5.mp4',
-                        'images/work/liton-sr6.webp',
+                        'images/work/liton-sr6b.webp',
                         'images/work/liton-sr7.webp'
                     ] }
                 ],
@@ -487,10 +487,10 @@ document.addEventListener('DOMContentLoaded', function () {
     const RATIO = {
         'images/work/artwork-placeholder.webp': 1.25,
         'images/work/liton-sr1.webp': 3.9547,
-        'images/work/liton-sr2.webp': 4.3477,
+        'images/work/liton-sr2b.webp': 4.3477,
         'images/work/liton-sr4.webp': 3.7349,
         'images/work/liton-sr5.mp4': 1.6140,
-        'images/work/liton-sr6.webp': 3.5837,
+        'images/work/liton-sr6b.webp': 3.5837,
         'images/work/liton-sr7.webp': 5.0302,
 
         'images/work/liton-dp1.webp': 6.9988,
@@ -500,7 +500,7 @@ document.addEventListener('DOMContentLoaded', function () {
         'images/work/liton-dp5.webp': 1.1895,
         'images/work/liton-dp6.mp4': 2.3907,
         'images/work/liton-dp7.mp4': 1.3767,
-        'images/work/liton-dp8.webp': 4.6849,
+        'images/work/liton-dp8b.webp': 4.6849,
         'images/work/liton-dp9.webp': 4.4140,
         'images/work/liton-dp10.webp': 2.6651,
  "images/work/liton-wide-thumb.webp": 0.6669, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
