@@ -5889,3 +5889,11 @@ html.wp-open, html.wp-open body { overflow: hidden; }
     .wp-body.wp-body--split { grid-template-columns: 1fr; grid-template-areas: "facts" "process" "link" "media"; }
 }
 @media (max-width: 700px) { .wp-body--split .wp-facts { grid-template-columns: repeat(2, 1fr); column-gap: 20px; } }
+
+/* 브랜드 보드(상세페이지 탭 위) */
+.wp-boards { display: flex; flex-direction: column; margin-bottom: 56px; }
+.wp-boards > img { display: block; width: 100%; height: auto; }
+.wp-boards > img:first-child { border-radius: 8px 8px 0 0; }
+.wp-boards > img:last-child { border-radius: 0 0 8px 8px; }
+.wp-tabpanel--narrow > :first-child { border-radius: 8px 8px 0 0; }
+.wp-tabpanel--narrow > :last-child { border-radius: 0 0 8px 8px; }

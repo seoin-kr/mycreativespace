@@ -58,10 +58,26 @@ document.addEventListener('DOMContentLoaded', function () {
                 layout: 'wide',
                 // 썸네일: 지금은 빈 화면입니다. 완성되면 이미지 경로를 바꿔주세요.
                 image: 'images/work/liton-wide-thumb.webp',
-                narrow: true,      // 상세페이지(860px)는 원래 폭으로 가운데 정렬
-                // 상세페이지 두 개를 탭으로 나눠 보여줍니다.
+                // 브랜드 아이덴티티 보드 (1920×1080, 14장): 상세페이지 탭 위에 전체 폭으로
+                boards: [
+                    'images/work/liton-board01.webp',
+                    'images/work/liton-board02.webp',
+                    'images/work/liton-board03.webp',
+                    'images/work/liton-board04c.webp',
+                    'images/work/liton-board05.webp',
+                    'images/work/liton-board06.webp',
+                    'images/work/liton-board07.webp',
+                    'images/work/liton-board08.webp',
+                    'images/work/liton-board09.webp',
+                    'images/work/liton-board10.webp',
+                    'images/work/liton-board11.webp',
+                    'images/work/liton-board12.webp',
+                    'images/work/liton-board13.webp',
+                    'images/work/liton-board14.webp'
+                ],
+                // 상세페이지 두 개를 탭으로 나눠 보여줍니다. (탭마다 860px 원래 폭으로 가운데 정렬)
                 detailTabs: [
-                    { label: '하이드로겔 마스크', images: [
+                    { label: '하이드로겔 마스크', narrow: true, images: [
                         'images/work/liton-dp1.webp',
                         'images/work/liton-dp2.mp4',
                         'images/work/liton-dp3b.webp',
@@ -73,7 +89,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         'images/work/liton-dp9.webp',
                         'images/work/liton-dp10.webp'
                     ] },
-                    { label: '나이트 세럼', images: [
+                    { label: '나이트 세럼', narrow: true, images: [
                         'images/work/liton-sr1.webp',
                         'images/work/liton-sr2b.webp',
                         'images/work/liton-dp2.mp4',
@@ -485,6 +501,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
     const RATIO = {
+        'images/work/liton-board01.webp': 0.5625,
+        'images/work/liton-board02.webp': 0.5625,
+        'images/work/liton-board03.webp': 0.5625,
+        'images/work/liton-board04c.webp': 0.5625,
+        'images/work/liton-board05.webp': 0.5625,
+        'images/work/liton-board06.webp': 0.5625,
+        'images/work/liton-board07.webp': 0.5625,
+        'images/work/liton-board08.webp': 0.5625,
+        'images/work/liton-board09.webp': 0.5625,
+        'images/work/liton-board10.webp': 0.5625,
+        'images/work/liton-board11.webp': 0.5625,
+        'images/work/liton-board12.webp': 0.5625,
+        'images/work/liton-board13.webp': 0.5625,
+        'images/work/liton-board14.webp': 0.5625,
         'images/work/artwork-placeholder.webp': 1.25,
         'images/work/liton-sr1.webp': 3.9547,
         'images/work/liton-sr2b.webp': 4.3477,
@@ -901,7 +931,7 @@ document.addEventListener('DOMContentLoaded', function () {
             }).join(''); };
             if (w.detailTabs && w.detailTabs.length) {
                 // 상세페이지가 여러 개면 탭으로 나눠 보여줍니다.
-                media = '<div class="wp-tabs" role="tablist">' + w.detailTabs.map(function (t, k) {
+                media = (w.boards ? '<div class="wp-boards">' + renderImgs(w.boards) + '</div>' : '') + '<div class="wp-tabs" role="tablist">' + w.detailTabs.map(function (t, k) {
                     return '<button type="button" class="wp-tab' + (k ? '' : ' is-active') + '" role="tab" aria-selected="' + (k ? 'false' : 'true') + '" data-tab="' + k + '">' + esc(t.label) + '</button>';
                 }).join('') + '</div>' + w.detailTabs.map(function (t, k) {
                     return '<div class="wp-tabpanel' + (t.narrow ? ' wp-tabpanel--narrow' : '') + '" role="tabpanel" data-panel="' + k + '"' + (k ? ' hidden' : '') + '>' + renderImgs(t.images) + '</div>';
