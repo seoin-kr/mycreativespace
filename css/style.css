@@ -4129,7 +4129,7 @@ main {
 }
 
 #contact.contact {
-    --contact-purple: #49356b;
+    --contact-purple: #2e2340;
     --bg: var(--contact-purple);
     --ink: #ffffff;
     --muted: #eee8f7;
@@ -5897,3 +5897,7 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-boards > img:last-child { border-radius: 0 0 8px 8px; }
 .wp-tabpanel--narrow > :first-child { border-radius: 8px 8px 0 0; }
 .wp-tabpanel--narrow > :last-child { border-radius: 0 0 8px 8px; }
+/* 브랜드 보드 탭: 보드 사이 틈 없이, 위아래 모서리만 둥글게 */
+.wp-tabpanel > img { display: block; width: 100%; height: auto; }
+.wp-tabpanel > :first-child { border-radius: 8px 8px 0 0; }
+.wp-tabpanel > :last-child { border-radius: 0 0 8px 8px; }
