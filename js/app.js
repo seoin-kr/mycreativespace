@@ -57,26 +57,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 identityNotes: ``,   // 로고 · 컬러 · 서체 · 응용 디자인의 전개
                 layout: 'wide',
                 // 썸네일: 지금은 빈 화면입니다. 완성되면 이미지 경로를 바꿔주세요.
-                image: 'images/work/liton-hero-thumb.webp',
+                image: 'images/work/liton-hero2-thumb.webp',
                 // 브랜드 보드 · 상세페이지 두 개를 탭으로 나눠 보여줍니다. (상세페이지 탭은 860px 원래 폭으로 가운데 정렬)
                 detailTabs: [
-                    // 브랜드 보드 (1920×1080, 14장): 모달 전체 폭
-                    { label: '브랜드 보드', images: [
-                        'images/work/liton-board01.webp',
-                        'images/work/liton-board02.webp',
-                        'images/work/liton-board03.webp',
-                        'images/work/liton-board04c.webp',
-                        'images/work/liton-board05.webp',
-                        'images/work/liton-board06.webp',
-                        'images/work/liton-board07.webp',
-                        'images/work/liton-board08.webp',
-                        'images/work/liton-board09.webp',
-                        'images/work/liton-board10.webp',
-                        'images/work/liton-board11.webp',
-                        'images/work/liton-board12.webp',
-                        'images/work/liton-board13.webp',
-                        'images/work/liton-board14.webp'
-                    ] },
+                    // 브랜드 보드 (확정본 단일 페이지를 6조각으로 나눔): 모달 전체 폭
+                    { label: '브랜드 보드', images: [ 'images/work/liton-bi01.webp', 'images/work/liton-bi02.webp', 'images/work/liton-bi03.webp', 'images/work/liton-bi04.webp', 'images/work/liton-bi05.webp', 'images/work/liton-bi06.webp' ] },
                     { label: '하이드로겔 마스크', narrow: true, images: [
                         'images/work/liton-dp1.webp',
                         'images/work/liton-dp2.mp4',
@@ -509,20 +494,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // 이미지 비율(세로/가로): 목록이 잘리지 않도록 자리를 미리 잡는 데 씁니다. 새 이미지는 없어도 동작합니다.
     const RATIO = {
-        'images/work/liton-board01.webp': 0.5625,
-        'images/work/liton-board02.webp': 0.5625,
-        'images/work/liton-board03.webp': 0.5625,
-        'images/work/liton-board04c.webp': 0.5625,
-        'images/work/liton-board05.webp': 0.5625,
-        'images/work/liton-board06.webp': 0.5625,
-        'images/work/liton-board07.webp': 0.5625,
-        'images/work/liton-board08.webp': 0.5625,
-        'images/work/liton-board09.webp': 0.5625,
-        'images/work/liton-board10.webp': 0.5625,
-        'images/work/liton-board11.webp': 0.5625,
-        'images/work/liton-board12.webp': 0.5625,
-        'images/work/liton-board13.webp': 0.5625,
-        'images/work/liton-board14.webp': 0.5625,
         'images/work/artwork-placeholder.webp': 1.25,
         'images/work/liton-sr1.webp': 3.9547,
         'images/work/liton-sr2b.webp': 4.3477,
@@ -541,7 +512,7 @@ document.addEventListener('DOMContentLoaded', function () {
         'images/work/liton-dp8b.webp': 4.6849,
         'images/work/liton-dp9.webp': 4.4140,
         'images/work/liton-dp10.webp': 2.6651,
- "images/work/liton-wide-thumb.webp": 0.6669, "images/work/liton-hero-thumb.webp": 0.6669, "images/work/olivebetter-b01.webp": 0.5625, "images/work/olivebetter-b02.webp": 0.5625, "images/work/olivebetter-b03.webp": 0.5625, "images/work/olivebetter-b04.webp": 0.5625, "images/work/olivebetter-b05.webp": 0.5625, "images/work/olivebetter-b06.webp": 0.5625, "images/work/olivebetter-b07.webp": 0.5625, "images/work/olivebetter-b08.webp": 0.5625, "images/work/olivebetter-b09.webp": 0.5625, "images/work/olivebetter-b10.webp": 1.0419, "images/work/olivebetter-b11.webp": 2.6069, "images/work/olivebetter-b12.webp": 0.5625, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
+ "images/work/liton-wide-thumb.webp": 0.6669, "images/work/liton-bi01.webp": 1.5938, "images/work/liton-bi02.webp": 1.5938, "images/work/liton-bi03.webp": 1.5938, "images/work/liton-bi04.webp": 1.5938, "images/work/liton-bi05.webp": 1.5938, "images/work/liton-bi06.webp": 1.5938, "images/work/liton-hero2-thumb.webp": 0.6669, "images/work/liton-hero-thumb.webp": 0.6669, "images/work/olivebetter-b01.webp": 0.5625, "images/work/olivebetter-b02.webp": 0.5625, "images/work/olivebetter-b03.webp": 0.5625, "images/work/olivebetter-b04.webp": 0.5625, "images/work/olivebetter-b05.webp": 0.5625, "images/work/olivebetter-b06.webp": 0.5625, "images/work/olivebetter-b07.webp": 0.5625, "images/work/olivebetter-b08.webp": 0.5625, "images/work/olivebetter-b09.webp": 0.5625, "images/work/olivebetter-b10.webp": 1.0419, "images/work/olivebetter-b11.webp": 2.6069, "images/work/olivebetter-b12.webp": 0.5625, "images/work/olivebetter-board1b.webp": 1.1225, "images/work/fold-board.webp": 3.3756, "images/work/olivebetter-board1.jpg": 1.6838, "images/work/olivebetter-board2.webp": 2.8125, "images/work/olivebetter-board3.webp": 2.1656, "images/work/olivebetter-board4.webp": 2.43, "images/work/olivebetter-board5.jpg": 0.5625, "images/work/liton-poster.webp": 1.4, "images/work/olivebetter-bag-thumb.webp": 0.6664, "images/work/liton-thumb.webp": 0.6664, "images/work/fold-exterior-thumb.webp": 0.6664, "images/work/job-lecture-before-after.webp": 0.75, "images/work/job-lecture-mockup-thumb.webp": 1.3333, "images/work/job-lecture-mockup.webp": 1.3333, "images/work/youth-startup-mockup-thumb.webp": 1.3333, "images/work/youth-startup-mockup.webp": 1.3333, "images/work/yena-album-cd-thumb.webp": 1.3333, "images/work/yena-album-cover.webp": 1.0, "images/work/yena-album-phone.jpg": 1.3333, "images/work/burgerclub-thumb.webp": 0.75, "images/work/burgerclub.webp": 4.915, "images/work/cherie-banner1-thumb.webp": 0.6664, "images/work/cherie-banner2-jpg.jpg": 0.5625, "images/work/coupon-cardnews1-jpg.jpg": 1.0, "images/work/coupon-cardnews2-jpg.jpg": 1.0, "images/work/coupon-cardnews3-jpg.jpg": 1.0, "images/work/coupon-cardnews4-jpg.jpg": 1.0, "images/work/coupon-cardnews5-jpg.jpg": 1.0, "images/work/coupon-cardnews6-jpg.jpg": 1.0, "images/work/coupon-cardnews7-thumb.webp": 1.2488, "images/work/coupon-cardnews7.jpg": 1.2488, "images/work/coupon-cardnews8.jpg": 0.6613, "images/work/deokjin-poster1-thumb.webp": 1.25, "images/work/deokjin-poster2.webp": 1.25, "images/work/deokjin-poster3.webp": 1.4144, "images/work/fold-thumb.webp": 0.7078, "images/work/fold.jpg": 3.9381, "images/work/gmarket1-thumb.webp": 0.6664, "images/work/gmarket2.jpg": 0.5625, "images/work/iope-detail2.jpg": 19.5058, "images/work/iope-web1-thumb.webp": 0.75, "images/work/iope-web2.webp": 2.8075, "images/work/job-lecture-poster1.jpg": 1.4137, "images/work/job-lecture-poster2.jpg": 0.6667, "images/work/job-lecture-poster3-thumb.webp": 1.25, "images/work/kna-shortform1-thumb.webp": 1.7737, "images/work/kna-shortform1.jpg": 1.7737, "images/work/kna-shortform2.jpg": 1.7655, "images/work/kna-shortform3.jpg": 1.7696, "images/work/kna-shortform4.jpg": 1.7806, "images/work/kna-shortform5.jpg": 1.7788, "images/work/kna-shortform6.jpg": 1.7806, "images/work/olivebetter-web1-thumb.webp": 0.6664, "images/work/olivebetter-web2.jpg": 2.92, "images/work/starbucks-leaflet1-thumb.webp": 0.8, "images/work/starbucks-leaflet1.jpg": 0.8, "images/work/starbucks-leaflet2.jpg": 0.8006, "images/work/starbucks-leaflet3.jpg": 0.7101, "images/work/starbucks-leaflet4.jpg": 0.7109, "images/work/starbucks-leaflet5.jpg": 0.6667, "images/work/youth-startup-poster1.jpg": 1.4119, "images/work/youth-startup-poster2.jpg": 0.6667, "images/work/youth-startup-poster3-thumb.webp": 1.25 };
 
     // 상세 페이지도 같은 데이터를 사용합니다. 설명과 이미지는 workData에서 수정하세요.
     if (document.body.dataset.page === 'branding-detail') {

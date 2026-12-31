@@ -5901,3 +5901,7 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 .wp-tabpanel > img { display: block; width: 100%; height: auto; }
 .wp-tabpanel > :first-child { border-radius: 8px 8px 0 0; }
 .wp-tabpanel > :last-child { border-radius: 0 0 8px 8px; }
+
+/* 이어 붙인 보드 조각 사이 1px 흰 선 방지 (소수점 높이로 생기는 틈을 1px 겹쳐서 가림) */
+.wp-tabpanel > :is(img, video) + :is(img, video),
+.wp-body--stack .wp-media > img + img { margin-top: -1px; position: relative; }
