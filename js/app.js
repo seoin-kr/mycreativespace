@@ -158,29 +158,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
         graphic: [
             {
-            title: 'YENA [LOVE CATCHER] 앨범 커버 디자인',
-            category: 'Album Cover',
-            description: '사랑을 잡아채는 순간, Catch! catch!',
-            detailDescription: `YENA의 5번째 미니앨범 [LOVE CATCHER]를 가정해 디자인한 비공식 팬메이드 앨범 커버입니다. (비상업적 개인 작업)`,
-            format: '3000 × 3000 px / CD 패키지 · 스트리밍 커버',
-            role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
-            period: '4시간',
-            tools: 'Photoshop',
-            designIntent: `타이틀 'Catch! catch!'의 장난스럽고 사랑스러운 에너지를 한눈에 전달하는 데 집중했습니다.
-                손가락 사이로 시선을 마주치는 클로즈업 사진을 중심에 두고, 타이틀이 얼굴 위를 가로지르도록 배치해
-                '마음을 붙잡는 순간'을 시각적으로 표현했습니다.`,
-            designApproach: `첫 'Catch!'는 흐르는 필기체로, 두 번째 'catch!'는 별 장식을 넣은 버블 글자로 만들어 리듬감과 대비를 주었습니다.
-                레터링에는 크롬처럼 반짝이는 질감과 핑크 그림자를 더해 사진의 핑크 톤과 어울리게 했고,
-                전체에 필름 노이즈를 입혀 Y2K 감성을 살렸습니다. 앨범 정보는 얇은 산세리프로 작게 정리해 레터링이 돋보이도록 했습니다.`,
-            layout: 'portrait',
-            image: 'images/work/yena-album-cd-thumb.webp',
-            detailImages: [
-                'images/work/yena-album-cd-thumb.webp',
-                'images/work/yena-album-cover.webp',
-                'images/work/yena-album-phone.jpg'
-            ]
-        },
-            {
             title: '덕진공원의 밤 홍보포스터',
             category: 'Poster',
             description: '달빛이 연못에 내려앉는 시간.',
@@ -472,14 +449,18 @@ document.addEventListener('DOMContentLoaded', function () {
         // Artwork: 개인 취향의 아트워크 자리입니다. 비어 있으면 Work의 Artwork 탭이 자동으로 숨겨집니다.
         // 채울 때는 아래 예시의 // 를 지우고 내용을 바꾸세요. (정보칸 없이 이미지와 한 줄 코멘트만 보여요)
         artwork: [
-            // 예시 자리: 실제 작품이 생기면 이 항목을 바꾸거나 지우세요.
             {
-                title: '준비 중인 아트워크',
-                category: 'Personal Artwork',
-                description: '곧 채워질 자리예요.',
+                title: 'YENA [LOVE CATCHER] 앨범 커버',
+                category: 'Fan-made Album Cover',
+                description: '사랑을 잡아채는 순간, Catch! catch!',
+                // 작업 노트(선택): 이미지 아래에 2~3줄로 보입니다. meta는 그 아래 작은 한 줄 정보.
+                note: "첫 'Catch!'는 흐르는 필기체로, 두 번째 'catch!'는 별 장식을 넣은 버블 글자로 만들어 리듬감을 줬습니다.<br>크롬 질감과 핑크 그림자로 사진 톤과 맞추고, 필름 노이즈로 Y2K 감성을 더했습니다.",
+                role: '기획 · 디자인 · 레터링 / 개인 작업 100%',
+                period: '4시간',
+                tools: 'Photoshop',
                 layout: 'portrait',
-                image: 'images/work/artwork-placeholder.webp',
-                detailImages: ['images/work/artwork-placeholder.webp']
+                image: 'images/work/yena-album-cd-thumb.webp',
+                detailImages: ['images/work/yena-album-cover.webp']
             },
             // {
             //     title: '작품 제목',
@@ -919,6 +900,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 media = renderImgs((w.detailImages && w.detailImages.length) ? w.detailImages : [w.image]);
             }
         }
+        // Artwork: 작업 노트(note)와 한 줄 정보(meta)가 있으면 이미지 아래에 짧게 보여줍니다.
+        if (cat === 'artwork' && (w.note || w.meta)) {
+            media += '<div class="wp-artnote">' + (w.note ? '<p>' + w.note + '</p>' : '') + (w.meta ? '<span>' + w.meta + '</span>' : '') + '</div>';
+        }
         document.getElementById('wp-media').innerHTML = media;
         requestAnimationFrame(function () { if (!page.hidden) page.querySelectorAll('#wp-media video').forEach(function (v) { if (v.closest('[hidden]')) return; v.muted = true; const pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }); });
         // Branding: 보드 이미지를 크게 먼저 보여주고, 작은 정보는 아래에 둡니다.
@@ -926,6 +911,8 @@ document.addEventListener('DOMContentLoaded', function () {
         page.querySelector('.wp-body').classList.toggle('wp-body--split', isSplit);
         // Artwork: 정보칸 없이 이미지만 크게 보여줍니다.
         page.querySelector('.wp-body').classList.toggle('wp-body--art', cat === 'artwork');
+        // Artwork인데 role이 있으면 다른 모달처럼 정보 칸(TYPE · ROLE · PERIOD · TOOLS)을 위에 보여줍니다.
+        page.querySelector('.wp-body').classList.toggle('wp-body--art-facts', cat === 'artwork' && !!w.role);
         page.querySelector('.wp-body').classList.toggle('wp-body--narrow', !!w.narrow);
         document.getElementById('wp-dialog').scrollTop = 0;
 

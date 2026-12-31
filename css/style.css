@@ -5905,3 +5905,10 @@ html.wp-open, html.wp-open body { overflow: hidden; }
 /* 이어 붙인 보드 조각 사이 1px 흰 선 방지 (소수점 높이로 생기는 틈을 1px 겹쳐서 가림) */
 .wp-tabpanel > :is(img, video) + :is(img, video),
 .wp-body--stack .wp-media > img + img { margin-top: -1px; position: relative; }
+
+/* Artwork 작업 노트: 이미지 아래 짧은 설명 + 한 줄 정보 */
+.wp-artnote { margin-top: 16px; padding-top: 28px; border-top: 1px solid rgba(0,0,0,.08); }
+.wp-artnote p { margin: 0; font-size: 15px; line-height: 1.85; color: #4a4a55; word-break: keep-all; }
+.wp-artnote span { display: block; margin-top: 18px; font-size: 12px; letter-spacing: .06em; color: #8b8b98; }
+@media (max-width: 700px) { .wp-artnote p br { display: none; } .wp-artnote p { font-size: 14px; } }
+.wp-body--art.wp-body--art-facts .wp-info { display: block !important; }
